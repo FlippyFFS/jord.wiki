@@ -5,7 +5,7 @@
 Dagonsland is split up into four provinces.
 1. The Headlands in the east, which borders the Sunrise Sea.
 2. Adelrage in the south, which also contains the identically named capital of the country.
-3. Emerald-um in the west, which connects Dagonsland with the rest of the world.
+3. Essermont in the west, which connects Dagonsland with the rest of the world.
 4. The Greygallows to the north.
 
 ### The Headlands
@@ -17,7 +17,7 @@ _The Rhoyne Valley_ lies in the Grey Mountains on the southern most point of the
 
 ### Adelrage
 ...
-### Emerald-um
+### Essermont 
 ...
 ### The Greygallows
 This northernmost province is surrounded by mountains on all sides but the south. It is a very rocky landscape with very little life.
