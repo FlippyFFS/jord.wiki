@@ -31,7 +31,7 @@ Humans are the dominating race of Dagonsland, taking up around 95 percent of the
 * A Kobold enclave in the Rhoyne Valley.
 * A Gnomish enclave in the Rhoyne Valley.
 
-The citizens of the kingdom follow the philosophy of the god Prolixus. The kingdom is very tolerant, liberal and does not practice religion much. They despise those would push their religion or culture onto them, and believe that people should mostly be left to their own devices. There are three extreme ideologies who interpret this philosophy differently:
+The citizens of the kingdom follow the philosophy of the god [Prolixus](https://github.com/LMiljak/jord/wiki/Prolixus). The kingdom is very tolerant, liberal and does not practice religion much. They despise those would push their religion or culture onto them, and believe that people should mostly be left to their own devices. There are three extreme ideologies who interpret this philosophy differently:
 1. The anti-religious people shun everyone who practices a religion, taking a step beyond just despising those who would push their religion onto others.
 2. The anti-magic people, who shun magic of all forms. They take the believe that the higher powers should not be used to influence the world to another level.
 3. The anti-authority people, who are against even the most minor form of government regulation.
