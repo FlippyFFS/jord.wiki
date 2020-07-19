@@ -1,3 +1,3 @@
 * Argos, god of time and creation (N).
-* Prolixus, god of individualism (LN).
+* [Prolixus](https://github.com/LMiljak/jord/wiki/Prolixus), god of individualism (LN).
 * More...
