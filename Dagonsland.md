@@ -13,7 +13,7 @@ This province is separated from the rest of the land by the Sunrise Sea to the e
 
 The province can effectively be separated into two regions: An east side and west side. These two regions are separated by an elevation of the land, in some places these are large inland cliffs. The high area is in the east, the west side can therefore be seen as a somewhat enormous valley. The _Stormwood_ covers this entire region, an densely packed wet forest full of rivers that flow from the Grey Mountains. Most of these rivers flow into the _Mother Rhoyne_, one of the widest rivers in the world. There exists only one bridge across this river, crossing it in any other place requires a boat. While still a very rainy and wet area, the east barely has forests or any rivers large enough to be named. The coastline consists mostly of very large cliffs you do not want to fall off and headlands which is the origin of the province's name. The coastline on the northern part which borders the Stormwood does not consist of large cliffs, but is still very rocky.
 
-_The Rhoyne Valley_ lies in the Grey Mountains on the southern most point of the Headlands. The entrance to the valley consists of a large large _Rhoyne Lake_, from which the Mother Rhoyne originates.
+_The Rhoyne Valley_ lies in the Grey Mountains on the southern most point of the Headlands. The entrance to the valley consists of a the large _Rhoyne Lake_, from which the Mother Rhoyne originates.
 
 ### Adelrage
 ...
