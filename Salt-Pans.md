@@ -1,0 +1,1 @@
+Dorp aan de oostkust van de Headlands waar de party bestaande uit (Snass, Suki en Anon) samen met de rest van het dorp gevangen genomen is.
