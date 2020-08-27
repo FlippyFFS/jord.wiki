@@ -1,6 +1,6 @@
 In the kingdom of Dagonsland, a small village on the eastcoast of the Headlands was invaded by bandits. Most of it’s inhabitants were captured and put on their ships.
 
-= Session 1
+# Session 1
 == Captured
 The story starts out with three adventurers captured by bandits, stripped of all their possessions and equipment and shackled to the walls of one of their four ships. Once arrived at the yet unknown destination, the three are escorted out towards a big excavation site of sorts. This quarry had a spiraling path towards the bottom, where thick wooden cages filled with prisoners were scattered around.
 
