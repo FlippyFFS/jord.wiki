@@ -1,4 +1,4 @@
-Players
+Adventureres
 
 [Goro Marmidas](https://github.com/LMiljak/jord/wiki/Goro-Marmidas)
 
