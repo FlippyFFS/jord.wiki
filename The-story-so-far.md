@@ -2,7 +2,7 @@ In the kingdom of Dagonsland, a small village on the eastcoast of the Headlands 
 
 # Session 1
 ## Captured
-The story starts out with three adventurers captured by bandits, stripped of all their possessions and equipment and shackled to the walls of one of their four ships. Once arrived at the yet unknown destination, the three are escorted out towards a big excavation site of sorts. This quarry had a spiraling path towards the bottom, where thick wooden cages filled with prisoners were scattered around.
+The story starts out with three adventurers captured by [bandits](https://github.com/LMiljak/jord/wiki/Bandits-from-Asulam), stripped of all their possessions and equipment and shackled to the walls of one of their four ships. Once arrived at the yet unknown destination, the three are escorted out towards a big excavation site of sorts. This quarry had a spiraling path towards the bottom, where thick wooden cages filled with prisoners were scattered around.
 
 The three adventurers being the last to leave the ship were locked in one of the uppermost cages in the quarry. An elaborate introduction they had not, for they had to escape as quickly as possible. The group consisted of an young adolescent female Wood-Elf named [Suki Sagelock](https://github.com/LMiljak/jord/wiki/Suki-Sagelock), a small blindfolded Kobold creature called [Snass Coppersnout](https://github.com/LMiljak/jord/wiki/Snass-Coppersnout) , and a gloomy Halfling whose name escaped notice.
 
