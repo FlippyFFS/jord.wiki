@@ -1,6 +1,6 @@
 Adventureres
 
-[Goro Marmidas](https://github.com/LMiljak/jord/wiki/Goro-Marmidas)
+[Goro "The Pervert" Marmidas](https://github.com/LMiljak/jord/wiki/Goro-Marmidas)
 
 [Snass Coppersnout](https://github.com/LMiljak/jord/wiki/Snass-Coppersnout)
 
