@@ -1,4 +1,4 @@
-### Snass Coppersnout
+### Snass Coppersnout:
 Snass is part of the kobold tribe: the Copperscales.
 He has been sent on a journey to find Aes, the yellow dragon that he claims protects his village and grants him his magical powers including the ability to heal wounds.
 
