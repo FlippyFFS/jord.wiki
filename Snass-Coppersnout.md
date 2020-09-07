@@ -4,10 +4,15 @@ He has been sent on a journey to find Aes, the yellow dragon that he claims prot
 
 ### Relevant information:
 Age: 8 years old.
+
 Height: 75 cm tall.
+
 Weight: ~15 kilo without equipment.
+
 Eyecolor: Grey
+
 Skin color: Copper
+
 Hair: None
 
 ### Image:
