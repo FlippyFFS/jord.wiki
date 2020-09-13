@@ -84,4 +84,4 @@ Moving towards the harbor they noticed a new ship on the horizon, a big seafarin
 The adventurers waited on top of a hill, observing their entrance. Many bandits had moved into the harbor, whilst the troops of Lord Wendel Manderlij of the Headlands moored the island. A tall figure dressed from head to toe in shining armor moved out, commanding their soldiers to do the same.
 Bandits and soldiers now standing face-to-face, weapons drawn, could almost cut the air with their blades. Their face-off was interrupted by a brave but foolish bandit whom had enough self confidence to charge into the commanding officer. A soldier managed to stop him, parried his charge without even the need to land a physical hit. With just the stretch of his arm the bandit fell to the ground. Soon afterward every bandit in sight was tied up and put on the ships, a fight was far from necessary to accomplish this feat.
 
-While the soldiers were busy rounding everyone up, the gang took a short rest.  
+The gang took a short rest until the soldiers finished rounding everyone up.
