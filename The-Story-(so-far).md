@@ -89,4 +89,10 @@ Goro summarized the events of the last two days and their findings. Cefrey being
 Cefrey and the gang were escorted to the quarry and while moving behind her Snass and Goro realized that aside from her luscious locks she also had legs for days and an ass that just won't quit. How her gender was a mystery for so long we will never know.
 
 The crazy quarry neighbor was indeed still where they last saw him, only now with an added black eye. Apparently he didn't manage to force the lock and got a face full of fist in return. Nevertheless his bruised socket, he immediately recognized the group and confirmed that they indeed were taken prisoner in Saltpans. With that out of the way, Cefrey congratulated the adventurers on the successful defeat of the warlock, without them the ship never would've been able to dock and the villagers would've been condemned to their fates. 
-Then everybody clapped, people hugged. Thank you, kind stranger *tips great helm*   .
+Then everybody clapped, people hugged. "Thank you, kind strangers" said Cefrey. *tips great helm*
+
+The next two days were spent sailing back towards the mainland, the trip was uneventful. They eventually arrived in the beautiful capital of the Headlands, Whiteport. A lively city where every building shimmered in the sunlight. At the docks they were greeted by a messenger who delivers a letter from the lord Manderlij himself. The adventurers are invited to the lords for dinner as a present on account of their bravery in Asulam.
+On their way to the lord they passed through the city's market, where some selling and shopping of goods was done. Here the group shortly met with Berend, owner of the fletchershop 'Berenjager', and the gnome merchant Finestein of Finestein's Jewelry.
+
+## A Lord of His Stature
+Nearing their destination they were greeted by two guards in front of a gate. Presenting the letter was enough to gain entrance, and then they clearly saw the home of the lord. A huge palace standing tall white and shining, decorated with marble, surrounded by courtyards. This was probably the most luxurious place in this part of the kingdom. 
