@@ -5,7 +5,7 @@ Bandits: "LETS FUCKING RAPE AND PILLAGE UP IN THIS HIZZYYYY!! GET ON THE FUCKING
 
 About two days later our heroes Snass Suki and Sgoro find themselves locked in a cage on a remote island.
 "So... wanna try and escape?" someone asked politely.
-"Fuck all y'all weirdo's, weird ass lizardman and fucking Legolass over here. I'm dying here and that's it." Goro exclaimed. "But wait, what's that symb".
+"Fuck all y'all weirdo's, weird ass lizardman and fucking Legolass over here. I'm dying here and that's it." Goro exclaimed. "But wait, what's that symb-"
 "**Oh dib**, the door isn't even locked! Let's go get our stuff" Snass said. Goro followed miserably.
 
 "There's a 99% chance our gear is still on that there boat at the docks" one of them said, "but we should totally first go visit that bandit hideout where we'll surely get some tea and biscuits and definitely not get slaughtered." Everyone agreed that this was a brilliant plan.
@@ -13,17 +13,17 @@ Halfway there some asshole interrupts their death sentence. "Don't go thewe guyw
 "No pwease guys, I can hewp u get youw stuffies back googoo gaga." And lo they went to the ships, ignoring the cozy looking camp.
 
 "This is the boat we were on" the heroes pointed out. "Any guard in there?"
-"Probably not", Mickey said. 
+"Probably not," Mickey said. 
 "Wanna check?"
 "No" Mikey said.
 "And if I flash my bewbs?" Suki offered.
 "K" said Mitchell, immediately spilling his juice at just the mental image of the flat-chested elf. Into the ship he went, to return moments later.
 
-"There's one guard inside."
+"There's one guard inside," Michelin reported.
 "Wanna kill him?"
 "Nah."
-"You're useless Misty" Goro said.
-"Yes I know".
+"You're useless Misty," Goro said.
+"Yes."
 
 The guard slam dunked his face into the stairs, so that's some free xp. Then some ugly kid appeared and tried to set fire to the ship. Luckily the ship was pretty moist so it didn't burn down completely. The little kid got a good scoffing and died out of shame.
 
@@ -55,14 +55,14 @@ The paperwork was finalised the next morning and the invoices were about to be s
 "So, when can I expect my delivery? Oh and I presume you will be sending your own workers as well to install the new kitchen and such?" the warlock asked.
 Suki for a very short moment forgot what they were doing and responded "Oh I'm sorry, we won't be coming back after we kill you."
 The whole room fell silent. Even Snass, although blind as a blindfolded bat, could see the awkwardness of the whole situation.
-"Wha..." Before she could even start her sentence a thin blade interrupted the airflow in her throat.
+"Wha-" Before she could even start her sentence a thin blade interrupted the airflow in her throat.
 "We were SO close Suki, SO CLOSE. We could've been rich AND killed her, but you had to fuck it up right before she signed the papers! Well fuck it, at least I'm taking her ring and this weird book that's been glowing all night. Must be worth something. Later dude."
 The bandit watched in silence as the heroes left the building.
 
 "Well, what now?" Snass asked.
 "The storm's fucked off, we can actually get off this godforsaken island" Goro replied.
 And so they returned to the docks from whence they arrived.
-"Should we safe the people in the quarry now?" Snass and Suki discussed.
+"Should we save the people in the quarry now?" Snass and Suki discussed.
 "Fuck no, just because grandma died doesn't mean the bandits did too. I'll be damned to stay here longer than necessary" Goro said bravely.
 
 At the docks a new ship had appeared 
