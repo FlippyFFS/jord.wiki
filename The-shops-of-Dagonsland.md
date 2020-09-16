@@ -7,3 +7,5 @@ Below is a list of every shop, inn and other trades encountered by the party dur
 
 ### Huddington
 * The Inn of Mint: a inn owned by Marta, an old woman who loves to chew on mint leaves. And has a friendly relationship with [Willem Manderlij](https://github.com/LMiljak/jord/wiki/The-Lords-of-Dagonsland)
+
+[Willem Manderlij](https://github.com/LMiljak/jord/wiki/The-Lords-of-Dagonsland)
