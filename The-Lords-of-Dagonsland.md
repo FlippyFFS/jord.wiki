@@ -5,8 +5,8 @@ On this page you can find information on many of the Lords and other people of s
 The Manderlij Household is the governing body of the Headlands. They are located in Whiteport. Sigil, a Trident with blue background.
 ### The Manderlij family tree
 * Wendel Manderlij, Lord of Whiteport, and Warden of [The Headlands](https://github.com/LMiljak/jord/wiki/The-Headlands)
-  * Walda Manderlij
-  * Willem Manderlij
+  * His daughter, Walda Manderlij
+  * His youngest son, Willem Manderlij
 
 ### The Manderlij retainers
 * Farron: Steward to The Lord Wendel Manderlij
