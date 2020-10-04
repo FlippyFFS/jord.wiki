@@ -114,7 +114,7 @@ Also, nobody had any idea where the fuck a Polar Lion comes from, so there's tha
 
 With this very awkward evening behind them the group went off to bed, for a new adventure awaited them the next morning.
 
-# Escorting the Cannon 
+## Escorting the Cannon 
 A loud knocking awoke the adventurers, once again making them leave the comforts of these luxurious blankets. They swiftly changed into their regular garb and packed their gear, this morning summon by the king would probably be the last before they left. They were escorted to the same hall as the night before, with the dinner table now gone and the king seated on his throne. A brief meeting followed.  
 The king handed them the deed to their land, and tasked them to meet his son in the courtyard afterwards. The adventurers can decide whether to take him to the Axioms first or to take Sir Rodrick on with Willem in their party, as long as his boy stays safe. And if possible, to try and teach him how to become a man. It was clear the blob didn't think highly of his son, the group would soon figure out why.   
 Just before they said their goodbyes Goro asked the Lord how quickly he wished for his son to reach Axiom, for they could only travel as fast as they could walk. A couple of horses could speed things up Goro sneakily added, hoping to finally get a ride. The Lord was so surprised by this great idea that it almost gave him a brain-aneurysm, but sadly decided that travel by foot would do his son good.
