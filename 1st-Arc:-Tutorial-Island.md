@@ -34,7 +34,7 @@ While resting, the group got to know each other a bit more. Suki was travelling 
 When Snass returned to reality he shared that he was looking for a dragon that used to protect his family in previous generations, which for some reason disappeared. Snass also showed the ability to heal his wounds, but strangely never tried to heal the blindness he was born with.
 Suddenly everyone realized that they have been starved of food for the past two days and dug into their rations. After barricading the cave they all took a well-deserved rest.
 
-## The river and the ruins
+## The River and the Ruins
 The night was uneventful, the following morning the group set out towards the east and continued along until they were obstructed by a river. Although not particularly wide, the storm made it too dangerous to cross. Goro came up with the idea for Suki to throw him and Snass to the other side of the bank, but he quickly realized how moronic that sounded. Instead they followed the river’s stream until they came close to a bridge of uncertain build and attributes. Guarding it were two unsuspecting bandits sharing warmth (and perhaps love) with each other during these cold and wet times.
 
 Not wanting to kill if unnecessary, the skilled archer-trio simultaneously shot one of the bandits in the leg. With all three hitting, and hitting hard, the poor guys leg was blown clean off of his body into smithereens. The sheer force of this barrage of arrows instantly knocked the man unconscious and will hopefully not cause him to bleed to death. The other bandit was also quickly shot down, maybe killing him? None of our heroes actually paid attention if he survived or not.
