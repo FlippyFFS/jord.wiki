@@ -73,7 +73,7 @@ A couple hours into their hike they discovered the (probable) reason for the mis
 Seeing a crippled creature hanging onto life by a thread awoke something in Willem. He grabbed the hilt of his unused sword firmly in his hands and like a fat cannonball flung his body into it's direction. He charged into the dying creature with all the force in his body, letting his sword meet blood for the first time. A more shameful death a creature can not experience.  
 Soon thereafter the second Harpy met it's fate as well. The party continued forward.
 
-Some hiking later they came across a suspension bridge that quit his it's job a while ago. A large crevice stood between them and their destination.  
+Some hiking later they came across a suspension bridge that had quit his it's job a while ago. A large crevice stood between them and their destination.  
 Near the cliff they found a burned up cabin and a stone tablet reading the following inscription;  
 _"You've heard me before, and I'll give an encore. Soon I will die, until you call me once more."_  
 
