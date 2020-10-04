@@ -133,8 +133,26 @@ A loud ringing of a bell awoke everyone at the inn. The gang moved downstairs to
 Continuing onward they passed through the gates of The Crossing, where the guards let them pass through without hassle. The sun set halfway to their next destination, so they decided to set up camp near the main path. Willem had never put up a tent before and this certainly wouldn't be his first time. Suki did this for him, while the others set up the rest of the camp. To get through the night the adventurers would take turns keeping watch. Suki would do the first 2 hours, after which Snass and Goro would do the same.  
 Snass during his watch felt something move behind a nearby bush. Before they knew it an ambush of three goblins appeared. Everyone fought valiantly to protect their own little goblin who was still snoring in his tent. The commotion eventually woke the fat bastard up, but seeing the battle that was fought right in front of him made him squeal and hide like the little pig he his.
 
-All the goblins' guts were revealed before any one of them could lay their hands on the Lords' son. What followed was a short but sweet reprimanding on the importance of wearing ones armor at all times, and a questioning of why these goblins would come so far out of their woods.  
+All the goblins' guts were revealed before any one of them could lay their hands on the Lords' son. What followed was a short but sweet reprimanding on the importance of wearing one's armor at all times, and a questioning of why these goblins would come so far out of their woods.  
 The group resumed their night watch with the company of three fresh lifeless bodies, the group was safe for the remaining hours of the night.
 
+# Session 5
+## Mountains, Magic, and Mentors
 A new dawn shone bright on our adventurers, waking them for another full day of travel. Their late-night encounter with bloodthirsty goblins must have had quite an impact on young Willem, he barely spoke a word the entire way (which wasn't a bad thing).  
-They soon found their way 
+They soon found their way into Keyhole, a small village surrounded by mountains located on the Shrieking Pass. Here the group found the Pilgrim's Accessories, a quaint shop where they could gear up for the cold winds they would have to face.  
+While their stop here was very short, it didn't stop three different people telling them to think twice about going to the Axioms. Apparently everyone who went into the mountains in recent weeks did not return.
+
+Nevertheless our heroes had a goal in mind and nothing would stop them of ridden their party of the Lord's son.  
+A couple hours into their hike they discovered the (probable) reason for the missing villagers and travelers. Two Harpies flew in out of nowhere and were planning to have lizard for dinner. As they lifted Snass into the air Goro and Suki quickly shot one out of the air. Snass fell back to the ground, but was left dazed for the duration of the fight. One of the Harpies fell to the ground while the other one was still occupied with the two archers.  
+Seeing a crippled creature hanging onto life by a thread awoke something is Willem. He grabbed the hilt of his unused sword firmly in his hands and like a fat cannonball flung his body into it's direction. He charged into the dying creature with all the force in his body, letting his sword meet blood for the first time. A more shameful death a creature can not experience.  
+Soon after the second Harpy met it's fate as well. The party continued forward.
+
+Some hiking later they came across a suspension bridge that quit his it's job a while ago. A large crevice stood between them and their destination.  
+Near the cliff they found a burned up cabin and a stone tablet reading the following inscription;  
+_"You've heard me before, and I'll give an encore. Soon I will die, until you call me once more."_  
+
+Willem, on hearing this riddle, mentions that he knew the answer. At that exact moment a blinding flash appeared from the heavens and encapsulated his body for a fraction of a second before disappearing together with him. For the remainder of that same second an identical beam of light appeared on the other side of the broken bridge and disappeared as well, but now leaving Willem behind.  
+Merely holding the answer to the riddle in mind would summon a teleportation beam which, quite like an echo, would be summoned into existence, repeat itself some distance away, and then disappear indefinitely.  
+It's suffice to say that little Snass was freaked the fuck out by this.
+
+Soon thereafter an old sagelike man with long ivory hair by the name of Folo showed himself. Quite an odd and in some ways 'traditional' fellow, he mentioned that he was expecting Willem. But before 
