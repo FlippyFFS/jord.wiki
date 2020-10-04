@@ -135,3 +135,6 @@ Snass during his watch felt something move behind a nearby bush. Before they kne
 
 All the goblins' guts were revealed before any one of them could lay their hands on the Lords' son. What followed was a short but sweet reprimanding on the importance of wearing ones armor at all times, and a questioning of why these goblins would come so far out of their woods.  
 The group resumed their night watch with the company of three fresh lifeless bodies, the group was safe for the remaining hours of the night.
+
+A new dawn shone bright on our adventurers, waking them for another full day of travel. Their late-night encounter with bloodthirsty goblins must have had quite an impact on young Willem, he barely spoke a word the entire way (which wasn't a bad thing).  
+They soon found their way 
