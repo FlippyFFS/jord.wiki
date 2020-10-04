@@ -66,7 +66,7 @@ The group resumed their night watch with the company of three fresh lifeless bod
 ## Mountains, Magic, and Masters
 A new dawn shone bright on our adventurers, waking them for another full day of travel. Their late-night encounter with bloodthirsty goblins must have had quite an impact on young Willem, he barely spoke a word (which wasn't a bad thing).  
 They soon found their way into Keyhole, a small village surrounded by mountains located on the Shrieking Pass. Here the group found the Pilgrim's Accessories, a quaint shop where they could gear up for the cold winds they would have to face.  
-While their stop here was very short, it didn't stop three different people telling them to think twice about going to the Axioms. Apparently everyone who went into the mountains in recent weeks did not return.
+While their rest here was very short, it didn't stop three different people from telling them to think twice about going to the Axioms. Apparently everyone who went into the mountains in recent weeks did not return.
 
 Nevertheless our heroes had a goal in mind and nothing would stop them of ridden their party of the Lord's son.  
 A couple hours into their hike they discovered the (probable) reason for the missing villagers and travelers. Two Harpies flew in out of nowhere and were planning to have lizard for dinner. As they lifted Snass into the air Goro and Suki quickly shot one out of the air. Snass fell back to the ground, but was left dazed for the duration of the fight. One of the Harpies fell to the ground while the other one was still occupied with the two archers.  
