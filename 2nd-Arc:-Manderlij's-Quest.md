@@ -81,10 +81,10 @@ Willem, on hearing this riddle, mentions that he knew the answer. At that exact 
 Merely holding the answer to the riddle in mind would summon a teleportation beam which, quite like an echo, would be summoned into existence, repeat itself some distance away, and then disappear indefinitely.  
 The three followed Willem and 'echoed' over to the other side. It's suffice to say that little Snass was freaked the fuck out by this.
 
-Soon thereafter an old sagelike man with long ivory hair by the name of Folo showed himself, the group had finally reached the Axioms. Quite an odd and in some ways 'traditional' fellow, Folo mentioned that he was expecting Willem. But before he took him under his wing, he wanted to have 'a little fun'. Master Folo's idea of fun was calling his new pupil a pig, calling Snass filthy, and smacking down the two of them and Goro as well.  
+Soon afterward an old sagelike man with long ivory hair by the name of Folo showed himself, the group had finally reached the Axioms. Quite an odd and in some ways 'traditional' fellow, Folo mentioned that he was expecting Willem. But before he took him under his wing, he wanted to have 'a little fun'. Master Folo's idea of fun was calling his new pupil a pig, calling Snass filthy, and smacking down the two of them and Goro as well.  
 He may be a bit of a dick, but you can't not be impressed with his prowess in the martial arts.
 
-Folo didn't seem one who was interested in small talk, this showed in the way he politely told the adventurers to fuck off and disappeared into a cave with Willem. Taken aback by his mastery of assertiveness Snass completely forgot to ask him about a dragon, which he has asked everyone he has ever met. A mistake he will regret for life.  
+Folo didn't seem one who was interested in small talk, this showed in the way he politely told the adventurers to fuck off and disappeared into a cave with Willem. Taken aback by his mastery of assertiveness Snass completely forgot to ask him about his dragon, which he has asked everyone he has ever met. A mistake he will regret for life.  
 The three were also kinda pissed that he didn't even offer them a place to stay the night, seeing how it's already getting dark soon. Luckily the Grey Mountains had caves in abundance, finding shelter for the night was easily done.   
 Everyone had a tranquill night's sleep, except for a short disturbance by a curious fox. Their journey back to Keyhole also went smoothly. Everything seemed to look up for them now that they lost their escortee.
 
