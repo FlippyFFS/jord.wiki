@@ -70,7 +70,7 @@ While their rest here was very short, it didn't stop three different people from
 
 Nevertheless our heroes had a goal in mind and nothing would stop them of ridden their party of the Lord's son.  
 A couple hours into their hike they discovered the (probable) reason for the missing villagers and travelers. Two Harpies flew in out of nowhere and were planning to have lizard for dinner. As they lifted Snass up Goro and Suki quickly shot one out of the air. Snass came back to earth, but was left dazed for the duration of the fight. One of the Harpies fell to the ground while the other one was still occupied with the two archers.  
-Seeing a crippled creature hanging onto life by a thread awoke something is Willem. He grabbed the hilt of his unused sword firmly in his hands and like a fat cannonball flung his body into it's direction. He charged into the dying creature with all the force in his body, letting his sword meet blood for the first time. A more shameful death a creature can not experience.  
+Seeing a crippled creature hanging onto life by a thread awoke something in Willem. He grabbed the hilt of his unused sword firmly in his hands and like a fat cannonball flung his body into it's direction. He charged into the dying creature with all the force in his body, letting his sword meet blood for the first time. A more shameful death a creature can not experience.  
 Soon after the second Harpy met it's fate as well. The party continued forward.
 
 Some hiking later they came across a suspension bridge that quit his it's job a while ago. A large crevice stood between them and their destination.  
