@@ -34,7 +34,7 @@ While resting, the group got to know each other a bit more. Suki was travelling 
 When Snass returned to reality he shared that he was looking for a dragon that used to protect his family in previous generations, which for some reason disappeared. Snass also showed the ability to heal his wounds, but strangely never tried to heal the blindness he was born with.
 Suddenly everyone realized that they have been starved of food for the past two days and dug into their rations. After barricading the cave they all took a well-deserved rest.
 
-## The river and the ruins
+## The River and the Ruins
 The night was uneventful, the following morning the group set out towards the east and continued along until they were obstructed by a river. Although not particularly wide, the storm made it too dangerous to cross. Goro came up with the idea for Suki to throw him and Snass to the other side of the bank, but he quickly realized how moronic that sounded. Instead they followed the river’s stream until they came close to a bridge of uncertain build and attributes. Guarding it were two unsuspecting bandits sharing warmth (and perhaps love) with each other during these cold and wet times.
 
 Not wanting to kill if unnecessary, the skilled archer-trio simultaneously shot one of the bandits in the leg. With all three hitting, and hitting hard, the poor guys leg was blown clean off of his body into smithereens. The sheer force of this barrage of arrows instantly knocked the man unconscious and will hopefully not cause him to bleed to death. The other bandit was also quickly shot down, maybe killing him? None of our heroes actually paid attention if he survived or not.
@@ -67,7 +67,7 @@ The spawned creatures immediately attacked the Halfling, while in the other room
 
 While he lay unconscious Snass and Suki fought for their lives, managing to destroy the protecting aura and killing the woman. The two Scamps were bottlenecked in the doorway, which helped in finishing them off as well. Peace returned to not only the temple, but the entire island. The storm settled, the clouds dissipated, and sunshine reached every corner of the land again. The group took a short rest inside the temple, able to catch their breath again. Soon with the help of the little Kobold Goro too came back to his senses and took a breath of fresh air on the balcony. Goro wallowed in misery that his life didn't end there and then. While considering to just jump off the balcony he saw a group of bandits and hounds in the far distance coming their way. They had to leave soon.
 
-## Victorious return
+## Victorious Return
 Before they started their trip back they discovered a secret cellar underneath the altar, where Goro and Suki found a bunch of expensive looking handkerchiefs and bottles of wine. They also feared that the nearing bandits would pick up on their scent, so Goro devised a plan. He cut his arm open and dripped his own blood from the path towards the entrance to the temple to the entrance hall, after which he bandaged himself with one of the handkerchiefs. The idea is to lead the bandits inside and to keep the dogs distracted while they make a unnoticed escape, and this worked like a charm. They made their way down the cliff and ran across the plains towards the forest, they ran for miles until their bodies could run no more. And when they finally stopped, surrounded by trees in a forest ravaged by wind, they realized that they made it out safely, at least for now. The sorceress was defeated, the bandits were not following them, and the sun seemed as tired as they were. It was high time for this day to end. 
 
 The tired trio found shelter deep in the forest. Suki climbed into a tree, feeling secure high and dry. Snass made efforts to do the same, but his tired limbs just couldn't manage. Instead he found shelter under a fallen tree, as did Goro. As they closed their eyes they were met with a soothing silence they hadn't heard in a long time. No crashing waves, stormy winds nor aggressive barks, just silence. The experiences of the past few days will never be forgotten.
@@ -164,7 +164,7 @@ Everyone had a tranquill night's sleep, except for a short disturbance by a curi
 
 The villagers were quite surprised to see travelers entering the town from the mountain pass. Mentioning the encounter with Harpies evoked the same expression as it did with Master Folo. "Harpies? Here? That's not right..." It seemed that there was something strange afoot here, but not something they could solve at this time. The three went on to the second part of their quest, ridding Sir Rodrick from their now rightfully owned land.
 
-## The things I do for love
+## The Things I Do For Love
 [CONTINUE]
 - Pipar picked a peck of pickled piemels
 - From Stealth to Chaos
