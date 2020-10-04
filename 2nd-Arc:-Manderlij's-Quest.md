@@ -79,7 +79,7 @@ _"You've heard me before, and I'll give an encore. Soon I will die, until you ca
 
 Willem, on hearing this riddle, mentions that he knew the answer. At that exact moment a blinding flash appeared from the heavens and encapsulated his body for a fraction of a second before disappearing together with him. For the remainder of that same second an identical beam of light appeared on the other side of the broken bridge and disappeared as well, but now leaving Willem behind.  
 Merely holding the answer to the riddle in mind would summon a teleportation beam which, quite like an echo, would be summoned into existence, repeat itself some distance away, and then disappear indefinitely.  
-It's suffice to say that little Snass was freaked the fuck out by this.
+The three followed Willem and 'echoed' over to the other side. It's suffice to say that little Snass was freaked the fuck out by this.
 
 Soon thereafter an old sagelike man with long ivory hair by the name of Folo showed himself, the group had finally reached the Axioms. Quite an odd and in some ways 'traditional' fellow, Folo mentioned that he was expecting Willem. But before he took him under his wing, he wanted to have 'a little fun'. Master Folo's idea of fun was calling his new pupil a pig, calling Snass filthy, and smacking down the two of them and Goro as well.  
 He may be a bit of a dick, but you can't not be impressed with his prowess in the martial arts.
