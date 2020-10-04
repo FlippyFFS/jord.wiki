@@ -1,4 +1,4 @@
-Adventureres
+Adventurers
 
 [Goro "The Pervert" Marmidas](https://github.com/LMiljak/jord/wiki/Goro-Marmidas)
 
