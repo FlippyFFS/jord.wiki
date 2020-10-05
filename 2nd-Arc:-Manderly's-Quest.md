@@ -104,7 +104,9 @@ The next day started off with a scout of the area. The heroes went to get a clos
 After a quick discussion the group decided to waste the entire day by waiting till nightfall. The guards were playing cards while waiting, the adventurers were not invited.
 
 ## From Stealth to Strife
+The entire day Goro was going through scenario after possible scenario in his head, so much so that he created an entire foolproof plan in his head. He was gonna take those guards down one by one like a ghost, no one would even notice he was there. And as day turned into night so grew his excitement. Goro was ready, he knew he could do this. He would finally put his skills to good use. It was time.
 
+Goro snuck op to the west side of the fort and threw his rope around one of the spiked trunks. Silently he climbed over the wall, he was in.  
+Like a shadow he snuck up on the first guard who was keeping watch over the area with his bow and arrow. For one last time Goro visualised 
 [CONTINUE]
-- Stealth to Chaos
 - Penthouse Standoff
