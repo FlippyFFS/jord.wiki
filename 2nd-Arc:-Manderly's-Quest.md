@@ -106,7 +106,11 @@ After a quick discussion the group decided to waste the entire day by waiting ti
 ## From Stealth to Strife
 The entire day Goro was going through scenario after possible scenario in his head, so much so that he created an entire foolproof plan in his head. He was gonna take those guards down one by one like a ghost, no one would even notice he was there. And as day turned into night so grew his excitement. Goro was ready, he knew he could do this. He would finally put his skills to good use. It was time.
 
-Goro snuck op to the west side of the fort and threw his rope around one of the spiked trunks. Silently he climbed over the wall, he was in.  
-Like a shadow he snuck up on the first guard who was keeping watch over the area with his bow and arrow. For one last time Goro visualised 
+Goro snuck up to the west side of the fort and threw his rope around one of the spiked trunks. Silently he climbed over the wall, he was in.  
+He saw the guard who was keeping watch over the area with his bow and arrow. For one last time Goro visualised his movements. He would sneak up behind him, jump on his neck immediately covering his mouth with one arm and simultaneously slitting his throat with a dagger in his other hand. Then he would move on to the next, and then they could storm the tower with all five of them. Now the execution.
+Like a shadow he moved in behind the guard, made a jump and... he didn't jump high enough. Goro strikes with his dagger, expertly hitting the thickest part of the backplate. A single tear rolled down Goro's cheek, he knew he fucked up.  
+
+The guard now disturbed and startelled yelled out to his colleagues. The element of surprise was now officially gone.  
+Everyone sprung into action. 
 [CONTINUE]
 - Penthouse Standoff
