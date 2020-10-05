@@ -3,7 +3,7 @@
 ## Interesting links:
 * ### [The Complete Saga](https://github.com/LMiljak/jord/wiki/The-Story-(so-far))
   * [1st Arc: Tutorial Island](https://github.com/LMiljak/jord/wiki/1st-Arc:-Tutorial-Island)
-  * [2nd Arc: Manderlij's Quest](https://github.com/LMiljak/jord/wiki/2nd-Arc:-Manderlij's-Quest)
+  * [2nd Arc: Manderly's Quest](https://github.com/LMiljak/jord/wiki/2nd-Arc:-Manderly's-Quest)
   * 3rd Arc: T.B.A.
 
 * ### [World Map (so far)](https://github.com/LMiljak/jord/blob/master/jord.png) 
