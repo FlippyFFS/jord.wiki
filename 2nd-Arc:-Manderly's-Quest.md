@@ -91,8 +91,14 @@ Everyone had a tranquill night's sleep, except for a short disturbance by a curi
 The villagers were quite surprised to see travelers entering the town from the mountain pass. Mentioning the encounter with Harpies evoked the same expression as it did with Master Folo. "Harpies? Here? That's not right..." It seemed that there was something strange afoot here, but not something they could solve at this time. The three went on to the second part of their quest, ridding Sir Rodrick from their now rightfully owned real-estate.
 
 ## The Exiled Knight
-At the dinner in Whiteport lord Manderly had mentioned that he would grant them the use of soldiers to overthrow Rodrick. These soldier would be loaned to them by 
+At the dinner in Whiteport lord Manderly had mentioned that he would grant the heroes the use of soldiers to overthrow Rodrick. These soldier would be loaned to them by Vance Pipar, Lord of Wickenden.  
+The group made their way to Pipar's castle only to be blocked at the gates. They were not allowed entry, but from what they could see the entire place looked dreary. The castle looked bleak, devoid of color, and the guards had an aura of weariness. The three noticed as much with the bored and slightly annoyed responses to their requests.
+
+The group was not allowed to meet lord Pipar, so one of the guards had to do the talking for them. Suki handed him Manderly's letter and he disappeared inside. He returned with two run-of-the-mill soldiers that Pipar seemingly could miss, or more likely didn't care for.  
+The next couple of minutes were spent discussing there next step, and where to even go. They certainly didn't leave a good impression with the two soldiers, whom wondered how the hell these bumbling idiots even got so far without any sense of planning or direction. 
+
+It wasn't until one of the soldiers read the deed (which nobody thought of reading before) that they knew where to even go. Their destination wasn't far from Wickenden at all, just a couple of klicks to the north. This fact made it seem even stranger that lord Pipar didn't even try to stop Rodrick when Manderly requested it from him. Just no shits given at all it seems.
+
 [CONTINUE]
-- Pipar picked a peck of pickled piemels
 - Stealth to Chaos
 - Penthouse Standoff
