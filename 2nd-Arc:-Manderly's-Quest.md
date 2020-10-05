@@ -90,7 +90,7 @@ Everyone had a tranquill night's sleep, except for a short disturbance by a curi
 
 The villagers were quite surprised to see travelers entering the town from the mountain pass. Mentioning the encounter with Harpies evoked the same expression as it did with Master Folo. "Harpies? Here? That's not right..." It seemed that there was something strange afoot here, but not something they could solve at this time. The three went on to the second part of their quest, ridding Sir Rodrick from their now rightfully owned real-estate.
 
-## The Exiled Knight
+## What's the Plan?
 At the dinner in Whiteport lord Manderly had mentioned that he would grant the heroes the use of soldiers to overthrow Rodrick. These soldier would be loaned to them by Vance Pipar, Lord of Wickenden.  
 The group made their way to Pipar's castle only to be blocked at the gates. They were not allowed entry, but from what they could see the entire place looked dreary. The castle looked bleak, devoid of color, and the guards had an aura of weariness. The three noticed as much with the bored and slightly annoyed responses to their requests.
 
@@ -99,8 +99,12 @@ The next couple of minutes were spent discussing there next step, and where to e
 
 It wasn't until one of the soldiers read the deed (which nobody thought of reading before) that they knew where to even go. Their destination wasn't far from Wickenden at all, just a couple of klicks to the north. This fact made it seem even stranger that lord Pipar didn't even try to stop Rodrick when Manderly requested it from him. Just no shits given at all it seems.
 
-The party of five wandered into the Stormwoods until they saw the flickering of torches in the distance. Attacking now while it's dark would give them an advantage, but they've also been travelling since morning so everyone was also pretty tired. Nobody dared to ask Pipar for hospitality, so they will have to do with the warm welcoming bushes.  
-The next 
+The party of five wandered into the Stormwoods until they saw the flickering of torches in the distance. Attacking now while it's dark would give them an advantage, but they've also been travelling since morning so everyone was also pretty tired. Nobody dared to ask Pipar for hospitality, so they will have to do with the warm welcoming shrubs.  
+The next day started off with a scout of the area. The heroes went to get a closer look at where they saw the torches, what they found was a three story tall tower fortified by palisades. Snass user his powers of privacy invasion and counted a total of 7 enemies inside the fort.  
+After a quick discussion the group decided to waste the entire day by waiting till nightfall. The guards were playing cards while waiting, the adventurers were not invited.
+
+## From Stealth to Strife
+
 [CONTINUE]
 - Stealth to Chaos
 - Penthouse Standoff
