@@ -164,8 +164,44 @@ Everyone had a tranquill night's sleep, except for a short disturbance by a curi
 
 The villagers were quite surprised to see travelers entering the town from the mountain pass. Mentioning the encounter with Harpies evoked the same expression as it did with Master Folo. "Harpies? Here? That's not right..." It seemed that there was something strange afoot here, but not something they could solve at this time. The three went on to the second part of their quest, ridding Sir Rodrick from their now rightfully owned real-estate.
 
-## The Exiled Knight
+## What's the Plan?
+At the dinner in Whiteport lord Manderly had mentioned that he would grant the heroes the use of soldiers to overthrow Rodrick. These soldier would be loaned to them by Vance Pipar, Lord of Wickenden.  
+The group made their way to Pipar's castle only to be blocked at the gates. They were not allowed entry, but from what they could see the entire place looked dreary. The castle looked bleak, devoid of color, and the guards had an aura of weariness. The three noticed as much with the bored and slightly annoyed responses to their requests.
+
+The group was not allowed to meet lord Pipar, so one of the guards had to do the talking for them. Suki handed him Manderly's letter and he disappeared inside. He returned with two run-of-the-mill soldiers that Pipar seemingly could miss, or more likely didn't care for.  
+The next couple of minutes were spent discussing there next step, and where to even go. They certainly didn't leave a good impression with the two soldiers, who wondered how the hell these bumbling idiots even got so far without any sense of planning or direction. 
+
+It wasn't until one of the soldiers read the deed (which nobody thought of reading before) that they knew where to even go. Their destination wasn't far from Wickenden at all, just a couple of klicks to the north. This fact made it seem even stranger that lord Pipar didn't even try to stop Rodrick when Manderly requested it from him. Just no shits given at all it seems.
+
+The party of five wandered into the Stormwoods until they saw the flickering of torches in the distance. Attacking now while it's dark would give them an advantage, but they've also been travelling since morning so everyone was also pretty tired. Nobody dared to ask Pipar for hospitality, so they will have to do with the warm welcoming shrubs.  
+The next day started off with a scout of the area. The heroes went to get a closer look at where they saw the torches, what they found was a three story tall tower fortified by palisades. Snass user his powers of privacy invasion and counted a total of 7 enemies inside the fort.  
+After a quick discussion the group decided to waste the entire day by waiting till nightfall. The guards were playing cards while waiting, the adventurers were not invited.
+
+## From Stealth to Strife
+The entire day Goro was going through scenario after possible scenario in his head, so much so that he created an entire foolproof plan in his head. He was gonna take those guards down one by one like a ghost, no one would even notice he was there. And as day turned into night so grew his excitement. Goro was ready, he knew he could do this. He would finally put his skills to good use. It was time.
+
+Goro snuck up to the west side of the fort and threw his rope around one of the spiked trunks. Silently he climbed over the wall, he was in.  
+He saw the guard who was keeping watch over the area with his bow and arrow. For one last time Goro visualised his movements. He would sneak up behind him, jump on his neck immediately covering his mouth with one arm and simultaneously slitting his throat with a dagger in his other hand. Then he would move on to the next, and then they could storm the tower with all five of them. Now the execution.
+Like a shadow he moved in behind the guard, made a jump and... he didn't jump high enough. Goro strikes with his dagger, expertly hitting the thickest part of the backplate. A single tear rolled down Goro's cheek, he knew he fucked up.  
+
+The guard now disturbed and startled yelled out to his colleagues. The element of surprise was now officially dead.  
+Everyone sprung into action, Suki and the two guard started shooting arrows at the enemy archers while Goro tried to fight off the one he just pissed off. Luckily the archer at the other side of the forts entrance missed his shot and hit his friend straight in the neck where Goro's dagger should have landed. The luck of the halfling shows itself in mysterious ways.
+There was no time to bask at this blessing, as the archer's body fell the towers entrance open up and 4 more heavily armored guards entered the thunderdome. Now clearly picturing a million ways to die Goro dashed like a madman towards the forts gates, unlocking the barricade in the process.  
+As he took a breather the two Wickenden' soldiers met with two guards at the entrance, while the two heavily armored archers barricaded the door again and climbed up upon the scaffolding behind the walls.
+
+A barrage of arrows shot back and forth, soldiers and guards were exchanging strikes, and all the while Snass was failing to conjure any spell in his repertoire. Nevertheless his role was as essential as anyone's. Snass was the white mage that healed everyone up, and nobody fucks with the white mage.  
+Quickly the two armored guards went down and with the rush of adrenaline still coursing through his veins Goro climbed over the 8 feet tall gate using their corpses as a step up. The point of this was to unlock the barricade again, but he did not expect to be directly in the line of sight of the archer. Bloodloss makes you forget stuff. Goro somewhat overconfident tried to sneak up on the last remaining archer, which obviously failed and the archer swiftly struck him down. 
+
+Snass' spidey sense tingled, he knew something was amiss at the other side. No problem for a white mage, Snass quantum-tunneled some more life juice into Goro and one of the soldiers. As Goro regained consciousness he saw the archer standing some feet away from him. As he got back up on his feet he remember Willem's greatest feat, The _Massive Cannon - Piercing Strike F A T A L I T Y_ (死のピアスボール).  
+
+Perhaps it was fate, perhaps madness, but in this moment Goro felt inspired by Willem. Something he could never have imagined possible.  
+Goro grabbed his Rapier firmly with two hands, and whilst screaming in what sounded like a far-eastern foreign language dashed towards the enemy. This was finally his moment of glory, his blade would first pierce him, then pierce the heavens. Blood would rain down from the sky.  
+Goro ran with the tip of his blade aimed straight at his enemy's heart, or at least he thought. You see, bloodloss is a major bitch. It not only weakens the body, it muddles the mind. What Goro perceived as straight towards the archer was in actuality slightly to the right of him. And like the limping, wasted idiot that he was he shot straight passed the archer, only stopping a couple of meters away when he realised he lost sight of him. Was he dead? Did his body explode and dissolve into the aether? Nope, he was still standing, but now slightly more confused.
+
+It would not end like this. Goro's inspiration turned into tangible energy. He turned around and with every inch of fiber in his little body dashed back towards the enemy piercing him dead on. As if, he fucking missed again. Blood doesn't just magically conjure itself back into your body, he was still completely fucked up. Hitting target had a less than 0% chance. The archer, now done with this ridiculous rigamarole, slapped Goro on the back of the head whilst he passed him for the second time, knocking him the fuck out _again_.
+
+The rest of the party now kinda realised that the wall actually wasn't that high to begin with. Everyone climbed over and the last archer was quickly taken care of.  
+Snass magically conjured blood back into Goro's body, and healed his wounds in the process. It was finally time to enter the tower.
+
+## Penthouse Standoff
 [CONTINUE]
-- Pipar picked a peck of pickled piemels
-- From Stealth to Chaos
-- Penthouse Standoff
