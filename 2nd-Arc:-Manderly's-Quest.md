@@ -131,12 +131,24 @@ The rest of the party now kinda realised that the wall actually wasn't that high
 Snass magically conjured blood back into Goro's body, and healed his wounds in the process. It was finally time to enter the tower.
 
 ## Penthouse Standoff
-The two soldiers waited outside as the three heroes carefully went in. On their left side they found a locked ceilinghatch, when they moved around the corner to the right they found a weaponsroom of sorts. What awaited them was a full knight's armor, weaponsrack and a pretty lady sitting in the corner.
-She didn't seem too bothered that 6 of their guards were just taken out, she actually seemed a bit too unworried. Sadly formal introductions had to be postponed, because Snass thought it wise to try and magically suckerpunch the gal. But before he was even done conjuring his cheap tricks the lady of the house was already disappearing through the floor, leaving the heroes with only her menacing laugh and wide hips to remember her by.
+The two soldiers waited outside as the three heroes carefully went in. On their left side they found a locked ceiling hatch, when they moved around the corner to the right they found an armory of sorts. What awaited them was a full knight's armor, weapon rack and a pretty lady sitting in the corner.
+She didn't seem too bothered that 6 of their guards were just taken out, she actually seemed a bit too unworried. Sadly formal introductions had to be postponed, because Snass thought it wise to try and magically sucker-punch the gal. But before he was even done conjuring his cheap tricks the lady of the house was already disappearing through the floor, leaving the heroes with only her menacing laugh and wide hips to remember her by.
 
 With the warlock now gone, the gang took the opportunity to really look around the room. The first thing that drew the eye was the ornate full body armor statue. A key was lodged in his firmly grasped left hand, while the other one was open.   
-Immediately jumping to conclusions Goro figured that it was a puzzle do to with weight. He grabbed a crossbowbolt from his fannypack, which he figured would way approximately the same as the key, and put it on the statue's open hand. The lifeless husk of metal and straps suddenly became animated and flung the bolt with terrifying strenght back at Goro, almost hitting his head. A lot of great decisions were being made today.
+Immediately jumping to conclusions Goro figured that it was a puzzle do to with weight. He grabbed a crossbow bolt from his pouch, which he figured would way approximately the same as the key, and put it on the statue's open hand. The lifeless husk of metal and straps suddenly became animated and flung the bolt with terrifying strength back at Goro, almost hitting his head. A lot of great decisions were being made today.
 
-Seeing as Goro was unattentive and Snass was blind, it was Suki whom eventually pointed out the placard that stood at the base of the statue. It read: "
+With how inattentive Goro was, and the fact that Snass was incapable of reading, it was Suki whom eventually pointed out the placard that stood at the base of the statue. It read: "Hand me the weapon of my dreams." The weapon rack to the left of it held 8 swords, all quite similar to each other, with the biggest difference being their names. If the wrong choice had the same effect as the bolt did, then they had better pick the right one on the first try.   
+The group had a pretty long discussion that went nowhere. Suki eventually argued that the sword named 'Peacemaker' was the right choice, because someone who makes peace would not want to cause harm. The other two hesitantly agreed.  
+Suki laid the sword on the statue's hand, after which it magically turned into an olive branch. Subsequently the right hand opened up, dropping the key on the floor, and everything in the room dissolved in front of their eyes. 
+
+The armory was now devoid of anything but their presence, the only place to go from here was up.  
+Goro took the key, climbed up the ladder and unlocked the hatch. But some kind of precognition stopped him from immediately bursting through. He climbed a couple of steps down and used his walking stick (which he recently bought at the Pilgrim's Accessories in Keyhole) and pushed the hatch open. What followed was a flood of boiling oil pouring down which Goro managed to dodge at the last second. He didn't even want to image what his face would look like if the got a full shower's worth of that over his person.
+
+A voice yelled out, "don't come up here, if you try there's more where that came from!" While Goro tried to figure out how to murder this nuisance Suki and Snass tried to bargain with him. They offered him a safe escape in exchange for safe passage to the second floor. Surprisingly the guard agreed, even with the condition to be tied up until Rodrick was finished. While they made sure that this guard was tucked in snuggly in his ropes a singing was heard out of nowhere. A beautiful song that could touch the soul of those weak enough to let it.  
+Upon hearing this Siren's song, Goro and one of the guards became instantly mesmerised and blindly went dashing to the source on the second floor. What they found there was indeed a Siren, it's ugly counterpart to be exact. An ugly Harpy just like the previous two stood there, only this one brought a giant club with her. She was single and ready to mingle.
+
+The party went after the hypnotised halfling. They found him standing next to the creature, pleasurably being clawed and bludgeoned. One round was enough for Goro to realise he actually wan't that into BDSM and snapped out of his trance.  
+The Harpy was no match to the heroes, she was swiftly put to rest.
+
 
 [CONTINUE]
