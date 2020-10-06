@@ -130,7 +130,7 @@ It would not end like this. Goro's inspiration turned into tangible energy. He t
 The rest of the party now kinda realised that the wall actually wasn't that high to begin with. Everyone climbed over and the last archer was quickly taken care of.  
 Snass magically conjured blood back into Goro's body, and healed his wounds in the process. It was finally time to enter the tower.
 
-## Penthouse Standoff
+## Penthouse Impasse
 The two soldiers waited outside as the three heroes carefully went in. On their left side they found a locked ceiling hatch, when they moved around the corner to the right they found an armory of sorts. What awaited them was a full knight's armor, weapon rack and a pretty lady sitting in the corner.
 She didn't seem too bothered that 6 of their guards were just taken out, she actually seemed a bit too unworried. Sadly formal introductions had to be postponed, because Snass thought it wise to try and magically sucker-punch the gal. But before he was even done conjuring his cheap tricks the lady of the house was already disappearing through the floor, leaving the heroes with only her menacing laugh and wide hips to remember her by.
 
