@@ -154,7 +154,7 @@ A new voice yelled out from the entrance to the third floor. "You better not com
 
 Goro was slowly losing his patience, and after what felt like an hour of going nowhere his patience broke. Ball bearings already placed on the stairs, he improvised a molotov by putting a piece of rope in a flask of oil, lighting it up, and flinging it up to the third floor. A 'whoosh' was heard, with some small crackles and a "What the fuck!?" following close behind.  
 Still the stubborn asshole still did not budge. He would rather burn to death than accept a peaceful defeat. The heroes mentioned that 'his girl' was escaped alive, still he accepted this fate.   
-He had his change, peace was not an option anymore. Not after wasting so much of their time. 
+He had his chance, peace was not an option anymore. Not after wasting so much of their time. 
 A couple of minutes passed, it was getting warmer and smokier already. Some more time later the coughing started. Eventually he couldn't bare the smoke anymore and walked down. He slipped on the ball bearings and came tumbling down in his heavy armor.
 
 Snass quickly walked upstairs to see if there was anything salvageable left. The warhammer looked pretty expensive, so he pushed that beast of a weapon down the stairs. Goro took of Rodrick's helmet unsure what to expect. He looked into his eyes and saw the fear of death staring right back at him. In Rodrick's final words he begged to spare him. He begged to the wrong person. Goro looked back at him, eyes devoid of emotion and retorted that it's too late, "you shouldn't have been such a bitch." And with those words he drove his rapier into his brain, inadvertently destroying his amygdala and cleansing him of his fear.
