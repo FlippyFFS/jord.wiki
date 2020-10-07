@@ -25,6 +25,8 @@ The Manderly Household is the governing body of the Headlands. They are located 
   * Palu, a soldier
 
 ### The Exioms
+Monks living in the Grey Mountains.
+
 * Folo
 * Willem Manderly, in training
 
