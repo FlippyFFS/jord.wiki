@@ -159,4 +159,4 @@ A couple of minutes passed, it was getting warmer and smokier already. Some more
 
 Snass quickly walked upstairs to see if there was anything salvageable left. The warhammer looked pretty expensive, so he pushed that beast of a weapon down the stairs. Goro took of Rodrick's helmet unsure what to expect. He looked into his eyes and saw the fear of death staring right back at him. In Rodrick's final words he begged to spare him. He begged to the wrong person. Goro looked back at him, eyes devoid of emotion and retorted that it's too late, "you shouldn't have been such a bitch." And with those words he drove his rapier into his brain, inadvertently destroying his amygdala and cleansing him of his fear.
 
-While the blaze grew stronger, the party all made it out alive. Now they stood in the courtyard of what used to be a stronghold, watching the towering inferno light up the night sky. This land was theirs.
+While the blaze grew stronger, the party all made it out alive. There they stood in the courtyard of what used to be a stronghold, watching the towering inferno light up the night sky. This land was theirs.
