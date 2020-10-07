@@ -17,7 +17,7 @@ The Manderly Household is the governing body of the Headlands. They are located 
 * Citizens under his rule:
   * An old fisherman from Saltpans who was captured
   * {Rodrik}, former knight, killed by party
-    * His guard, currently a captive of party
+    * One of his guard, currently a captive of party
 
 ### House Pipar
 **Vance Pipar**, Lord of Wickenden
