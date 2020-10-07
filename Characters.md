@@ -6,7 +6,7 @@ The Manderly Household is the governing body of the Headlands. They are located 
 
 **Wendel Manderly**, Lord of Whiteport, and Warden of [The Headlands](https://github.com/LMiljak/jord/wiki/The-Headlands)
 * His daughter, Walda Manderly
-* His youngest son, Willem Manderly
+* His youngest son, Willem Manderly, training with The Exioms
 * His household:
   * Faron, the steward
   * Ataz, the court wizard
