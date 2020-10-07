@@ -11,25 +11,29 @@ The Manderly Household is the governing body of the Headlands. They are located 
   * Faron, the steward
   * Ataz, the court wizard
   * Cefrey, a commander of The Headlands army
+* Houses sworn under him:
+  * Vance Pipar, Lord of Wickenden
+    * Marco and Palu, two of his soldiers
+  * {Rodrik}, former knight, killed by party
+    * One of his guard, currently a captive of party
+  * Three knight-candidates: Goro Marmidas, Suki Sagelock, and Snass Coppersnout
+  
 * His captives:
   * Draco, leader of the bandits who were on Asulam
     * Micheal, bandit turned traitor
 * Citizens under his rule:
   * An old fisherman from Saltpans who was captured
-  * {Rodrik}, former knight, killed by party
-    * One of his guard, currently a captive of party
-
-### House Pipar
-**Vance Pipar**, Lord of Wickenden
-* His Household:
-  * Marco, a soldier
-  * Palu, a soldier
 
 ### The Exioms
 Monks living in the Grey Mountains.
 
-* Folo
+* Master Folo
 * Willem Manderly, in training
+
+### The Copperscale Clan
+Group of kobolds who believe a long-lost dragon to be their deity.
+
+* Snass Coppersnout, tasked with finding the dragon
 
 ### Other
 
