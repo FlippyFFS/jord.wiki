@@ -31,7 +31,7 @@ Monks living in the Grey Mountains.
 * Willem Manderly, in training
 
 ### The Copperscale Clan
-Group of kobolds who believe a long-lost dragon to be their deity.
+Group of kobolds who believe a long-lost dragon named 'Aes' to be their deity.
 
 * [Snass Coppersnout](https://github.com/LMiljak/jord/wiki/Snass-Coppersnout), tasked with finding the dragon
 
