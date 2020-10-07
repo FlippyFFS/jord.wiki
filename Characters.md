@@ -33,7 +33,7 @@ Monks living in the Grey Mountains.
 ### The Copperscale Clan
 Group of kobolds who believe a long-lost dragon to be their deity.
 
-* Snass Coppersnout, tasked with finding the dragon
+* [Snass Coppersnout](https://github.com/LMiljak/jord/wiki/Snass-Coppersnout), tasked with finding the dragon
 
 ### Other
 
