@@ -35,6 +35,7 @@ Monks living in the Grey Mountains.
 Group of kobolds who believe a long-lost dragon named 'Aes' to be their deity.
 
 * [Snass Coppersnout](https://github.com/LMiljak/jord/wiki/Snass-Coppersnout), tasked with finding the dragon
+* Unnamed kobold who got rejected entry at the Manderly estate.
 
 ### Other
 
