@@ -65,7 +65,7 @@ The group resumed their night watch with the company of three fresh lifeless bod
 # Session 5
 ## Mountains, Magic, and Masters
 A new dawn shone bright on our adventurers, waking them for another full day of travel. Their late-night encounter with bloodthirsty goblins must have had quite an impact on young Willem, he barely spoke a word (which wasn't a bad thing).  
-They soon found their way into Keyhole, a small village surrounded by mountains located on the Shrieking Pass. Here the group found the Pilgrim's Accessories, a quaint shop where they could gear up for the cold winds they would have to face.  
+They soon found their way into Keyhole, a small village surrounded by mountains located on the Shrieking Pass. Here the group found '[the Pilgrims Accessories](https://github.com/LMiljak/jord/wiki/The-shops-of-Dagonsland)', a quaint shop where they could gear up for the cold winds they would have to face.  
 While their rest here was very short, it didn't stop three different people from telling them to think twice about going to the Exioms. Apparently everyone who went into the mountains in recent weeks did not return.
 
 Nevertheless our heroes had a goal in mind and nothing would stop them of ridden their party of the Lord's son.  
