@@ -16,6 +16,7 @@ The Manderly Household is the governing body of the Headlands. They are located 
     * Marco and Palu, two of his soldiers
   * {Rodrik}, former knight, killed by party
     * One of his guard, currently a captive of party
+    * Unnamed Warlock lover of Rodrick who dissapeard into the ground.
   * Three knight-candidates: Goro Marmidas, Suki Sagelock, and Snass Coppersnout
   
 * His captives:
