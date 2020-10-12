@@ -179,7 +179,7 @@ In three days from now blablabla (masterplan)
 - readin sum buks
 - trevl
 - dinr
-= huntin gobls
+- huntin gobls
 - treking gobls
 -kil mor gobls in kef
 - kill bed nyt
