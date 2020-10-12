@@ -19,7 +19,7 @@ The crazy quarry neighbor was indeed still where they last saw him, only now wit
 Then everybody clapped, people hugged. "Thank you, kind strangers" said Cefrey. *tips great helm*
 
 The next two days were spent sailing back towards the mainland. The trip was uneventful for the party, besides Snass, who spent the first 24 hours of the trip puking out every kind of berry Suki has found for him on the island. They eventually arrived in the beautiful capital of the Headlands, Whiteport. A lively city where every building shimmered in the sunlight. At the docks they were greeted by a messenger who delivers a letter from the lord Manderly himself. The adventurers are invited to the lords for dinner as a present on account of their bravery in Asulam.  
-On their way to the lord they passed through the city's market, where some selling and shopping of goods was done. Here the group shortly met with Berend, owner of the fletchershop '[Berenjager](https://github.com/LMiljak/jord/wiki/The-shops-of-Dagonsland)', and the gnome merchant Finestein of [Finstein's Jewelery](https://github.com/LMiljak/jord/wiki/The-shops-of-Dagonsland).
+On their way to the lord they passed through the city's market, where some selling and shopping of goods was done. Here the group shortly met with Berend, owner of the fletchershop '[Berenjager](https://github.com/LMiljak/jord/wiki/The-shops-of-Dagonsland)', and the gnome merchant Finestein of [Finestein's Jewelry](https://github.com/LMiljak/jord/wiki/The-shops-of-Dagonsland).
 
 ## A Lord of His Stature
 Nearing their destination they were greeted by two guards in front of a gate. Presenting the letter was enough to gain entrance, and then they clearly saw the home of the lord. A huge palace standing tall white and shining, decorated with marble, surrounded by courtyards. This was probably the most luxurious place in this part of the kingdom. 
@@ -158,6 +158,17 @@ Still the stubborn asshole still did not budge. He would rather burn to death th
 He had his chance, peace was not an option anymore. Not after wasting so much of their time. 
 A couple of minutes passed, it was getting warmer and smokier already. Some more time later the coughing started. The smoke eventually got the better of him. Dazed and dizzy he stumbled into the open the hatch and came tumbling down in his heavy armor.
 
-Snass quickly walked upstairs to see if there was anything salvageable left. The warhammer looked pretty expensive, so he pushed that beast of a weapon down the stairs. Goro took of Rodrick's helmet unsure what to expect. He looked into his eyes and saw the fear of death staring right back at him. In Rodrick's final words he begged to spare him. He begged to the wrong person. Goro looked back at him, eyes devoid of emotion and retorted that it's too late, "you shouldn't have been such a bitch." And with those words he drove his rapier into his brain, inadvertently destroying his amygdala and cleansing him of his fear.
+Snass quickly walked upstairs to see if there was anything salvageable left. The warhammer looked pretty expensive, so he pushed that beast of a weapon down the stairs. Goro took off Rodrick's helmet unsure what to expect. He looked into his eyes and saw the fear of death staring right back at him. In Rodrick's final words he begged them to spare him. He begged to the wrong person. Goro looked back at him, eyes devoid of emotion and retorted that it's too late, "you shouldn't have been such a bitch." And with those words he drove his rapier into his brain, inadvertently destroying his amygdala and cleansing him of his fear.
 
 While the blaze grew stronger, the party all made it out alive. There they stood in the courtyard of what used to be a stronghold, watching the towering inferno light up the night sky. This land was theirs.
+
+# Session 6
+## Lot's of Backtracking
+The tower is barely holding itself together, bit's and pieces of brittle stone keep falling off. Everyone took a short breather with the blazing flames of victory as their award.  
+The group discussed their next course of action. They would obviously have to return to Manderly, and they would not return with empty hands. A prisoner would accompany them to the city of White. Wickenden was basically en route, so they could drop the two soldiers off there.  
+The more important question was, who will carry the warhammer. It would be too heavy and unwieldy for Snass and Goro, and the two soldiers did not seem interested. Suki didn't really have a proper melee weapon, but kindly declined the offer for reasons unknown. And so, after a young Kobold risked his life to get this hammer out, they decide to leave it.
+
+Like planned group split off near Wickenden. The Soldiers went home while the heroes travelled east, past the bridgetrolls of The Crossing. They rested at two different inns before they arrived back at the shining harbor of Whiteport. With no time wasted they quickly made their way to the palace.  
+Their prisoner was taken out of their hands in the courtyard, and an escort arrived to take them to the lord.  
+Manderly was glad to see them, almost as glad as he was about his son leaving home. Snass got the big man up to speed on their adventure. You can say a lot about Manderly, but he was an attentive listener. And a couple of things that were said were really starting to bother him.  
+A fat fist of justice slammed on the table. "I can't believe that Pipar", he bellowed. Ignoring monster attacks and ignoring the requests of Manderly himself
