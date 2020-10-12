@@ -14,4 +14,4 @@ Below is a list of every shop, inn and other trades encountered by the party dur
 * The Pilgrim's Accessories: A small general goods store.
 
 ### Unnamed town between The crossing and Huddington
-* The Gamblers Bets Inn
+* The Gamblers Beds Inn
