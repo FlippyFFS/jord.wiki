@@ -171,4 +171,16 @@ The more important question was, who will carry the warhammer. It would be too h
 Like planned group split off near Wickenden. The Soldiers went home while the heroes travelled east, past the bridgetrolls of The Crossing. They rested at two different inns before they arrived back at the shining harbor of Whiteport. With no time wasted they quickly made their way to the palace.  
 Their prisoner was taken out of their hands in the courtyard, and an escort arrived to take them to the lord.  
 Manderly was glad to see them, almost as glad as he was about his son leaving home. Snass got the big man up to speed on their adventure. You can say a lot about Manderly, but he was an attentive listener. And a couple of things that were said were really starting to bother him.  
-A fat fist of justice slammed on the table. "I can't believe that Pipar", he bellowed. Ignoring monster attacks and ignoring the requests of Manderly himself
+A fat fist of justice slammed on the table. "I can't believe that Pipar", he bellowed. Ignoring monster attacks in his region, then ignoring the requests of Manderly himself. There was an obvious lack of respect and competence shown by Pipar and Manderly has had enough of it. 
+
+In three days from now blablabla (masterplan)
+
+- Doin sum shoppin
+- readin sum buks
+- trevl
+- dinr
+= huntin gobls
+- treking gobls
+-kil mor gobls in kef
+- kill bed nyt
+- ded men in 3
