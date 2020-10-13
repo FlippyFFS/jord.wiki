@@ -173,14 +173,18 @@ Their prisoner was taken out of their hands in the courtyard, and an escort arri
 Manderly was glad to see them, almost as glad as he was about his son leaving home. Snass got the big man up to speed on their adventure. You can say a lot about Manderly, but he was an attentive listener. And a couple of things that were said were really starting to bother him.  
 A fat fist of justice slammed on the table. "I can't believe that Pipar", he bellowed. Ignoring monster attacks in his region, then ignoring the requests of Manderly himself. There was an obvious lack of respect and competence shown by Pipar and Manderly has had enough of it. 
 
-In three days from now blablabla (masterplan)
+In three days from now the heroes would join Manderly and his entourage of soldiers for a visit to Wickenden. Manderly explains that there he would challenge Pipar's lordship with. If his soldiers were to find and clear a goblin hideout first he could keep his lordship. But if Manderly's squad (aka the heroes) manage to do it first, then there would be no more lord Pipar.  
+But before all the heroes would be knighted for their bravery at the evening dinner.
+
+
 
 - Doin sum shoppin
+- get nited n met new gui
 - readin sum buks
 - trevl
 - dinr
 - huntin gobls
 - treking gobls
--kil mor gobls in kef
+- kil mor gobls in kef
 - kill bed nyt
 - ded men in 3
