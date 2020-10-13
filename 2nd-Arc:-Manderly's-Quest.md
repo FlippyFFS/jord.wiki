@@ -174,17 +174,25 @@ Manderly was glad to see them, almost as glad as he was about his son leaving ho
 A fat fist of justice slammed on the table. "I can't believe that Pipar", he bellowed. Ignoring monster attacks in his region, then ignoring the requests of Manderly himself. There was an obvious lack of respect and competence shown by Pipar and Manderly has had enough of it. 
 
 In three days from now the heroes would join Manderly and his entourage of soldiers for a visit to Wickenden. Manderly explains that there he would challenge Pipar's lordship with. If his soldiers were to find and clear a goblin hideout first he could keep his lordship. But if Manderly's squad (aka the heroes) manage to do it first, then there would be no more lord Pipar.  
-But before all the heroes would be knighted for their bravery at the evening dinner.
+But first of all they would celebrate their recent victories with a knighting.
 
+The group went into town for some quick shopping until sundown. Later that evening at the feast the heroes were one by knighted by Manderly's royal sword. From now on they would be known as Sir Snass, Sir Goro and Sir Suki.  
+The three were enjoying the festivities in the great. Every now and then a familiar face would show to greet them. First the oldest son of Manderly came to congratulate them, saying he looked forward to work with them in the future. A short while afterwards they were met with the presence of Ataz who introduced them to a new face to join their party, a thiefling wizard named Mortharai. From what he tells he was taken into custody by Manderly for his misdeeds. It is as of yet unclear what the details of this misdeed are as the thiefling was hesitant to share this, but what was told is that he had done some 'illegal experimenting' for his research.  
+Manderly decided he could join the newly knighted heroes to help them on their next mission, and if all went well it could mean his freedom.
 
+The next few days were spent studying how to track goblins, and mostly fucking about doing nothing. It's not often they get to spend some time chilling in a palace. Snass also had a very uncomfortable, borderline homoerotic, interaction with Mortharai in the library. Which was pretty odd but also slightly funny for Goro who sat in the corner observing the whole charade.
 
-- Doin sum shoppin
-- get nited n met new gui
-- readin sum buks
-- trevl
-- dinr
-- huntin gobls
-- treking gobls
+It was the dawn of the third day. Manderly entered his carriage, and surrounded by countless guards set off for Wickenden. The journey was incredibly slow, even for the party's standards, but eventually they did arrive. And all according to plan Mandarly had confronted the walrus-mustached lord that he had one chance left. Manderly announced the challenge and Pipar begrudgingly accepted. The race was on.
+
+Pipar quickly left the dining hall and so did the group. They decided to head towards the northeast into the forest, hoping to find goblins in the same area where they were ambushed not so long ago. They hatched a plan to let one escape so they could follow him to his home.  
+After walking for about 4 hours Suki and Snass noticed a disturbance nearby, hiding behind trees and bushes. Loudly yelling that they were gonna set up camp was good enough for the goblins to start their attack.   
+They went down pretty easily until one was left. Goro dashed towards the loner and managed to grapple him. Grappling was not part of the initial plan, but he hoped they could threaten the living crap out of the creature for him to flee. But before he was able to communicate this plan to his companions Morthacai's deathly hand had already facefucked the life out of its body.
+
+With no Goblins to follow, it was now on Suki to trace their footprints back to a hideout. Her skills did not fail, because after a short while of walking they found a holed out hill of which the entrance was guarded by two more Goblins. The three regulars used their classic move of simultaneously shooting one guard while the other gets showered in blood, _Arrow Barrage - Blood Explosion_ (メニーアローズ爆発). An absolute success, every projectile hit the poor creature, enough force was generated to blow his entire body into smithereens.   
+While that happened Mortharai sent his ~~pokemon~~ snake familiar to distract the other guard with a _snake bite_ (スナクビト), distracting him enough to quickly kill him as well. With them out of the way the adventurers carefully treaded the slippery entrance of the cave.
+
 - kil mor gobls in kef
+- Lut hed
 - kill bed nyt
+- retun
 - ded men in 3
