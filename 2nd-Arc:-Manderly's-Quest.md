@@ -192,6 +192,7 @@ They went down pretty easily until one was left. Goro dashed towards the loner a
 With no Goblins to follow, it was now on Suki to trace their footprints back to a hideout. Her skills did not fail, because after a short while of walking they found a holed out hill of which the entrance was guarded by two more Goblins. The three regulars used their classic move of simultaneously shooting one guard while the other gets showered in blood, _Arrow Barrage - Blood Explosion_ (メニーアローズ爆発). An absolute success, every projectile hit the poor creature, enough force was generated to blow his entire body into smithereens.   
 While that happened Mortharai sent his ~~pokemon~~ snake familiar to distract the other guard with a _snake bite_ (スナクビト), distracting him enough to quickly kill him as well. With them out of the way the adventurers carefully treaded the slippery entrance of the cave.
 
+The adventurers moved into the darkness, well only goro actually. The rest had no trouble at all in the absence of light. Closely together they moved as one through the narrow passages. Throughout the cave there were very
 - kil mor gobls in kef
 - Lut hed
 - kill bed nyt
