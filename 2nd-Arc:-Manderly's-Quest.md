@@ -163,7 +163,7 @@ Snass quickly walked upstairs to see if there was anything salvageable left. The
 While the blaze grew stronger, the party all made it out alive. There they stood in the courtyard of what used to be a stronghold, watching the towering inferno light up the night sky. This land was theirs.
 
 # Session 6
-## Lot's of Backtracking
+## Lots of Backtracking
 The tower is barely holding itself together, bit's and pieces of brittle stone keep falling off. Everyone took a short breather with the blazing flames of victory as their award.  
 The group discussed their next course of action. They would obviously have to return to Manderly, and they would not return with empty hands. A prisoner would accompany them to the city of White. Wickenden was basically en route, so they could drop the two soldiers off there.  
 The more important question was, who will carry the warhammer. It would be too heavy and unwieldy for Snass and Goro, and the two soldiers did not seem interested. Suki didn't really have a proper melee weapon, but kindly declined the offer for reasons unknown. And so, after a young Kobold risked his life to get this hammer out, they decide to leave it.
