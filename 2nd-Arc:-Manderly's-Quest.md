@@ -184,6 +184,7 @@ The next few days were spent studying how to track goblins, and mostly fucking a
 
 It was the dawn of the third day. Manderly entered his carriage, and surrounded by countless guards set off for Wickenden. The journey was incredibly slow, even for the party's standards, but eventually they did arrive. And all according to plan Mandarly had confronted the walrus-mustached lord that he had one chance left. Manderly announced the challenge and Pipar begrudgingly accepted. The race was on.
 
+## Hanging by a thread
 Pipar quickly left the dining hall and so did the group. They decided to head towards the northeast into the forest, hoping to find goblins in the same area where they were ambushed not so long ago. They hatched a plan to let one escape so they could follow him to his home.  
 After walking for about 4 hours Suki and Snass noticed a disturbance nearby, hiding behind trees and bushes. Loudly yelling that they were gonna set up camp was good enough for the goblins to start their attack.   
 They went down pretty easily until one was left. Goro dashed towards the loner and managed to grapple him. Grappling was not part of the initial plan, but he hoped they could threaten the living crap out of the creature for him to flee. But before he was able to communicate this plan to his companions Morthacai's deathly hand had already facefucked the life out of its body.
