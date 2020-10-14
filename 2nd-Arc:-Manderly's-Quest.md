@@ -184,7 +184,7 @@ The next few days were spent studying how to track goblins, and mostly fucking a
 
 It was the dawn of the third day. Manderly entered his carriage, and surrounded by countless guards set off for Wickenden. The journey was incredibly slow, even for the party's standards, but eventually they did arrive. And all according to plan Mandarly had confronted the walrus-mustached lord that he had one chance left. Manderly announced the challenge and Pipar begrudgingly accepted. The race was on.
 
-## Hanging by a thread
+## The Hunt is On
 Pipar quickly left the dining hall and so did the group. They decided to head towards the northeast into the forest, hoping to find goblins in the same area where they were ambushed not so long ago. They hatched a plan to let one escape so they could follow him to his home.  
 After walking for about 4 hours Suki and Snass noticed a disturbance nearby, hiding behind trees and bushes. Loudly yelling that they were gonna set up camp was good enough for the goblins to start their attack.   
 They went down pretty easily until one was left. Goro dashed towards the loner and managed to grapple him. Grappling was not part of the initial plan, but he hoped they could threaten the living crap out of the creature for him to flee. But before he was able to communicate this plan to his companions Morthacai's deathly hand had already facefucked the life out of its body.
@@ -192,9 +192,19 @@ They went down pretty easily until one was left. Goro dashed towards the loner a
 With no Goblins to follow, it was now on Suki to trace their footprints back to a hideout. Her skills did not fail, because after a short while of walking they found a holed out hill of which the entrance was guarded by two more Goblins. The three regulars used their classic move of simultaneously shooting one guard while the other gets showered in blood, _Arrow Barrage - Blood Explosion_ (メニーアローズ爆発). An absolute success, every projectile hit the poor creature, enough force was generated to blow his entire body into smithereens.   
 While that happened Mortharai sent his ~~pokemon~~ snake familiar to distract the other guard with a _snake bite_ (スナクビト), distracting him enough to quickly kill him as well. With them out of the way the adventurers carefully treaded the slippery entrance of the cave.
 
-The adventurers moved into the darkness, well only goro actually. The rest had no trouble at all in the absence of light. Closely together they moved as one through the narrow passages. Throughout the cave there were very
-- kil mor gobls in kef
-- Lut hed
+The adventurers moved into the darkness, well only Goro actually. The rest had no trouble at all in the absence of light. Closely together they moved as one through the narrow passages. Throughout the cave were numerous even smaller passages going into the walls. Too small for our tiniest heroes, but exactly right for an average Goblin. They knew they weren't alone, all around them the manic sniggering of these unsophisticated creatures was heard, echoing throughout the cave. It wasn't until Snass felt their presence inside on of the crawlspaces that the fighting began. A couple of projectiles were shot into the dark holes, resulting in painful howls of perishing rascals.
+
+Goro, who stood in the wrong spot at the wrong time, got ambushed by three Golbins that appeared from the darkness. One by one they fucked him up, knocking him out. The other heroes continued to fight valiantly and quicly dealt with the annoying little bastard. The group regained posture after silencing the last sniggering scoundrel. Snass healed up those most in need of vitality in preparation for the showdown with the packleader.
+
+They continued towards the end of the cave passage where two more ordinary little shits and a bulky looking alpha were waiting for them, this was the showdown.  
+The first ones to go were the sidepieces. One was fataly struck by a bolt while the other got pushed into Snass' deathray by his leader. A couple of more shots did the trick to mortally wound the big fucker as well. Their victory felt... kinda underwhelming? Like he did throw a javelin, which was pretty cool, but that's mostly it. A strong Goblin is kinda like a polished turd in that respect.
+
+Snass found a locket on the leader, in it was a crude drawing of a Goblin. Apart from its former (presumably) sentimental value it looked pretty much worthless. The happy little Kobold subsequently started decapitating the leader to bring as evidence to the lords, it was gloriously brutal. While he was chopping away Goro went even deeper still into the cave, where he eventually found a subterranean lake. Close to the water was a large chest, which was filled with all kinds of goodies.   
+The head meanwhile was cleanly cut off of the torso, put in a bag, and handed to Suki. As the fastest of the four she would run back to Wickenden to show their bounty, it was still a race after all. As she went around the corner Goro regrouped with his two companions. He showed the loot he had found. A couple of fancy looking challices, and two strange potions which Snass identified as a health potionand a potion of climbing.   
+Their chitchat suddenly got interrupted when they heard the echoing shout of their female friend. It seems more trouble had found them.
+
+## Hanging by a Thread
+
 - kill bed nyt
 - retun
 - ded men in 3
