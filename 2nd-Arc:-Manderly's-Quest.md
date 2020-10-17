@@ -204,22 +204,28 @@ The head meanwhile was cleanly cut off of the torso, put in a bag, and handed to
 Their chit chat suddenly got interrupted when they heard the echoing shout of their female friend. It seems more trouble had found them.
 
 ## Hanging by a Thread
-An older looking knight with a big scar across his face stood with his entourage of soldiers and archer at the grassy field in front of the cave. Suki stopped in her tracks, like a deer caught in headlights. Immediately she called for her group.   
-Coming back empty handed to the man he was loyal to was not an option for the scarred man. He gave Suki a proposition, give him the goblin's head or he'll have to take it by force. The entire group had in the meantime assembled in front of their assailants. Suki passed the head back to her team without saying a word. It was clear that neither side was going to budge. The heroes tried to lure the attackers into the cave, but they were smart enough not to do that. "We'll wait outside", the knight said. 
+An older looking knight with a big scar across his face stood with his entourage of soldiers and archer on the grassy field in front of the cave. Suki stopped in her tracks, like a deer caught in headlights. Immediately she called for her group.   
+Coming back empty handed to the man he was loyal to was not an option for the scarred man. He gave Suki a proposition, give him the Goblin head or he'll have to take it by force. The rest of the group in the meantime had assembled in front of their assailants. Suki passed the head back to her team without saying a word. It was clear that neither side was going to budge. The heroes tried to lure the attackers into the cave, but the opposition was smart enough not to do that. "We'll wait outside", the knight said. 
 
-An embarrassing amount of time was spent discussing their course of attack. Everything from firebombs to magic snake attacks was discussed. Snass was in a bloodthirsty mood, so he cut off another goblin's head to use as decoy. Snass put it in a similar bag, with the addition of Mortharai's snake. He could use his familiar to cast spells from the snake's position.  
-They threw the decoy to one of the henchmen. When he opened the bag a mist of magic poison sprayed out of the snake, covering his face. He yelled out a painful screech, the fight was on.
+An embarrassing amount of time was spent inside the cave discussing their course of attack. Everything from firebombs to magic snake attacks was discussed. Snass was in a bloodthirsty mood, so he cut off another goblin's head to use as decoy. Snass put it in a similar bag, with the addition of the  snake familiar. Mortharai could use it to cast spells from the snake's position.  
+They threw the decoy to one of the henchmen. When he opened the bag a mist of magic poison sprayed from the snake's open jaw, covering his face. He yelled out a painful screech, the fight was on.
 
-Blades clashed and arrows flew, the field became more and more stained by blood and corpses. One member from both parties really had a bad day. Goro got knocked out again, this time by a skillful shot from the enemy wood-elf archeress whom had perched herself atop a tree.
-The unnamed knight wasn't doing that well himself, he had quite some trouble standing on his feet. His heavy armor made him somewhat imbalanced and the slippery grass beneath him certainly didn't help. Quickly into the charge he slipped and the grass betrayed him each subsequent time he tried to get up. A really embarrassing moment for a veteran like him.   
-An fierce battle ensued as he battled the ground beneath him. The white mage had his hands full carrying the team, Mortharai figured it a good time to go spelunking again, and Suki felt the consequences of not using her spells.
+Blades clashed and arrows flew, the field became more and more stained by blood and corpses. One member from either party really did not have their day. Goro got knocked out again, this time by a skillful shot from the enemy wood-elf archeress whom had perched herself atop a tree.
+The unnamed knight wasn't doing that well himself, he had quite some trouble standing on his feet. His heavy armor made him imbalanced and the wet grass beneath him certainly didn't help. Quickly into the charge he slipped and the grass betrayed him each subsequent time he tried to get up. A really embarrassing moment for a veteran like him. A fierce battle continued as he battled the ground beneath him. 
 
-It was quite a struggle to take the enemy team down, but in the end team Manderly prevailed. The heroes gathered themselves and healed up, before gathering around the angry, defeated knight. "I am prepared to die for my lord!" he shouted, but that was not for him to decide. The group discussed what they should do with him.  
-Goro proposed they could kill him just as easy as they did with Rodrick and dispose his body in the nearby raging river. It carry him to the north, far away from where they were.  
-Snass had better and even more brutal plans. This disgraced knight had not yet hit rock bottom. They would drag his ass back to Wickenden and show Pipar that his best is not good enough. **But not before brutally torturing him with holy magic that will cook him alive.** Snass made sure to make him suffer as much as possible while keeping him within an inch of his life. 
+The white mage had his hands full carrying the team, Mortharai figured it a good time to go spelunking again, and Suki felt the consequences of not using her spells.  
+It was quite a struggle to take the enemy team down, but in the end team Manderly prevailed. The heroes gathered themselves and healed up before gathering around the angry, defeated knight. "I am prepared to die for my lord!" he shouted, but that was not for him to decide. The group discussed what they should do with him.  
+Goro proposed they could kill him just as easy as they did with Rodrick and dispose his body in the nearby river. The strong current would cary him to the north, far away from where they were.  
+Snass had other, even more brutal plans. This disgraced knight had not yet hit rock bottom, they would drag his ass back to Wickenden and show Pipar that his best was not good enough. **But not before brutally torturing him with holy magic that will cook him alive.** Snass made sure to make him suffer as much as possible while keeping him within an inch of his life. 
 
-Scratch what was said earlier, **this** is the most brutal thing Snass had ever done. Goro was surprised to see such passionate unrestrained anger from a seemingly innocent Kobold. Goro felt a newfound respect and comradery for Snass, seeing now that there might be something more real and dark within him than he initially thought.  
-Weary and tired from battle they walked back through dead of night to finish their task.
+Scratch what was said earlier, **this** is the most brutal thing Snass had done up untill now. Goro was surprised to see such relentless vengeance from the seemingly innocent Kobold. Goro felt a newfound respect and comradery for Snass, seeing now that there might be something more real and dark within him than he initially thought.  
+Weary and tired from battle they walked back through the darkness to reach their 'finish' in time.
 
-- retun
-- ded men in 3
+It was still the dead of night when the adventurers reached castle Wickenden. It looked as gloomy now as it looked during daytime.  
+A single lonesome guard stood in the pouring rain at the entrance. The group approached him and explained they are back from a mission and wish to speak with the lords. The guard replied that lord Pipar was asleep and would not be woken up until the morning. He was unsure of Manderly's whereabouts, but last he heard he was seen at the back of the castle. The guard ignored the scorched body that was being dragged around, not his job to question it.
+
+The group crossed the courtyard and entered the backyard through a sidepassage. What they saw in the dim moonlight shocked them to their very core. An old man in a wheelchair (who they remembered being present at the dinner) sat in front of a big tree with very thick and strong branches, slowly shaking his head.   
+From the thickest branch a rope was tied, connecting to a still sillhoute of a person of bouldering physique. They didn't want to believe what they saw, but there was no mistaking it. Wendel Manderly was murdered.
+
+Shit was about to hit the fan big time.
+The dim moonlight could not illuminate 
