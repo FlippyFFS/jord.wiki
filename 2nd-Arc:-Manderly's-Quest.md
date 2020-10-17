@@ -201,10 +201,25 @@ The first ones to go were the sidepieces. One was fataly struck by a bolt while 
 
 Snass found a locket on the leader, in it was a crude drawing of a Goblin. Apart from its former (presumably) sentimental value it looked pretty much worthless. The happy little Kobold subsequently started decapitating the leader to bring as evidence to the lords, it was gloriously brutal. While he was chopping away Goro went even deeper still into the cave, where he eventually found a subterranean lake. Close to the water was a large chest, which was filled with all kinds of goodies.   
 The head meanwhile was cleanly cut off of the torso, put in a bag, and handed to Suki. As the fastest of the four she would run back to Wickenden to show their bounty, it was still a race after all. As she went around the corner Goro regrouped with his two companions. He showed the loot he had found,  couple of fancy looking challices and two strange potions which Snass identified as a health potion and a potion of climbing.   
-Their chitchat suddenly got interrupted when they heard the echoing shout of their female friend. It seems more trouble had found them.
+Their chit chat suddenly got interrupted when they heard the echoing shout of their female friend. It seems more trouble had found them.
 
 ## Hanging by a Thread
+An older looking knight with a big scar across his face stood with his entourage of soldiers and archer at the grassy field in front of the cave. Suki stopped in her tracks, like a deer caught in headlights. Immediately she called for her group.   
+Coming back empty handed to the man he was loyal to was not an option for the scarred man. He gave Suki a proposition, give him the goblin's head or he'll have to take it by force. The entire group had in the meantime assembled in front of their assailants. Suki passed the head back to her team without saying a word. It was clear that neither side was going to budge. The heroes tried to lure the attackers into the cave, but they were smart enough not to do that. "We'll wait outside", the knight said. 
 
-- kill bed nyt
+An embarrassing amount of time was spent discussing their course of attack. Everything from firebombs to magic snake attacks was discussed. Snass was in a bloodthirsty mood, so he cut off another goblin's head to use as decoy. Snass put it in a similar bag, with the addition of Mortharai's snake. He could use his familiar to cast spells from the snake's position.  
+They threw the decoy to one of the henchmen. When he opened the bag a mist of magic poison sprayed out of the snake, covering his face. He yelled out a painful screech, the fight was on.
+
+Blades clashed and arrows flew, the field became more and more stained by blood and corpses. One member from both parties really had a bad day. Goro got knocked out again, this time by a skillful shot from the enemy wood-elf archeress whom had perched herself atop a tree.
+The unnamed knight wasn't doing that well himself, he had quite some trouble standing on his feet. His heavy armor made him somewhat imbalanced and the slippery grass beneath him certainly didn't help. Quickly into the charge he slipped and the grass betrayed him each subsequent time he tried to get up. A really embarrassing moment for a veteran like him.   
+An fierce battle ensued as he battled the ground beneath him. The white mage had his hands full carrying the team, Mortharai figured it a good time to go spelunking again, and Suki felt the consequences of not using her spells.
+
+It was quite a struggle to take the enemy team down, but in the end team Manderly prevailed. The heroes gathered themselves and healed up, before gathering around the angry, defeated knight. "I am prepared to die for my lord!" he shouted, but that was not for him to decide. The group discussed what they should do with him.  
+Goro proposed they could kill him just as easy as they did with Rodrick and dispose his body in the nearby raging river. It carry him to the north, far away from where they were.  
+Snass had better and even more brutal plans. This disgraced knight had not yet hit rock bottom. They would drag his ass back to Wickenden and show Pipar that his best is not good enough. **But not before brutally torturing him with holy magic that will cook him alive.** Snass made sure to make him suffer as much as possible while keeping him within an inch of his life. 
+
+Scratch what was said earlier, **this** is the most brutal thing Snass had ever done. Goro was surprised to see such passionate unrestrained anger from a seemingly innocent Kobold. Goro felt a newfound respect and comradery for Snass, seeing now that there might be something real and dark within him.  
+Weary and tired from battle they walked back through dead of night to finish their task.
+
 - retun
 - ded men in 3
