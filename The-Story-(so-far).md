@@ -299,6 +299,6 @@ It was still the dead of night when the adventurers reached castle Wickenden. It
 A single lonesome guard stood in the pouring rain at the entrance. The group approached him and explained they are back from a mission and wish to speak with the lords. The guard replied that lord Pipar was asleep and would not be woken up until the morning. He was unsure of Manderly's whereabouts, but last he heard he was seen at the back of the castle. The guard ignored the scorched body that was being dragged around, not his job to question it.
 
 The group crossed the courtyard and entered the backyard through a sidepassage. What they saw in the dim moonlight shocked them to their very core. An old man in a wheelchair sat in front of a big tree with very thick and strong branches, slowly shaking his head.   
-From the thickest branch a rope was tied, connecting to a still sillhouette of a person of bouldering physique. They didn't want to believe what they saw, but there was no mistaking it. Wendel Manderly was murdered.
+From the thickest branch a rope was tied, connecting to a still silhouette of a person of boulderous physique. They didn't want to believe what they saw, but there was no mistaking it. Wendel Manderly was murdered.
 
 Shit was about to hit the fan big time.
