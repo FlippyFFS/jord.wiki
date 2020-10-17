@@ -218,7 +218,7 @@ It was quite a struggle to take the enemy team down, but in the end team Manderl
 Goro proposed they could kill him just as easy as they did with Rodrick and dispose his body in the nearby river. The strong current would cary him to the north, far away from where they were.  
 Snass had other, even more brutal plans. This disgraced knight had not yet hit rock bottom, they would drag his ass back to Wickenden and show Pipar that his best was not good enough. **But not before brutally torturing him with holy magic that will cook him alive.** Snass made sure to make him suffer as much as possible while keeping him within an inch of his life. 
 
-Scratch what was said earlier, **this** is the most brutal thing Snass had done up untill now. Goro was surprised to see such relentless vengeance from the seemingly innocent Kobold. Goro felt a newfound respect and comradery for Snass, seeing now that there might be something more real and dark within him than he initially thought.  
+Scratch what was said earlier, **this** is the most brutal thing Snass had done up untill now. Goro was surprised to see such relentless vengeance from the seemingly innocent Kobold. Goro felt a newfound respect and comradery for Snass.
 Weary and tired from battle they walked back through the darkness to reach their 'finish' in time.
 
 It was still the dead of night when the adventurers reached castle Wickenden. It looked as gloomy now as it looked during daytime.  
