@@ -4,24 +4,28 @@ On this page you can find information on many of the Lords and other people of s
 ### House Manderly
 The Manderly Household is the governing body of the Headlands. They are located in Whiteport. Sigil, a Trident with blue background.
 
-**Wendel Manderly**, Lord of Whiteport, and Warden of [The Headlands](https://github.com/LMiljak/jord/wiki/The-Headlands)
+**{Wendel Manderly}**, Lord of Whiteport, and Warden of [The Headlands](https://github.com/LMiljak/jord/wiki/The-Headlands), killed by hanging
+* His oldest son, 
 * His daughter, Walda Manderly
 * His youngest son, Willem Manderly, training with The Exioms
 * His household:
   * Faron, the steward
   * Ataz, the court wizard
   * Cefrey, a commander of The Headlands army
-* Houses sworn under him:
+* Lords/Knights sworn under him:
   * Vance Pipar, Lord of Wickenden
+    * His wife, creepily young
+    * Unknown Knight, imprisoned by party after goblin cave attack
     * Marco and Palu, two of his soldiers
+    * Unknown old man in a rollchair
   * {Rodrik}, former knight, killed by party
     * One of his guard, currently a captive of party
-    * Unnamed Warlock lover of Rodrick who dissapeard into the ground.
+    * Unnamed Warlock lover of Rodrick who disappeared into the ground.
   * Three knight-candidates: Goro Marmidas, Suki Sagelock, and Snass Coppersnout
   
 * His captives:
   * Draco, leader of the bandits who were on Asulam
-    * Micheal, bandit turned traitor
+    * Michael, bandit turned traitor
 * Citizens under his rule:
   * An old fisherman from Saltpans who was captured
 
