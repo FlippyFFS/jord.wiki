@@ -5,9 +5,9 @@ On this page you can find information on many of the Lords and other people of s
 The Manderly Household is the governing body of the Headlands. They are located in Whiteport. Sigil, a Trident with blue background.
 
 **{Wendel Manderly}**, Lord of Whiteport, and Warden of [The Headlands](https://github.com/LMiljak/jord/wiki/The-Headlands), killed by hanging
-* His oldest son, 
-* His daughter, Walda Manderly
-* His youngest son, Willem Manderly, training with The Exioms
+* His oldest son, Wilfred Manderly, Lord of Whiteport and acting Warden of The Headlands
+* His daughter, Walda
+* His youngest son, Willem, training with The Exioms
 * His household:
   * Faron, the steward
   * Ataz, the court wizard
@@ -15,9 +15,8 @@ The Manderly Household is the governing body of the Headlands. They are located 
 * Lords/Knights sworn under him:
   * Vance Pipar, Lord of Wickenden
     * His wife, creepily young
-    * Reynald De Chauteur, Attacked the party at goblin cave, got imprisoned and brought back to Wickenden. Killed by excecution
+    * {Sir Reynald De Chauteur}, Death by beheading for high treason
     * Marco and Palu, two of his soldiers
-    * Unknown old man in a rollchair
   * {Rodrik}, former knight, killed by party
     * One of his guard, currently a captive of party
     * Unnamed Warlock lover of Rodrick who disappeared into the ground.
@@ -39,15 +38,15 @@ Monks living in the Grey Mountains.
 Group of kobolds who believe a long-lost dragon named 'Aes' to be their deity.
 
 * [Snass Coppersnout](https://github.com/LMiljak/jord/wiki/Snass-Coppersnout), tasked with finding the dragon
-* Unnamed kobold who got rejected entry at the Manderly estate.
+* Unnamed kobold who got rejected entry at the Merman's Court.
 
 ### Other
 
 * {Unknown old woman}, who planned on sacrificing the Saltpans villagers for some ritual, killed by party
-* Will, older gentleman in a wheelchair. Suspected of being part in the hanging of Wendel Manderly
+* Will, older gentleman in a rollchair. Suspected of being part in the hanging of Wendel Manderly
 
 # Greygallows
 ### House Letma
 
-**{Hannah Letma}**, Matriarch of Castle Letma
-* Her daughter, Leraz Letma, currently in charge of Castle Letma.
+**Hannah Letma**, Lady of Castle Letma, missing
+* Her daughter, Heloise Letma, acting Lady of Castle Letma
