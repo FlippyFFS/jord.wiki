@@ -44,4 +44,10 @@ Group of kobolds who believe a long-lost dragon named 'Aes' to be their deity.
 ### Other
 
 * {Unknown old woman}, who planned on sacrificing the Saltpans villagers for some ritual, killed by party
+* Will, older gentleman in a wheelchair. Suspected of being part in the hanging of Wendel Manderly
 
+# Greygallows
+### House Letma
+
+**{Hannah Letma}**, Matriarch of Castle Letma
+* Her daughter, Leraz Letma, currently in charge of Castle Letma.
