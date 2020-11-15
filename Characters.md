@@ -15,7 +15,7 @@ The Manderly Household is the governing body of the Headlands. They are located 
 * Lords/Knights sworn under him:
   * Vance Pipar, Lord of Wickenden
     * His wife, creepily young
-    * Unknown Knight, imprisoned by party after goblin cave attack
+    * Reynald De Chauteur, Attacked the party at goblin cave, got imprisoned and brought back to Wickenden. Killed by excecution
     * Marco and Palu, two of his soldiers
     * Unknown old man in a rollchair
   * {Rodrik}, former knight, killed by party
