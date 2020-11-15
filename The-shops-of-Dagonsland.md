@@ -9,11 +9,11 @@ Below is a list of every shop, inn and other trades encountered by the party dur
 
 ### Huddington
 * "The Inn of Mint": a inn owned by Marta, an old woman who loves to chew on mint leaves. And has a friendly relationship with [Willem Manderlij](https://github.com/LMiljak/jord/wiki/The-Lords-of-Dagonsland)
-* "Huddington General Goods": Een general goods store.
-* "Unnamed Bakery":
+* "Huddington General Goods"
+* "Unnamed Bakery"
 
 ### Keyhole
 * "The Pilgrim's Accessories": A small general goods store.
 
 ### Unnamed town between The crossing and Huddington
-* The Gamblers Beds Inn
+* "The Gamblers Beds Inn"
