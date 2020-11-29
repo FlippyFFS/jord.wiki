@@ -55,6 +55,22 @@ They picked one that looked nice and ordered some dinner. Mortharai suggested to
 
 While everyone was in the process of getting drunk a young chap greeted them, it was Michael whom had helped them escape from Asulam. He joined their table to catch up. He was surprised to hear that the three he knew were knighted by the late Wendel. There was a slight hint of spitefulness in his words, but everyone was too drunk to notice (except for Suki, she technically can't get drunk but she was high on shrooms).  
 He asked if they'd heard what happened to all the bandits that were captured, but nobody knew what he was talking about.  
-"Every bandit had been hung, sentenced to death", he said. He laid his right hand on the table, three fingers were missing.  
+"Every bandit had been hung, sentenced to death", Michael explained. He laid his right hand on the table, three fingers were missing.  
 "Everyone except me, they questioned me and my role in your mission. They spared me, but took my fingers as a punishment. I can't find a job anywhere because of my hand... So now I'm fucking around getting drunk each day."  
-"Well Michael." said Goro, "You should be grateful that they didn't take more, you were a bandit after all." 
+"Well Michael." said Goro, "You should be grateful that they didn't take more, you were a bandit after all."  
+
+Suki sharply noticed the obvious discrepancy here and asked him how he was able to go on a drinking spree each night without any income.  
+"I got a load of money from a couple of people, enough to live comfortably for the rest of my life" Michael said. "A human man and a female Thiefling. All they wanted is some information about you guys."  
+Goro, as if magic, instantly sobered up on hearing this. His paranoia was already through the roof with the two fake writers showing interest in the heroes.  
+"What! What did you tell them?" Goro asked now in a more serious tone.  
+"Just about how you freed Asulam from the bandits. Oh and they were also interested in what you looked like so I told them that too."  
+Goro could no believe this shit. Michael had done it again, he pissed him right off as he did when they met.  
+"Do you know how stupid that is? After all we did to save you, you just sell us out to some creeps. It's no coincidence then that we were attacked by two strangers on our way here."   
+Michael started to feel bad and rightly so, but he was sure that the two attackers were not his fault. He told the Human and Thiefling that the heroes were not in Whiteport but out adventuring somewhere. If he knew more he could meet them in an inn somewhere. He forgot where but he knew that the inn had something with 'Sleepy' or 'Sleeping' in its name.  
+Goro heavily requested that he keep his mouth shut about them in the future, no one was to be trusted. Suddenly from across the table Snass pointed out that "hey, you're that bandit kid from Asulam! Michael right?" The knights of awkwardness strike again. 
+
+Michael left the table, and left the two more sober partymembers in a state of anxiousness. Snass and Mortharai were halfway through a bottle of wine, which Goro swiftly took away from under their noses. They have had enough for tonight, there were things to worry about again.  
+They probably would be fine in Whiteport, but they would share rooms just to be sure.
+
+## A Little Whiteport Vacation
+
