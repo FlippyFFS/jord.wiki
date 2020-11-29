@@ -4,7 +4,7 @@
 * ### [The Complete Saga](https://github.com/LMiljak/jord/wiki/The-Story-(so-far))
   * [1st Arc: Tutorial Island](https://github.com/LMiljak/jord/wiki/1st-Arc:-Tutorial-Island)
   * [2nd Arc: Manderly's Quest](https://github.com/LMiljak/jord/wiki/2nd-Arc:-Manderly's-Quest)
-  * [3rd Arc: A Scandal in Wickenden](https://github.com/LMiljak/jord/wiki/3rd-Arc:-A-Scandal-in-Wickenden)
+  * [3rd Arc: Letma Get This Story Straight](https://github.com/LMiljak/jord/wiki/3rd-Arc:-Letma-get-this-story-straight)
 
 * ### [World Map (so far)](https://github.com/LMiljak/jord/blob/master/jord.png) 
 It is recommended to *download* the image and then open it, so you are not restricted to GitHub's annoying small window where you have to scroll the image.
