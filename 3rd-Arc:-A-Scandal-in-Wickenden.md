@@ -44,3 +44,5 @@ The following day after breakfast was finished the group met up with the writers
 
 It wasn't much of a fight. Snass got magically suckerpunched, but other than that the two writers were dealt with fairly quick. Which begs the question, after the entire story they just heard, why did they think they even stood a chance. Goro checked their notebook just to be sure, but there was nothing of value to be found. Just the notes they took of their adventure. No hidden texts, no invisible ink, no magic. They burned it just to be sure, there was no way to know what their motivation was now that they were dead.  
 It was at that point that Snass had a shocking revelation, they had completely forgotten to watch the execution.
+
+# Session 8
