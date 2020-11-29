@@ -73,4 +73,4 @@ Michael left the table, and left the two more sober partymembers in a state of a
 They probably would be fine in Whiteport, but they would share rooms just to be sure.
 
 ## A Little Whiteport Vacation
-
+Everyone woke up without too much of a hangover surprisingly. Their next step was to visit Faron, Wendel's assistant.
