@@ -72,5 +72,17 @@ Goro heavily requested that he keep his mouth shut about them in the future, no 
 Michael left the table, and left the two more sober partymembers in a state of anxiousness. Snass and Mortharai were halfway through a bottle of wine, which Goro swiftly took away from under their noses. They have had enough for tonight, there were things to worry about again.  
 They probably would be fine in Whiteport, but they would share rooms just to be sure.
 
-## A Little Whiteport Vacation
-Everyone woke up without too much of a hangover surprisingly. Their next step was to visit Faron, Wendel's assistant.
+## A Short Whiteport Vacation
+Everyone woke up without too much of a hangover or surprise assaults. Their plan for the day was to get their knightly emblems. The group entered the palace and met up with Faron, the house steward. He handed the knights three discount coupons for the blacksmith. Goro also asked about information on the Manderly family tree, Faron referred him to the court wizard.   
+Ataz browsed through his great library and found a huge book listing every Manderly from the first one till now. Goro had a hunch that information on rollchair Will could be found here. It wasn't a good hunch, the only thing he was going on was that the name was similar to the current family naming scheme. Alas Goro found nothing on the guy, and gave up after a couple of minutes of browsing.  
+[STUFF ABOUT MORTHARAI]
+
+The gang went to the blacksmith, which was located left of the courtyard entrance. They met an older gent there, the muscular and spectacled blacksmith Antoin. It showed that he was an expert salesman too, he shared all kinds of ideas for upgrading the looks of their protective gear, sharing the fancy ways in which their coat of arms design could me integrated in their armor. What followed was the heroes standing outside the workshop for nearly an hour discussing the designs. The fatal blow to the makeover was the realization that Goro didn't know how to count his coins. He figured himself Mr. Moneybags who could pay for everyone's new gear, but he barely had enough money to buy his own stuff.   
+They ended up going only for the coat of arms badges. These were so cheap that the knights held on to their coupons for later. The badges would be ready to pick up within a week.  
+
+The gang did some more shopping, specifically for magic and magicrelated items. [CONTINUE]
+
+It was still a weeks wait, a week free to do their own thing. The group discussed what they could be doing in that time. Goro wanted them to find some work to get some cash, Snass on the other hand opted to just do literally nothing. And after a long discussion this was what they did.   
+The adventurers stood in the middle of the city square. Upon agreeing to Snass' idea they suddenly froze, standing there like intangible statues. Noone could see them, noone could touch them. They stood frozen at that exact spot for precicely seven days and seven nights, after which they continued their lives as if nothing happened. 
+
+[JOURNEY TO THE CENTER OF LETMA]
