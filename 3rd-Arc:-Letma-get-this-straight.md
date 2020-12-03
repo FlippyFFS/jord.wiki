@@ -85,7 +85,11 @@ The gang did some more shopping, specifically for magic and magic related items.
 The priest whom they showed the scroll to recognised it. There was a high probability that the scroll was actually written by them.  
 The content was kinda useless, so they sold it back to the church for a nice amount of coin.
 
-It was still a weeks wait, a week free to do their own thing. The group discussed what they could be doing in that time. Goro wanted them to find some work to fill up on cash, Snass on the other hand opted to just do literally nothing. And after a long discussion this was what they did.   
-The adventurers stood in the middle of the city square. Upon agreeing to Snass' idea they suddenly froze, standing there like intangible statues. No one could see them, no one could touch them. They stood frozen at that exact spot for precisely seven days and seven nights, after which they continued their lives as if nothing happened. 
+It was still a weeks wait, a week free to do their own thing. The group discussed what they could be doing in that time. Goro wanted them to find some work to fill up on cash, Snass on the other hand opted to just do literally nothing. And after a long discussion this was precisely what they did.   
+The adventurers stood in the middle of the city square. Upon agreeing to Snass' idea they suddenly froze, standing there like intangible statues. No one could see them, no one could touch them. They stood frozen at that exact spot for precisely seven days and seven nights, after which they continued their lives as if nothing happened. Nobody acknowledged the anomaly that just took place.
 
-[JOURNEY TO THE CENTER OF LETMA]
+They picked up their badges and decided their next course of action. They hit a dead end with their search for rollchairguy, and some strangers were looking into their current whereabouts. So they went somewhere new, somewhere they hadn't been before. The adventurers were off towards Castle Letma in the Greygallows.
+
+## When it rains, it pours
+Castle Letma is quite a ways away, so they got a cab to take them there. Sadly only some 30 miles north they hit another roadblock. A river stood in their way which the cab would not cross, a ferry would take to the other side but there was another problem. Their short travel summoned the rain, and the rain summoned more rain, and the river went wild. 
+
