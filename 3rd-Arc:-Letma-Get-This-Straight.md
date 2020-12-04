@@ -88,8 +88,34 @@ The content was kinda useless, so they sold it back to the church for a nice amo
 It was still a weeks wait, a week free to do their own thing. The group discussed what they could be doing in that time. Goro wanted them to find some work to fill up on cash, Snass on the other hand opted to just do literally nothing. And after a long discussion this was precisely what they did.   
 The adventurers stood in the middle of the city square. Upon agreeing to Snass' idea they suddenly froze, standing there like intangible statues. No one could see them, no one could touch them. They stood frozen at that exact spot for precisely seven days and seven nights, after which they continued their lives as if nothing happened. Nobody acknowledged the anomaly that just took place.
 
-They picked up their badges and decided their next course of action. They hit a dead end with their search for rollchairguy, and some strangers were looking into their current whereabouts. So they went somewhere new, somewhere they hadn't been before. The adventurers were off towards Castle Letma in the Greygallows.
+They picked up their badges and decided on their next course of action. They hit a dead end with their search for rollchairguy, and some strangers were looking into their current whereabouts. So they went somewhere new, somewhere they hadn't been before. The adventurers were off towards Castle Letma in the Greygallows.
 
 ## When it rains, it pours
-Castle Letma is quite a ways away, so they got a cab to take them there. Sadly only some 30 miles north they hit another roadblock. A river stood in their way which the cab would not cross, a ferry would take to the other side but there was another problem. Their short travel summoned the rain, and the rain summoned more rain, and the river went wild. 
+Castle Letma is quite a ways away, so the adventurers bravely took a cab. Sadly only some 30 miles north they hit another roadblock. A river stood in their way which the driver would not cross. A ferry could take to the other side, but there was another problem. Their short travel summoned the rain, and the rain summoned more rain, and the river flowed wild with outrage. The ferryman bluntly told them there was nay chance he'd risk his life crossing such raging stream. He pointed them in the direction of a nearby inn where they could wait for the storm to subside.
 
+A short but wet walk brought them to Ferrytown Inn, which confusingly was not in Ferrytown or even near it. The gang stayed there for a day, it's still raining. Another day passed, the storm is getting annoying now. The third night did bring a change, the storm they were stuck in just turned into a shitstorm. The group were still sharing two bedrooms, and Goro and Suki suddenly awoke when two strangers barged into theirs. A female Thiefling and male human, just as shitnugget Michael described.  
+The two baddies had their crossbows pointed between two pairs of eyes. Goro managed to slip one dagger into his sleeve before they were forced to put their hands where 'they' could see them.  
+The man grabbed a piece of paper from his pocket and looked at it.  
+"That's definitely him," he said. He looked at Goro and proudly proclaimed, "We finally found you, Gael!"  
+
+"You must be mistaken," the startled Halfling replied, "I'm not Gael and I don't know anyone who is. My name is Goro."
+"No funny business little guy. Are you meaning to tell me this isn't you?" The man held up the piece of paper towards Goro. On it was an expertly drawn portret. There was no mistaking it, that was Goro's face in his hands.  
+"I'll be honest that does look like me," Goro replied convincingly, "but you could say the same thing about most Halflings! Not to be rude, but we do look a lot like eachother. That could be any halfling you're holding up."  
+
+_In the meantime Suki was just kinda spectating, but the commotion had woken up their mates in the room nextdoor. Snass sensed something was wrong and woke Mortharai up._
+
+A smidge of doubt appeared in the man's face, but he quickly rubbed it off. "Bullshit. We spent a lot of time and money traning you, you know!?"  
+"Mate, I don't know! You've been following the wrong guy, but I can help you if you want. Let's just talk, who are you people and what did this 'Gael' do?"  
+"Stop. Messing. With. Us," the Thiefling said menicingly.  
+"Where did you get that fancy rapier from then?" the man questioned. "Or that nice crossbow?"  
+Goro plighted that, "The rapier was a workrelated gift from the government, the crossbow I actually bought myself."   
+The man had heard enough and readied his attack.  
+"No stop!" Goro panicked. "I serve duke Pilkington of Dagonsland and I can prove it!  
+
+But before Goro could prove anything the door to their room swung open. Snass and Mortharai sprung into action, blasting the bountyhunters with their spells. Goro took this opportunity to throw his hidden blade towards the thieflings head, but only hitting her shoulder, and to jump out of his sheets to grab his weapons. Suki didn't mind the comfort of her bed, so she grabbed her huge longbow and started shooting at the baddies while just laying there.  
+How long she had been high on shrooms nobody knew, but the effects are getting clearer by the day.  
+
+With four against two the bountyhunters stood no chance. As their bodies hit the floor so did peace return to the inn. Luckily they were the only ones that were staying there, so no other visitors were actually disturbed. The heroes looted the bodies, trying to find some information on them. Nothing of value was found. Goro did like the portrait the man had, so he took that for himself.
+
+Suki was still chilling in bed. She looked at her peers with raised eyebrows and spoke. "What the fuck?"
+ 
