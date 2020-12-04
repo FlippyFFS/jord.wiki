@@ -98,7 +98,7 @@ The two baddies had their crossbows pointed between two pairs of eyes. Goro mana
 The man grabbed a piece of paper from his pocket and looked at it.  
 "That's definitely him," he said. He looked at Goro and proudly proclaimed, "We finally found you, Gael!"  
 
-"You must be mistaken," the startled Halfling replied, "I'm not Gael and I don't know anyone who is. My name is Goro."
+"You must be mistaken," the startled Halfling replied, "I'm not Gael and I don't know anyone who is. My name is Goro."  
 "No funny business little guy. Are you meaning to tell me this isn't you?" The man held up the piece of paper towards Goro. On it was an expertly drawn portret. There was no mistaking it, that was Goro's face in his hands.  
 "I'll be honest that does look like me," Goro replied convincingly, "but you could say the same thing about most Halflings! Not to be rude, but we do look a lot like eachother. That could be any halfling you're holding up."  
 
