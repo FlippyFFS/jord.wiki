@@ -19,14 +19,16 @@ The Manderly Household is the governing body of the Headlands. They are located 
     * Marco and Palu, two of his soldiers
   * {Rodrik}, former knight, killed by party
     * One of his guard, currently a captive of party
-    * Unnamed Warlock lover of Rodrick who disappeared into the ground.
+    * Unnamed Warlock lover of Rodrick who disappeared into the ground
   * Three knight-candidates: Goro Marmidas, Suki Sagelock, and Snass Coppersnout
-  
-* His captives:
-  * Draco, leader of the bandits who were on Asulam
-    * Michael, bandit turned traitor
+      
 * Citizens under his rule:
-  * An old fisherman from Saltpans who was captured
+  * {Draco}, leader of the bandits who were on Asulam, hanged
+    * Michael, bandit turned traitor, lost three of his fingers
+  * Antoin, a master blacksmith from Whiteport
+  * Feinstein, a gnome jewelry store owner in Whiteport
+  * Berend, a fletcher from De Berenjager in Whiteport
+  * Martha, innkeeper from The Inn of the Mint, in Huddington
 
 ### The Exioms
 Monks living in the Grey Mountains.
@@ -42,6 +44,8 @@ Group of kobolds who believe a long-lost dragon named 'Aes' to be their deity.
 
 ### Other
 
+* {David van Propria}, a supposed writer, killed by party
+  * His supposed assistent, {Ryan}, killed by party
 * {Unknown old woman}, who planned on sacrificing the Saltpans villagers for some ritual, killed by party
 * Will, older gentleman in a rollchair. Suspected of being part in the hanging of Wendel Manderly
 
