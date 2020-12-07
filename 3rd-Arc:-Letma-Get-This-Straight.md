@@ -123,7 +123,7 @@ Suki was still chilling in bed. She looked at her peers with raised eyebrows and
 ## Ain't no rivers wild enough
 "Care to explain yourself, Goro?" Suki questioned.  
 "I'm as confounded as you to who these people are," Goro answered in a steadfast manner.  
-The two of them bickered on for a short while until another lady barged into their room, they recognized her as the innkeeper. She was horrified by the sight in front of her and immediately started squawking in a high-pitched glassbursting pitch.  
+The two of them bickered on for a short while until another lady barged into their room, they recognized her as the innkeeper. She was horrified by the sight in front of her and immediately started squawking in a glass-burstingly high pitch.  
 "WHAT HAVE YOU DONE! I KNEW I SHOULD HAVE LET **YOUR KIND** STAY HERE, I WANT YOU OUT IMMEDIATELY!"  
 
 Like deer in headlights the heroes stared at the innkeeper. Snass was the first one to break the silence with a magnificent retort.  
