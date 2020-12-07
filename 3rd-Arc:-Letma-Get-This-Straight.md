@@ -130,7 +130,7 @@ Like deer in headlights the heroes stared at the innkeeper. Snass was the first 
 "Kinda harsh to say that about Halflings, lady. There's no need for discrimination."  
 The innkeep kept on yelling. "I WANT YOU ALL OUT! THE LOT OF YE!"   
 "Sure, we'll do that," Goro tried to reason. "but should we help rid the bodies first?"  
-Suki quickly added to that, "And could we also get refunds because we only stayed half a night?"
+Suki quickly added to that, "And could we also get refunds because we only stayed half a night?"  
 "OUT! OUT! OUT! OUT! OUT! OUT! OUT! NOW!!" the innkeeper squeeled.  
 
 The group quickly packed their stuff and left the building. Even the power of sassiness could aid them with this battle.
