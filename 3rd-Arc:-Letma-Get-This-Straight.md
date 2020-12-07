@@ -118,4 +118,25 @@ How long she had been high on shrooms nobody knew, but the effects are getting c
 With four against two the bountyhunters stood no chance. As their bodies hit the floor so did peace return to the inn. Luckily they were the only ones that were staying there, so no other visitors were actually disturbed. The heroes looted the bodies, trying to find some information on them. Nothing of value was found. Goro did like the portrait the man had, so he took that for himself.
 
 Suki was still chilling in bed. She looked at her peers with raised eyebrows and spoke. "What the fuck?"
- 
+
+# Session 9
+## Ain't no rivers wild enough
+"Care to explain yourself, Goro?" Suki questioned.  
+"I'm as confounded as you to who these people are," Goro answered in a steadfast manner.  
+The two of them bickered on for a short while until another lady barged into their room, they recognized her as the innkeeper. She was horrified by the sight in front of her and immediately started squawking in a high-pitched glassbursting pitch.  
+"WHAT HAVE YOU DONE! I KNEW I SHOULD HAVE LET **YOUR KIND** STAY HERE, I WANT YOU OUT IMMEDIATELY!"  
+
+Like deer in headlights the heroes stared at the innkeeper. Snass was the first one to break the silence with a magnificent retort.  
+"Kinda harsh to say that about Halflings, lady. There's no need for discrimination."  
+The innkeep kept on yelling. "I WANT YOU ALL OUT! THE LOT OF YE!"   
+"Sure, we'll do that," Goro tried to reason. "but should we help rid the bodies first?"  
+Suki quickly added to that, "And could we also get refunds because we only stayed half a night?"
+"OUT! OUT! OUT! OUT! OUT! OUT! OUT! NOW!!" the innkeeper squeeled.  
+
+The group quickly packed their stuff and left the building. Even the power of sassiness could aid them with this battle.
+The outside was still pitchblack, cold, and within minutes they were drenched. They quickly found the driest possible place in the nearby forest and tried to get through this godforsaken night in peace.  
+The group woke up to more rain. Suki did the usual and scavenged the forest for something edible. On her hunt for berries an old man approached her. Like her he was also looking to find some breakfast. He asked if perhaps she was one of the people who got kicked out of the inn last night. The innkeep had been blabbering about it all morning to everyone she knew.  
+Suki sheepishly confirmed this, but the old man wasn't one to judge. He figured she and the other were probably travelling and needed to get to ferrytown. Old man river offered his boatservices to the troubled adventurers as he knew most other ferries wouldn't dare cross during this storm, but he was confident in his experiences. He told Suki where to find him and went back is own way.
+
+Suki rejoined the group and they discussed their next steps. 
+
