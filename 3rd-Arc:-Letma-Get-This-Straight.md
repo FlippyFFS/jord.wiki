@@ -170,6 +170,14 @@ The old captain of the dinky vessel was kindly paid and tipped by the adventurer
 
 ## Letma Give You a Warm Welcome
 Shortly after the heroes arrived at Ferrytown they storm settled and the rain stopped. Snass was pissed, for it seemed the gods were playing cruel tricks on them. There was no reason to stay longer then needed there. They made haste towards their destination to the west. Their journey was quick. As they crossed into the Greygallows the trees and fields began to lose their colour, the settlements felt less friendly. The Greygallows really did feel 'grey' in some ways.   
-There was some smalltalk while they travelled. Goro asked if "anyones feels like they aren't really walking, but that the world kind of moves around them?" Nobody answered like usual. Goro never did get an answer on whether Harpies lay eggs.
+There was some smalltalk while they travelled. Goro asked if "anyone feels like they aren't really walking, but that the world kind of moves around them?" Nobody answered like usual. Goro never did get an answer on whether Harpies lay eggs.
 
-Pretty soon they arrived at Castle Letma. 
+Pretty soon they arrived at Castle Letma, located near the town market.  
+A guard at the entrance asked them their business. 
+Goro felt the eyes of his peers focused on him, so he stepped forward.
+"Hi there, we are...visiting Lady Letma."
+The guard raised his right eyebrow silently.
+"We're on a... businesstrip from House Manderly. Just checking up on stuff, you know how it is."
+The guard looks up bored. "Carry on."
+
+The group enter the castle
