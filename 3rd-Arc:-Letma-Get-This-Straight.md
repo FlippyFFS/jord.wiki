@@ -133,10 +133,43 @@ The innkeep kept on yelling. "I WANT YOU ALL OUT! THE LOT OF YE!"
 Suki quickly added to that, "And could we also get refunds because we only stayed half a night?"  
 "OUT! OUT! OUT! OUT! OUT! OUT! OUT! NOW!!" the innkeeper squeeled.  
 
-The group quickly packed their stuff and left the building. Even the power of sassiness could aid them with this battle.
-The outside was still pitchblack, cold, and within minutes they were drenched. They quickly found the driest possible place in the nearby forest and tried to get through this godforsaken night in peace.  
+The group quickly packed their stuff and left the building. Even the power of sassiness could aid them against this foe.
+The outside was still pitchblack and cold, within minutes they were drenched. Quickly they found the driest possible place in the nearby forest and tried to get through this godforsaken night in peace.  
 The group woke up to more rain. Suki did the usual and scavenged the forest for something edible. On her hunt for berries an old man approached her. Like her he was also looking to find some breakfast. He asked if perhaps she was one of the people who got kicked out of the inn last night. The innkeep had been blabbering about it all morning to everyone she knew.  
-Suki sheepishly confirmed this, but the old man wasn't one to judge. He figured she and the other were probably travelling and needed to get to ferrytown. Old man river offered his boatservices to the troubled adventurers as he knew most other ferries wouldn't dare cross during this storm, but he was confident in his experiences. He told Suki where to find him and went back is own way.
+Suki sheepishly confirmed this, but the old man wasn't one to judge. He figured she and her companions were probably travelling and needed to get to ferrytown. Old man river offered his boatservices to the troubled adventurers as he knew most other ferries wouldn't dare cross during this storm, but he was confident in his experiences. He told Suki where to find him and went back is own way.
 
-Suki rejoined the group and they discussed their next steps. 
+Suki rejoined the group and they discussed their next steps while they ate. There was lot's of back and forth, but they concluded that the old man was their only realistic option. The storm could still go on for days, and there were still some bad folk hunting for them mind you. Taking a different route would add weeks if not months to their journey.  
+Snass however was fine with whatever other plan, the little Kobold was still terrified of open waters. Goro had a little heart-to-heart with him to calm his nerves. Goro promised Snass they would do everything necessary to keep him safe on the trip, keep close to eachother, keep eachother tethered with rope. The boat would probably have some cabin to stay dry. Afterward he would be rewarded with any food he wanted.
+The words seemed to get through to Snass and finally he too agreed to set sail.
 
+The gang went to the old man's boathouse. Moored near it was a dinky little wooden boat - no cabin - that had room for about 6 people. Everyone looked at the little vessel in silence, doubt manifesting itself again within them. 
+"This is it?" Goro asked nobody in particular.  
+"Seems so," Suki replied.  
+"Shit... Well I don't really care if I get to the other bank dead or alive, let's go then" Goro proclaimed crestfallen. Snass was visibly shook after hearing that. 
+
+The old man came out to greet them.  
+"Hello there folks, you come here to cross over to the other side?"  
+These were not the best words to calm Snass down.  
+
+Suki greeted him back.  
+"Hi, yeah we spoke earlier today. We would like to use your services."  
+Goro interjected, "Is that the boat that will take us?" Pointing towards the dinky vessel.  
+"Yessiree, that there is my lil' ol' trustworthy."  
+"And you're sure that thing will survive the trip?"  
+"Oh cerainly it will! I've done this trip thousands a times. Hundreds o' thousands a times!" the man stated confidently.  
+"A hundred thousand times? That's a lot," Mortharai said.  
+"Hundreds, or thousands." The man repeated.   
+The group looked at eachother.  
+Goro sighed. "Let's strap in."
+
+The group got into the boat and everyone except Mortarai secured themselves with rope. Mortarai was too cool for rope.  
+Snass climbed onto Suki's neck, wrapped in with still more rope. Lot's of rope everywhere. Secured like professional BDSM-practioners they set off onto wild waves.  
+They really were the only ones on the river, and all seemed to be going well. One big wave did hit them hard which could have caused trouble, but everyone held on. Even Mortharai, he was too cool to be knocked off a boat.
+After about an hour they set foot again on solid ground. Snass retracted his claws from Suki's neck and jumped down to the ground. The little Kobold yet again overcame on of his greatest challanges.  
+The old captain of the dinky vessel was kindly paid and tipped by the adventurers. He could once again go back home to provide for his wife.
+
+## Letma Give You a Warm Welcome
+Shortly after the heroes arrived at Ferrytown they storm settled and the rain stopped. Snass was pissed, for it seemed the gods were playing cruel tricks on them. There was no reason to stay longer then needed there. They made haste towards their destination to the west. Their journey was quick. As they crossed into the Greygallows the trees and fields began to lose their colour, the settlements felt less friendly. The Greygallows really did feel 'grey' in some ways.   
+There was some smalltalk while they travelled. Goro asked if "anyones feels like they aren't really walking, but that the world kind of moves around them?" Nobody answered like usual. Goro never did get an answer on whether Harpies lay eggs.
+
+Pretty soon they arrived at Castle Letma. 
