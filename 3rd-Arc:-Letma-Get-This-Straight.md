@@ -180,4 +180,9 @@ The guard raised his right eyebrow silently.
 "We're on a... businesstrip from House Manderly. Just checking up on stuff, you know how it is."
 The guard looks up bored. "Carry on."
 
-The group enter the castle doors into a big hall where a middle-aged lady stood talking to a older white-haired man.
+The adventurers enter the castle doors into a big hall where a middle-aged lady stood talking to a older silver-haired man. The two quickly noticed the weird group of strangers standing in the hall. The man went away whilst the lady approached them.  
+The adventurers introduced themselves as knights from house Manderly who were visiting due to an ongoing investigation.  
+After the lady introduced herself as Hannah Letma, lady of house Letma, she asked, "And what kind of investigation would that be?"
+The gang just spilled the beans right then and there and haphazardly told her pretty much everything. Their defeat of the old enchantress on Asulam, the ring they found on her body with the Letma crest, and the death of lord Manderly.
+
+Hannah
