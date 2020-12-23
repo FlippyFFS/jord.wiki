@@ -180,4 +180,4 @@ The guard raised his right eyebrow silently.
 "We're on a... businesstrip from House Manderly. Just checking up on stuff, you know how it is."
 The guard looks up bored. "Carry on."
 
-The group enter the castle
+The group enter the castle doors into a big hall where a middle-aged lady stood talking to a older white-haired man.
