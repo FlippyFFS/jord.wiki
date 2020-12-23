@@ -115,7 +115,7 @@ The man had heard enough and readied his attack.
 But before Goro could prove anything the door to their room swung open. Snass and Mortharai sprung into action, blasting the bountyhunters with their spells. Goro took this opportunity to throw his hidden blade towards the thieflings head, but only hitting her shoulder, and to jump out of his sheets to grab his weapons. Suki didn't mind the comfort of her bed, so she grabbed her huge longbow and started shooting at the baddies while just laying there.  
 How long she had been high on shrooms nobody knew, but the effects are getting clearer by the day.  
 
-With four against two the bountyhunters stood no chance. As their bodies hit the floor so did peace return to the inn. Luckily they were the only ones that were staying there, so no other visitors were actually disturbed. The heroes looted the bodies, trying to find some information on them. Nothing of value was found. Goro did like the portrait the man had, so he took that for himself.
+With four against two the bountyhunters stood no chance. As their bodies hit the floor so did peace return to the inn. Luckily they were the only ones that were staying there, so no other visitors were actually disturbed. The heroes looted the bodies, trying to find some information on them. Nothing of value was found. Goro did like the portrait the man had of him, so he took that for himself.
 
 Suki was still chilling in bed. She looked at her peers with raised eyebrows and spoke. "What the fuck?"
 
