@@ -187,4 +187,12 @@ The gang just spilled the beans right then and there and haphazardly told her pr
 
 Hannah stared silently for a moment, processing all information.  
 "Follow me. We have some things to discuss," she said, leading the group of strange knights down a flight of stairs and through a thick wooden door.  
-They had been led into what looked like an alchemists laboratory. Bottles and vials in different kinds of shapes and colors filled the surfaces of every table.  
+They had been led into what looked like an alchemists laboratory. Bottles and vials in different shapes and colors filled the surfaces of every table.  
+
+The door closed. Hannah turned to the group raising her little crossbow.   
+"Whoah, hold on. You don't want to do that," Goro stammered.  
+"You don't understand, I have to. I haven't a choice," Hannah said almost trembling.  
+"Listen, if you shoot that thing I can assure you things will not end well for you. We are not here to fight you, we just need to talk," Goro said as he slowly stepped forward. He made a swift movement at the end of his sentence, snatching the crossbow from her hand, and simultaneously also grabbing the one next to her on the table. 
+
+"I need to know if I can trust you," Hanna pleaded.  
+"If you please, could you drink this potion?" She said after grabbing a potion from 
