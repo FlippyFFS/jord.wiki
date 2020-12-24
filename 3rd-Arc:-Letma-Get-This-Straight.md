@@ -190,9 +190,9 @@ Hannah stared silently for a moment, processing all information.
 They had been led into what looked like an alchemists laboratory. Bottles and vials in different shapes and colors filled the surfaces of every table.  
 
 The door closed. Hannah turned to the group raising her little crossbow.   
-"Whoah, hold on. You don't want to do that," Goro stammered.  
+"Whoah, hold on. You don't want to do that," Goro stammered. Right as he said that a bolt shot straight for his forehead, neatly nestling itself into his skull but luckily not pearsing it.  
 "You don't understand, I have to. I haven't a choice," Hannah said almost trembling.  
-"Listen, if you shoot that thing I can assure you things will not end well for you. We are not here to fight you, we just need to talk." Goro said as he slowly stepped forward. He made a swift movement at the end of his sentence, snatching the crossbow from her hand, and simultaneously also grabbing the one next to her on the table. 
+"Listen, if you shoot that thing again I can assure you things will not end well for you. We are not here to fight you, we just need to talk." Goro said as he slowly stepped forward. He made a swift movement at the end of his sentence, snatching the empty crossbow from her hand, and simultaneously also grabbing the loaded one next to her on the table. 
 
 "I need to know if I can trust you," Hannah pleaded.  
 "If you please, could you drink this potion?" She said after grabbing a bottle from one of the tables and offering it to Goro.  
@@ -202,7 +202,7 @@ Goro looked at her blankly. "You know how suspicious this sounds right? Like, yo
 Goro questionably looked back to his companions. Suki just shrugged, she already had a habit of ingesting strange hallucinogens. Mortharai offered to try detect any magic within the bottle, none was found. Snass offered up his nose to identify it, sadly he could not. The smell was familiar though. A lavender like smell he swore he smelled before.  
 "Well, bottom's up I guess," said Goro, ready to chug it away.   
 "Don't drink the whole thing! You just need a sip," Hannah said quickly before the entire bottle was emptied.  
-Goro swallowed the strange liquid. It was thicker then he expected. The bottle was passed around untill everyone had their share.
+Goro swallowed the strange liquid. It was thicker then he expected. The bottle was passed around until everyone had their share.
 
 "Good," Hannah said. "What you just drank was a potion of protection against specific enchanting magic. The woman you defeated on Asulam, did she happen to have a book with her?"   
 "Well, yes she did. She used it to protect herself and to attack us. The thing was damn neer untouchable," Suki replies.  
@@ -216,7 +216,14 @@ Hannah started explaining that the old woman was her mother and previous Lady of
 The symbol of the book represents Straus, the god of storms and madness. The book itself has a strange quality, it can protect itself. It enchants anyone who whishes harm upon it or its bearer.  
 
 "So you see, this potion nullifies the enchantment cast by the book. If you were under its spell you would've certainly tried to kill me to protect it."
-Snass with sudden excitement interjects. "Oh I recognise it now! I know where I smelled this before!! The old man in the rollchair drank something from his flask that smelled exactly like this!"  
+Snass with sudden excitement interjects. "Oh I recognize it now! I know where I smelled this before!! The old man in the rollchair drank something from his flask that smelled exactly like this!"  
 "That's the guy who presumably killed Lord Wendel," Goro added.
 
-Hannah continues. "I'm certain my mother got the book from one of our two advisors 
+Hannah continues. "I'm certain my mother got the book from our advisors, Romuald and Firmin. I can't trust them, or anyone for that matter. You four are the first ones I've ever told this to. If you wish to investigate this matter further, I would advise you to follow them. I know they have secret meetings, but I don't know where and what for.  
+They'll be done with work soon, that will be your chance. Please be careful and stay out of sight. We need to get to the bottom of this before something terrible happens."  
+
+The gang all agreed, this was the lead they were looking for. This expositiondump showed them that everyhing up until now was connected, and it was far from over.
+
+"Oh and Goro," Hannah said just as they were about to leave. "I'm sorry for shooting you in the face, please have this health potion."
+
+## Letma grab some chicken
