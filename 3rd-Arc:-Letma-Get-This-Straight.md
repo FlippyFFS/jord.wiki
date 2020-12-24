@@ -264,7 +264,7 @@ The sounds of battle echoed through the stone tunnels, curious to what's going o
 Romuald fled deeper into the tunnels. After a final wave of summoned enemies they reached the end of the tunnels. Romuald and an accompanying Halfling stood out of reach on a raised plateau. At least he thought so, what he didn't know was that these heroes lived by the rule 'shoot fist, ask questions later'. Immediately the gang started firing arrows, bolts and spells at them, somewhat successfully. Romuald retreated as far back as he could to stay out of line of sight.   
 Goro and Snass climbed up onto the plateau to fight up close while Suki and Mortharai kept at it from a distance. Through the heat of battle Romuald did not survive. Only time will tell what consequences that will bring. His Halfling sidekick got knocked-out.   
 
-On Romuald's bled out person Goro found a letter that read:
+On Romuald's bled out person Goro found a letter that read:  
 _Greetings Romuald/Firmin._
 
 _You will be glad to know that your letter of recommendation on the advancement of Corrin was to our liking. Considering we also have a member whom is advanced enough for accession, we would like to propose to hold the two accession ceremonies simultaneously. We understand that your work is of utmost importance, therefor our advise is to let him come on his own. Because we wouldn't be able to recognize Corrin we have sent with this letter a golden insignia to use as identification.  
