@@ -242,17 +242,21 @@ Goro entered the local butchershop.
 "Ah yes, good point!" Goro proclaimed while choking in his own spit. "So, where would I be able to find a live chicken?"  
 "There's a farm not far from here where I get my meat from. You probably passed it on your travels.  
 "Great! Well in that case I'd like to buy... 4 drumsticks. Dead this time."  
-It's safe to say that the local butcher had never met a more peculier customer.
+It's safe to say that the local butcher had never met a more peculiar customer.
 
 Goro met up with the group.  
 "Well he didn't have a live chicken sadly, but I got you some drumsticks for now! You'll get an alive one later when we find one."
 "Snass was still overjoyed.   
-"These are all for me! Thats very kind, but I like to share. You bought four so we can all have one."  
+"These are all for me! That's very kind, but I like to share. You bought four so we can all have one."  
 So Goro gave everyone a drumstick.  
 In summary, there are now four weird strangers awkwardly standing outside of a butcher shop all holding a raw piece of chicken. They hadn't noticed, but other people were actively avoiding them.   
 Surprisingly no one except Snass was that particularly hungry. 
 
 ## Letma follow you for a while
-Soon at dusk they noticed the silver-haired advisor leave the castle. They recognised this one as Romuald. The gang held their distance and followed him to a house. Snass did a quick vibe-check, but felt nothing suspicious inside.  
+Soon at dusk they noticed the silver-haired advisor leave the castle. They recognized this one as Romuald. The gang held their distance and followed him to a house. Snass did a quick vibe-check, but felt nothing suspicious inside.  
 Romuald left surprisingly quickly, almost spotting the poorly hidden knights. He entered an old shack further down the road. When the gang entered behind him they found nothing. Just an abandoned shack.   
-Snass did another vibe-check and this time he did find something weird. He felt some sort of tnnel system beneath the ground. After some rummaging they discovered a hidden entrence behind closet drawers.
+Snass did another vibe-check and this time he did find something weird. He felt some sort of tunnelsystem underneath the ground. After some rummaging they discovered a hidden entrance behind closet drawers.
+
+Instead of all going in guns blazing Mortharai came up with the idea of an inconspicuous scout. He summoned his snake familiar to explore the cave while the heroes hid in some bushes.  
+Not far for the tunnel entrance the slithering scout came upon a big green beaked dinosaur-looking creature. It didn't take long for the familiar to become a snack. At the very least the heroes knew somewhat what to expect.
+
