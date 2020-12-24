@@ -185,4 +185,6 @@ The adventurers introduced themselves as knights from house Manderly who were vi
 After the lady introduced herself as Hannah Letma, lady of house Letma, she asked, "And what kind of investigation would that be?"
 The gang just spilled the beans right then and there and haphazardly told her pretty much everything. Their defeat of the old enchantress on Asulam, the ring they found on her body with the Letma crest, and the death of lord Manderly.
 
-Hannah
+Hannah stared silently for a moment, processing all information.  
+"Follow me. We have some things to discuss," she said, leading the group of strange knights down a flight of stairs and through a thick wooden door.  
+They had been led into what looked like an alchemists laboratory. Bottles and vials in different kinds of shapes and colors filled the surfaces of every table.  
