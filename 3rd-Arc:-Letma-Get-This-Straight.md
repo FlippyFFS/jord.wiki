@@ -258,5 +258,5 @@ Romuald left surprisingly quickly, almost spotting the poorly hidden knights. He
 Snass did another vibe-check and this time he did find something weird. He felt some sort of tunnelsystem underneath the ground. After some rummaging they discovered a hidden entrance behind closet drawers.
 
 Instead of all going in guns blazing Mortharai came up with the idea of an inconspicuous scout. He summoned his snake familiar to explore the cave while the heroes hid in some bushes.  
-Not far for the tunnel entrance the slithering scout came upon a big green beaked dinosaur-looking creature. It didn't take long for the familiar to become a snack. At the very least the heroes knew somewhat what to expect.
+Not far for the tunnel entrance the slithering scout came upon a big green beaked dinosaur-looking creature. It didn't take long for the familiar to become a snack. At the very least the heroes knew a bit of what they could expect.
 
