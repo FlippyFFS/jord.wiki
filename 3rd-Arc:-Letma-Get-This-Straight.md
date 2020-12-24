@@ -257,6 +257,19 @@ Soon at dusk they noticed the silver-haired advisor leave the castle. They recog
 Romuald left surprisingly quickly, almost spotting the poorly hidden knights. He entered an old shack further down the road. When the gang entered behind him they found nothing. Just an abandoned shack.   
 Snass did another vibe-check and this time he did find something weird. He felt some sort of tunnelsystem underneath the ground. After some rummaging they discovered a hidden entrance behind closet drawers.
 
-Instead of all going in guns blazing Mortharai came up with the idea of an inconspicuous scout. He summoned his snake familiar to explore the cave while the heroes hid in some bushes.  
-Not far for the tunnel entrance the slithering scout came upon a big green beaked dinosaur-looking creature. It didn't take long for the familiar to become a snack. At the very least the heroes knew a bit of what they could expect.
+Instead of everyone going in guns blazing Mortharai came up with the idea of an inconspicuous scout. He summoned his snake familiar to explore the cave while the heroes hid in some bushes.  
+Not far for the tunnel entrance the slithering scout came upon a big green beaked dinosaur-looking creature (let's call it a Clannfear). It didn't take long for the familiar to become its snack. At the very least the heroes knew a bit more of what they could find down there.
+The tunnels brought them many more encounters then they expected.
 
+After defeating the Clannfear it dissolved into thin air. A summoned creature, someone placed it their as a guard. Continuing further into the tunnels they met another, accompanied by Scamps. After trading some hits they too dissolved.  
+The sounds of battle echoed through the stone tunnels, curious to what's going on someone peeked around the corner. There goes their plan to stay undetected, because now they stood eye to eye with Romuald. Considering his "Shit." reaction it was clear that he recognised them as the strangers from the castle.   
+Romuald fled deeper into the tunnels. After a final wave of summoned enemies they reached the end of the tunnels. Romuald and an accompanying Halfling stood out of reach on a raised plateau. At least he thought so, what he didn't know was that these heroes lived by the rule 'shoot fist, ask questions later'. Immediately the gang started firing arrows, bolts and spells at them, somewhat succesfully. Romuald retreated as far back as he could to stay out of line of sight.   
+Goro and Snass climbed up onto the plateau to fight up close while Suki and Mortharai kept at it from a distance. Through the heat of battle Romuald did not survive. Only time will tell what consequences that will bring. His Halfling sidekick got knocked-out.   
+
+On Romuald's bled out person Goro found a letter that read:
+_Greetings Romuald/Firmin.  
+
+You will be glad to know that your letter of recommendation on the advancement of Corrin was to our liking. Considering we also have a member whom is advanced enough for accession, we would like to propose to hold the two accession ceremonies simultaniously. We understand that your work is of utmost importance, therefor our advise is to let him come on his own. Because we wouldn't be able to recognise Corrin we have sent with this letter a golden insigna to use as identification.  
+The ceremony starts at sunset the first day after a full moon. We request of him to arrive early at the Dead Lake, so we'll have plenty of time to give him a tour first._
+
+It hasn't been signed by the sender. Only one way to find out. One of the heroes will be the Corrin they expect.
