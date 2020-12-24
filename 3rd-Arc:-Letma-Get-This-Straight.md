@@ -236,4 +236,23 @@ The gang stood in the marketplace, just outside the castle. They had some time t
 "Ah yes, sure buddy. Let's go get one right now." Goro said, unsure where he would actually find one.  
 Snass' tail wiggle went into maximum overdrive.
 
-Goro entered the local butchers 
+Goro entered the local butchershop.  
+"Good day sir, I'd like to buy an entire chicken. Alive please."  
+"Do I look like I have live animals back here?" The butcher replied. "I'm a butcher, I sell dead meat."  
+"Ah yes, good point!" Goro proclaimed while choking in his own spit. "So, where would I be able to find a live chicken?"  
+"There's a farm not far from here where I get my meat from. You probably passed it on your travels.  
+"Great! Well in that case I'd like to buy... 4 drumsticks. Dead this time."  
+It's safe to say that the local butcher had never met a more peculier customer.
+
+Goro met up with the group.  
+"Well he didn't have a live chicken sadly, but I got you some drumsticks for now! You'll get an alive one later when we find one."
+"Snass was still overjoyed.   
+"These are all for me! Thats very kind, but I like to share. You bought four so we can all have one."  
+So Goro gave everyone a drumstick.  
+In summary, there are now four weird strangers awkwardly standing outside of a butcher shop all holding a raw piece of chicken. They hadn't noticed, but other people were actively avoiding them.   
+Surprisingly no one except Snass was that particularly hungry. 
+
+## Letma follow you for a while
+Soon at dusk they noticed the silver-haired advisor leave the castle. They recognised this one as Romuald. The gang held their distance and followed him to a house. Snass did a quick vibe-check, but felt nothing suspicious inside.  
+Romuald left surprisingly quickly, almost spotting the poorly hidden knights. He entered an old shack further down the road. When the gang entered behind him they found nothing. Just an abandoned shack.   
+Snass did another vibe-check and this time he did find something weird. He felt some sort of tnnel system beneath the ground. After some rummaging they discovered a hidden entrence behind closet drawers.
