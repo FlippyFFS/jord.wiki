@@ -192,7 +192,31 @@ They had been led into what looked like an alchemists laboratory. Bottles and vi
 The door closed. Hannah turned to the group raising her little crossbow.   
 "Whoah, hold on. You don't want to do that," Goro stammered.  
 "You don't understand, I have to. I haven't a choice," Hannah said almost trembling.  
-"Listen, if you shoot that thing I can assure you things will not end well for you. We are not here to fight you, we just need to talk," Goro said as he slowly stepped forward. He made a swift movement at the end of his sentence, snatching the crossbow from her hand, and simultaneously also grabbing the one next to her on the table. 
+"Listen, if you shoot that thing I can assure you things will not end well for you. We are not here to fight you, we just need to talk." Goro said as he slowly stepped forward. He made a swift movement at the end of his sentence, snatching the crossbow from her hand, and simultaneously also grabbing the one next to her on the table. 
 
-"I need to know if I can trust you," Hanna pleaded.  
-"If you please, could you drink this potion?" She said after grabbing a potion from 
+"I need to know if I can trust you," Hannah pleaded.  
+"If you please, could you drink this potion?" She said after grabbing a bottle from one of the tables and offering it to Goro.  
+Goro looked at her blankly. "You know how suspicious this sounds right? Like, you know I think this is poison."  
+"I promise it won't harm you."
+
+Goro questionably looked back to his companions. Suki just shrugged, she already had a habit of ingesting strange hallucinogens. Mortharai offered to try detect any magic within the bottle, none was found. Snass offered up his nose to identify it, sadly he could not. The smell was familiar though. A lavender like smell he swore he smelled before.  
+"Well, bottom's up I guess," said Goro, ready to chug it away.   
+"Don't drink the whole thing! You just need a sip," Hannah said quickly before the entire bottle was emptied.  
+Goro swallowed the strange liquid. It was thicker then he expected. The bottle was passed around untill everyone had their share.
+
+"Good," Hannah said. "What you just drank was a potion of protection against specific enchanting magic. The woman you defeated on Asulam, did she happen to have a book with her?"   
+"Well, yes she did. She used it to protect herself and to attack us. The thing was damn neer untouchable," Suki replies.  
+"Did it have a symbol on it?"
+"Yes, a swirl connected to a zigzag of sorts."
+"And where is it now?"  
+"It's in Whiteport, at Manderly's palace. I gave it to Lord Wendel before he died."  
+"By the Gods, it's worse than I thought."  
+ 
+Hannah started explaining that the old woman was her mother and previous Lady of the castle. The book fell into her possession a couple moons ago and since then she had not been the same. The contents of the book swallowed her, it was the only thing she was focused on. And then one day she suddenly left, leaving no trace of herself to her daughter.   
+The symbol of the book represents Straus, the god of storms and madness. The book itself has a strange quality, it can protect itself. It enchants anyone who whishes harm upon it or its bearer.  
+
+"So you see, this potion nullifies the enchantment cast by the book. If you were under its spell you would've certainly tried to kill me to protect it."
+Snass with sudden excitement interjects. "Oh I recognise it now! I know where I smelled this before!! The old man in the rollchair drank something from his flask that smelled exactly like this!"  
+"That's the guy who presumably killed Lord Wendel," Goro added.
+
+Hannah continues. "I'm certain my mother got the book from one of our two advisors 
