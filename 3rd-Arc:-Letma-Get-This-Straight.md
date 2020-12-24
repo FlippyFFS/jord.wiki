@@ -226,4 +226,14 @@ The gang all agreed, this was the lead they were looking for. This expositiondum
 
 "Oh and Goro," Hannah said just as they were about to leave. "I'm sorry for shooting you in the face, please have this health potion."
 
-## Letma grab some chicken
+## Where does one find a live chicken?
+The gang stood in the marketplace, just outside the castle. They had some time to spare, so Goro reminded Snass that he was still owed something for his braveness earlier. The Kobold's tail started wiggling like mad.  
+"Oooh what do I get!?" Snass asked excitedly.  
+"Anything you want."  
+"I want a whole chicken!"  
+"You got it!"  
+"Alive please!"  
+"Ah yes, sure buddy. Let's go get one right now." Goro said, unsure where he would actually find one.  
+Snass' tail wiggle went into maximum overdrive.
+
+Goro entered the local butchers 
