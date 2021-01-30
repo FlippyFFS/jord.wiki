@@ -265,7 +265,7 @@ Romuald fled deeper into the tunnels. After a final wave of summoned enemies the
 Goro and Snass climbed up onto the plateau to fight up close while Suki and Mortharai kept at it from a distance. Through the heat of battle Romuald did not survive. Only time will tell what consequences that will bring. His Halfling sidekick got knocked-out.   
 
 On Romuald's bled out person Goro found a letter that read:  
-_Greetings Romuald/Firmin._
+_Greetings Romuald._
 
 _You will be glad to know that your letter of recommendation on the advancement of Corrin was to our liking. Considering we also have a member whom is advanced enough for accession, we would like to propose to hold the two accession ceremonies simultaneously. We understand that your work is of utmost importance, therefor our advise is to let him come on his own. Because we wouldn't be able to recognize Corrin we have sent with this letter a golden insignia to use as identification.  
 The ceremony starts at sunset the first day after a full moon. We request of him to arrive early at the Dead Lake, so we'll have plenty of time to give him a tour first._
