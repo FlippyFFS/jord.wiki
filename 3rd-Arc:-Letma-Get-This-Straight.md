@@ -188,7 +188,7 @@ Hannah stared silently for a moment, processing all the information.
 They had been led into what looked like an alchemists laboratory. Bottles and vials in different shapes and colors filled the surfaces of every table.  
 
 The door closed. Hannah turned to the group raising her little crossbow.   
-"Woah, hold on. You don't want to do that," Goro stammered. Right as he said that a bolt shot straight into his forehead, neatly nestling itself in his skull but luckily not pearcing it.  
+"Woah, hold on. You don't want to do that," Goro stammered. Snass in reflex cast a spell, but she countered it immediately and shot a bolt straight into Goro's forehead. It neatly nestling itself in his skull but luckily not pearcing it.  
 "You don't understand, I have to. I haven't a choice," Hannah said almost trembling.  
 "Listen, if you shoot that thing again I can assure you things will not end well for you. We are not here to fight you, we just need to talk." Goro said while blood poured down his face. He slowly stepped forward and as he ended his sentance he made a swift movement, snatching the empty crossbow from her hand and simultaneously also grabbing the second one from next to her on the table. 
 
