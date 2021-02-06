@@ -180,29 +180,29 @@ The guard looks up bored. "Carry on."
 
 The adventurers enter the castle doors into a big hall where a middle-aged lady stood talking to a older silver-haired man. The two quickly noticed the weird group of strangers standing in the hall. The man went off whilst the lady approached them.  
 The adventurers introduced themselves as knights from house Manderly who were visiting due to an ongoing investigation.  
-After the lady introduced herself as Hannah Letma, lady of house Letma, she asked, "And what kind of investigation would that be?"
+After the lady introduced herself as Heloise Letma, lady of house Letma, she asked, "And what kind of investigation would that be?"
 The gang just spilled the beans right then and there and haphazardly told her pretty much everything. Their defeat of the old enchantress on Asulam, the ring they found on her body with the Letma crest, and the death of lord Manderly.
 
-Hannah stared silently for a moment, processing all the information.  
+Heloise stared silently for a moment, processing all the information.  
 "Follow me. We have some things to discuss," she said, leading the group of strange knights down a flight of stairs and through a thick wooden door.  
 They had been led into what looked like an alchemists laboratory. Bottles and vials in different shapes and colors filled the surfaces of every table.  
 
-The door closed. Hannah turned to the group raising her little crossbow.   
+The door closed. Heloise turned to the group raising her little crossbow.   
 "Woah, hold on. You don't want to do that," Goro stammered. Snass in reflex cast a spell, but she countered it immediately and shot a bolt straight into Goro's forehead. It neatly nestling itself in his skull but luckily not pearcing it.  
-"You don't understand, I have to. I haven't a choice," Hannah said almost trembling.  
+"You don't understand, I have to. I haven't a choice," Heloise said almost trembling.  
 "Listen, if you shoot that thing again I can assure you things will not end well for you. We are not here to fight you, we just need to talk." Goro said while blood poured down his face. He slowly stepped forward and as he ended his sentance he made a swift movement, snatching the empty crossbow from her hand and simultaneously also grabbing the second one from next to her on the table. 
 
-"I need to know if I can trust you," Hannah pleaded.  
+"I need to know if I can trust you," Heloise pleaded.  
 "If you please, could you drink this potion?" she said after grabbing a specific bottle and offering it to Goro.  
 Goro looked at her blankly. "You know how suspicious this sounds right? Like, you know I think this is poison."  
 "I promise it won't harm you."
 
 Goro questionably looked back to his companions. Suki just shrugged, she already had a habit of ingesting strange hallucinogens. Mortharai offered to try detect any magic within the bottle, none was found. Snass offered up his nose to identify it, sadly he could not. The smell was familiar though. A lavender like smell he swore he smelled before.  
 "Well, bottom's up I guess," said Goro, ready to chug it away.   
-"Don't drink the whole thing! You just need a sip," Hannah said quickly before the entire bottle was emptied.  
+"Don't drink the whole thing! You just need a sip," Heloise said quickly before the entire bottle was emptied.  
 Goro swallowed the strange liquid. It was thicker then he expected. The bottle was passed around until everyone had their share.
 
-"Good," Hannah said. "What you just drank was a potion of protection against a specific form of enchantment magic. The woman you defeated on Asulam, did she happen to have a book with her?"   
+"Good," Heloise said. "What you just drank was a potion of protection against a specific form of enchantment magic. The woman you defeated on Asulam, did she happen to have a book with her?"   
 "Well, yes she did. She used it to protect herself and to attack us. The thing was damn neer untouchable," Suki replies.  
 "Did it have a symbol on it?"
 "Yes, a swirl connected to some kind of zigzaggy pattern."
@@ -210,19 +210,19 @@ Goro swallowed the strange liquid. It was thicker then he expected. The bottle w
 "It's in Whiteport, at Manderly's palace. I gave it to Lord Wendel before he died."  
 "By the Gods, it's worse than I thought."  
  
-Hannah started expositioning that the old woman was her mother and previous Lady of the castle. The book fell into her possession a couple moons ago and since then she had not been the same. The contents of the book swallowed her, it was the only thing she was focused on. And then one day she suddenly left, leaving no trace of herself to her daughter.   
+Heloise started expositioning that the old woman was her mother and previous Lady of the castle. The book fell into her possession a couple moons ago and since then she had not been the same. The contents of the book swallowed her, it was the only thing she was focused on. And then one day she suddenly left, leaving no trace of herself to her daughter.   
 The symbol of the book represents Straus, the god of storms and madness. The book itself has a strange quality, it can protect itself. It enchants anyone who wishes harm upon it or its bearer.  
 
 "So you see, this potion nullifies the enchantment cast by the book. If you were under its spell you would've certainly tried to kill me to protect it."
 Snass with sudden excitement interjects. "Oh I recognize it now! I know where I smelled the stuff before!! The old man in the rollchair drank something from his flask that smelled exactly like this!"  
 "That's the guy who presumably killed Lord Wendel," Goro added.
 
-Hannah continues. "I'm certain my mother got the book from our advisors, Romuald and Firmin. I can't trust them, or anyone for that matter. You four are the first ones I've ever told this to. If you wish to investigate this matter further, I would advise you to follow them. I know they have secret meetings, but I don't know where and what for.  
+Heloise continues. "I'm certain my mother got the book from our advisors, Romuald and Firmin. I can't trust them, or anyone for that matter. You four are the first ones I've ever told this to. If you wish to investigate this matter further, I would advise you to follow them. I know they have secret meetings, but I don't know where and what for.  
 They'll be done with work soon, that will be your chance. Please be careful and stay out of sight. We need to get to the bottom of this before something terrible happens."  
 
 The gang all agreed, this was the lead they were looking for. This cutscene showed them that everything up until now was connected, and it was far from over.
 
-"Oh and Goro," Hannah said just as they were about to leave. "I'm sorry for shooting you in the face, please have this health potion."
+"Oh and Goro," Heloise said just as they were about to leave. "I'm sorry for shooting you in the face, please have this health potion."
 
 ## Where does one find a live chicken?
 The gang stood in the marketplace, just outside the castle. They had some time to spare, so Goro reminded Snass that he was still owed something for his braveness earlier. The Kobold's tail started wiggling like mad.  
@@ -262,12 +262,37 @@ The tunnels brought them many more encounters then they expected.
 After defeating the Clannfear it dissolved into thin air. A summoned creature, someone placed it their as a guard. Continuing further into the tunnels they met another, accompanied by Scamps. After trading some hits they too dissolved.  
 The sounds of battle echoed through the stone tunnels, curious to what's going on someone peeked around the corner. There goes their plan to stay undetected, because now they stood eye to eye with Romuald. Considering his "Shit" reaction it was clear that he recognized them as the strangers from the castle.   
 Romuald fled deeper into the tunnels. After a final wave of summoned enemies they reached the end of the tunnels. Romuald and an accompanying Halfling stood out of reach on a raised plateau. At least he thought so, what he didn't know was that these heroes lived by the rule 'shoot fist, ask questions later'. Immediately the gang started firing arrows, bolts and spells at them, somewhat successfully. Romuald retreated as far back as he could to stay out of line of sight.   
-Goro and Snass climbed up onto the plateau to fight up close while Suki and Mortharai kept at it from a distance. Through the heat of battle Romuald did not survive. Only time will tell what consequences that will bring. His Halfling sidekick got knocked-out.   
+Goro and Snass climbed up onto the plateau to fight up close while Suki and Mortharai kept at it from a distance. Through the heat of battle Romuald did not survive. Only time will tell what consequences that will bring. His Halfling sidekick got knocked unconscious.   
 
 On Romuald's bled out person Goro found a letter that read:  
+  
 _Greetings Romuald._
 
 _You will be glad to know that your letter of recommendation on the advancement of Corrin was to our liking. Considering we also have a member whom is advanced enough for accession, we would like to propose to hold the two accession ceremonies simultaneously. We understand that your work is of utmost importance, therefor our advise is to let him come on his own. Because we wouldn't be able to recognize Corrin we have sent with this letter a golden insignia to use as identification.  
 The ceremony starts at sunset the first day after a full moon. We request of him to arrive early at the Dead Lake, so we'll have plenty of time to give him a tour first._
 
 It hasn't been signed by the sender. Only one way to find out. One of the heroes will be the Corrin they expect.
+
+# Session 10
+## A Crater filled with Regret
+The group stood around the bodies. The halfling was still alive, what do? Tie him up and drag him back? Too suspicious carrying him through the village.  
+Wait till he regains consciousness and question him? Who cares, he's just a nobody.  
+"I guess we should kill him too," said Suki.  
+"Fair enough!" Replied Snass, driving a dagger through his face.  
+
+As he retrieved his dagger from the wet hold of brainmatter Snass faced his clueless companions. "Wait, wasn't this Collin? The guy from the letter? We could've asked him lots of stuff to prepare and stuff."  
+
+Everybody looked at the fresh corpse.  
+"His clothes do look a bit cultish," Goro remarked. "Well, Fuck. That's a shame."  
+"No going back now, what do we do with the bodies. Burn them? Or make the cave collapse on them or something?"  
+Mortharai thought it best to just leave them there. "Nobody's gonne come here anyways. And collapsing a cave right under a village may not be the best idea."  
+The gang decided to leave, but right at the entrance another hooded figure stood which they recognised as advisor #2: Firmin. The shock in his eyes told them enough. He was not allowed to escape. Goro succesfully grappled him in the hopes of getting some information from him. With Firmin in his arms his companions unleashed all their attacks on him. And before Goro could even utter a word Firmin fucked him up so had that he instantly blacked out.  
+Shortly after Firmin too was dead and the group was none the wiser.   
+Suki dragged Goro out of the cave. The combination of fresh air and Snass' healing spell brought him back to reality. 
+
+And so the valiant heroes of 'kill first, questions later' returned to house Letma. On entering, lady Heloise immediately took them to the potion room which apperently now was the headquarters of secret operations.  
+"So, how did it go!" Asked the fair lady. This was the beginning of a very awkward conversation.
+Goro, the diplomat of the group, stumbled through the answers because he knew they kinda fucked up.
+
+"Oh well you know, it went alright. Yeah pretty good. We followed Romuald like you suggested. Followed him all the way into a cave beneath an abandoned cabin on the edge of the village.
+
