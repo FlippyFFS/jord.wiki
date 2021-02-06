@@ -28,29 +28,29 @@ When asked about the man in the rollchair Cefrey replied that he was not a suspe
 ## Making it official
 Regardless of what Cefrey said, their focus was on finding Will. But first they were to meet with the new Lord. So the heroes just fucked about for a couple of hours. Eventually they saw Wilfred arrive, he immediately went inside the castle. The group were not allowed in, so they fucked about some more.  
 Eventually their presence was requested. They entered the the castle and met Wilfred in a great hall. After a very awkward couple of silent seconds Suki finally shared her condolences. Wilfred wanted to avenge his father, to bring justice to his murderers. He heard of this man in a rollchair, the group were free to pursue him. He also advised them to get better outfits. No one would take them seriously as knights when they barely looked like common footsoldiers. There was a man in Whiteport who could craft them a coat of arms. Wearing that would make them look at least a bit more authoritarian.  
-Lastly the group showed the signet ring to Wilfred. His father and his commandress knew nothing about it, but Wilfred instantly recognised it as the crest of House Letma. Apparently the lady of Castle Letma, Hannah, has been missing for some time, and her daughter Heloise had taken over. Castle Letma can be found in the east of the Greygallows, so that's another possible destination for the group.
+Lastly the group showed the signet ring to Wilfred. His father and his commandress knew nothing about it, but Wilfred instantly recognized it as the crest of House Letma. Apparently the lady of Castle Letma, Hannah, has been missing for some time, and her daughter Heloise had taken over. Castle Letma can be found in the east of the Greygallows, so that's another possible destination for the group.
 After another even more awkward silence fell Wilfred requested to be alone.
 
 Getting that crest would be a wise choice, but before they left the group checked for any traceable signs of Will. They walked back into the yard, towards the crime scene. The pouring rain last night made the ground soft and soggy, it was damp even still. They found two lines accompanied by a set of shoe-prints on either side. The tracks stopped at the outer walls of the yard, going nowhere. Snass tried sensing for fake walls or trapdoors, nothing. Tried to sense any use of magic, nothing. They walked to the other side of the wall, still nothing. A dead end.  
 They did get scolded by a couple of guards atop the wall, and justly so, for autistically screaming the word 'echo'. It probably would have been wise to ask them if they saw anything that night, but the feeling of shame made them end their search early.
 
-Abandoning the investigation without new clues they went back to Whiteport again. The route had become so familiar to them that they could find their way blindfolded. They took a break at Huddington. Some shopping for rations and magic items happened, and went back to the inn. Marta recognised them and instantly asked if it was true that Wendel Manderly was murdered. It's incredible how fast rumors spread, but the group fakes ignorance. They booked a couple of rooms and sat down for a warm meal.  
+Abandoning the investigation without new clues they went back to Whiteport again. The route had become so familiar to them that they could find their way blindfolded. They took a break at Huddington. Some shopping for rations and magic items happened, and went back to the inn. Marta recognized them and instantly asked if it was true that Wendel Manderly was murdered. It's incredible how fast rumors spread, but the group fakes ignorance. They booked a couple of rooms and sat down for a warm meal.  
 
-Their dinner was disturbed when two men suddenly appeared at their table asking if they really were the 'heroes of Saltpans'. Halfheartedly the group admitted to this fact. The two strangers introduced themselves as a famous writer novelising true adventures, and his lackey scribe. The writers asked if they could accompany them on their travels for a while to hear their story. The group was very hesitant to agree to that, stammering and stumbling over their words. Especially Goro, the paranoid little fellow that he is.  
+Their dinner was disturbed when two men suddenly appeared at their table asking if they really were the 'heroes of Saltpans'. Halfheartedly the group admitted to this fact. The two strangers introduced themselves as a famous writer novelizing true adventures, and his lackey scribe. The writers asked if they could accompany them on their travels for a while to hear their story. The group was very hesitant to agree to that, stammering and stumbling over their words. Especially Goro, the paranoid little fellow that he is.  
 Snass failed to read the room and calmly exclaimed "yeah sure." And so it was decided, as a thanks the writers paid for the dinner and stay at the inn.
 The two men left their table and the adventurers could finish their meal in peace. They did discuss what their coat of arms would look like. They decided that they should combine a bit of each's personalities into it. Including Mortharai who technically isn't even knighted. Every member described their crest. All four of them would be displayed on a shield divided into four parts. The original trio would have the addition of a trident behind the shield, to represent their knighthood to the house of Manderly.
 
 The following day after breakfast was finished the group met up with the writers and together they set off to Whiteport. The heroes were asked to tell the whole story, how they got captured, how they escaped, and how they save all the imprisoned villagers. Having nothing to hide the group told them everything. The writers never asked anything dubious or suspicious. That's why it was such a weird surprise to be attacked by them. The unexpected sound of metal being unsheathed alerted the heroes of the two writers who all of a sudden were out for blood, and they were not open to reason.
 
-It wasn't much of a fight. Snass got magically suckerpunched, but other than that the two writers were dealt with fairly quick. Which begs the question, after the entire story they just heard, why did they think they even stood a chance. Goro checked their notebook just to be sure, but there was nothing of value to be found. Just the notes they took of their adventure. No hidden texts, no invisible ink, no magic. They burned it just to be sure, there was no way to know what their motivation was now that they were dead.  
+It wasn't much of a fight. Snass got magically sucker punched, but other than that the two writers were dealt with fairly quick. Which begs the question, after the entire story they just heard, why did they think they even stood a chance. Goro checked their notebook just to be sure, but there was nothing of value to be found. Just the notes they took of their adventure. No hidden texts, no invisible ink, no magic. They burned it just to be sure, there was no way to know what their motivation was now that they were dead.  
 It was at that point that Snass had a shocking revelation, they had completely forgotten to watch the execution.
 
 # Session 8
 ## The Bandit of Bad Life Choices
-The notebook was not the only thing that would burn to a crisp. Goro argued that somebody must be after them, and as soon as they found the two henchmen dead they would send for more. They had to hide the writers, but there was no place to hide them in the wide open plains. Their only option was to burn the bodies right then and there, hope their crispy leftovers would be unrecognisable, and to get lost as quickly as possible.   
-The odour of melting flesh lingered around Snass' nostrils. He stared into the direction of the flames, his unseeing pupils dilated behind the veil, teeth wet and ready to strike. But there is no coming back from the taste of human flesh, he knew that and so did his friends. They moved on towards Whiteport.  
+The notebook was not the only thing that would burn to a crisp. Goro argued that somebody must be after them, and as soon as they found the two henchmen dead they would send for more. They had to hide the writers, but there was no place to hide them in the wide open plains. Their only option was to burn the bodies right then and there, hope their crispy leftovers would be unrecognizable, and to get lost as quickly as possible.   
+The odor of melting flesh lingered around Snass' nostrils. He stared into the direction of the flames, his unseeing pupils dilated behind the veil, teeth wet and ready to strike. But there is no coming back from the taste of human flesh, he knew that and so did his friends. They moved on towards Whiteport.  
 
-It was dusk when they arrived at the market, most shops were closing or already closed. They needed to find a place to stay the night. It would be the first time that they had to find a Whiteport inn, there was no one waiting for them at the palace. Luckily there were loads of inns to be found here, with sailors and travellers constantly coming in and out of the city. 
+It was dusk when they arrived at the market, most shops were closing or already closed. They needed to find a place to stay the night. It would be the first time that they had to find a Whiteport inn, there was no one waiting for them at the palace. Luckily there were loads of inns to be found here, with sailors and travelers constantly coming in and out of the city. 
 They picked one that looked nice and ordered some dinner. Mortharai suggested to all get piss-wasted, everybody kinda agreed. Goro and Suki had a couple of pints of ale, but Mortharai and Snass were really going at it like there was no tomorrow. For the first time in ages, the group had some lighthearted fun.   
 
 While everyone was in the process of getting drunk a young chap greeted them, it was Michael whom had helped them escape from Asulam. He joined their table to catch up. He was surprised to hear that the three he knew were knighted by the late Wendel. There was a slight hint of spitefulness in his words, but everyone was too drunk to notice (except for Suki, she technically can't get drunk but she was high on shrooms).  
@@ -70,19 +70,19 @@ Michael started to feel bad and rightly so, but he was sure that the two attacke
 Goro heavily requested that he keep his mouth shut about them in the future, no one was to be trusted. Suddenly from across the table Snass pointed out that "hey, you're that bandit kid from Asulam! Michael right?"  
 The knights of awkwardness strike again. 
 
-Michael left the table, and left the two somewhat sober partymembers in a state of anxiousness. Snass and Mortharai were halfway through a bottle of wine, which Goro swiftly took away from under their noses. They have had enough for tonight, there were things to worry about again.  
+Michael left the table, and left the two somewhat sober party members in a state of anxiousness. Snass and Mortharai were halfway through a bottle of wine, which Goro swiftly took away from under their noses. They have had enough for tonight, there were things to worry about again.  
 They probably would be fine in Whiteport, but they would share rooms just to be sure.
 
 ## A Short Whiteport Vacation
 Everyone woke up without too much of a hangover or surprise assaults. Their plan for the day was to get their knightly emblems. The group entered the palace and met up with Faron, the house steward. He handed the knights three discount coupons for the blacksmith. Goro also asked about information on the Manderly family tree, Faron referred him to the court wizard. When they entered the library they were greeted by Ataz, he was especially glad to see Mortharai again. It did seem like Mortharai expected something from the court wizard, but Ataz didn't have what he was looking for.
 Ataz browsed through his great library and found a huge book listing every Manderly from the first one till now. Goro had a hunch that information on rollchair Will could be found here. It wasn't a good hunch, the only thing he was going on was that the name was similar to the current family naming scheme. Alas Goro found nothing on the guy, and gave up after a couple of minutes of browsing.  
-While they were there they asked Ataz if he could read the unreadable scroll they had. Sadly he couldn't, but he did recognise that it was definitely a cleric scroll. They would need to find a church to translate it.
+While they were there they asked Ataz if he could read the unreadable scroll they had. Sadly he couldn't, but he did recognize that it was definitely a cleric scroll. They would need to find a church to translate it.
 
-The gang went to the blacksmith, which was located left of the courtyard entrance. They met an older gent there, the muscular and spectacled blacksmith Antoin. It showed that he was an expert salesman too, he shared all kinds of ideas for upgrading the looks of their protective gear, sharing the fancy ways in which their coat of arms design could me integrated in their armour. What followed was the heroes standing outside the workshop for nearly an hour discussing the designs. The fatal blow to the makeover was the realisation that Goro didn't know how to count his coins. He figured himself Mr. Moneybags who could pay for everyone's new gear, but he barely had enough money to buy his own stuff.   
+The gang went to the blacksmith, which was located left of the courtyard entrance. They met an older gent there, the muscular and spectacled blacksmith Antoin. It showed that he was an expert salesman too, he shared all kinds of ideas for upgrading the looks of their protective gear, sharing the fancy ways in which their coat of arms design could me integrated in their armor. What followed was the heroes standing outside the workshop for nearly an hour discussing the designs. The fatal blow to the makeover was the realization that Goro didn't know how to count his coins. He figured himself Mr. Moneybags who could pay for everyone's new gear, but he barely had enough money to buy his own stuff.   
 They ended up going only for the coat of arms badges. These were so cheap that the knights held on to their coupons for later. The badges would be ready to pick up within a week.  
 
 The gang did some more shopping, specifically for magic and magic related items. They searched the entire market, but found nothing of worth. Eventually they stumbled upon a church of Argos. They entered to ask around.  
-The priest whom they showed the scroll to recognised it. There was a high probability that the scroll was actually written by them.  
+The priest whom they showed the scroll to recognized it. There was a high probability that the scroll was actually written by them.  
 The content was kinda useless, so they sold it back to the church for a nice amount of coin.
 
 It was still a weeks wait, a week free to do their own thing. The group discussed what they could be doing in that time. Goro wanted them to find some work to fill up on cash, Snass on the other hand opted to just do literally nothing. And after a long discussion this was precisely what they did.   
@@ -98,24 +98,24 @@ The two baddies had their crossbows pointed between two pairs of eyes. Goro mana
 The man grabbed a piece of paper from his pocket and looked at it.  
 "That's definitely him," he said. He looked at Goro and proudly proclaimed, "We finally found you, Gael!"  
 
-"You must be mistaken," the startled Halfling replied, "I'm not Gael and I don't know anyone who is. My name is Goro."  
+"You must be mistaken," the startled halfling replied, "I'm not Gael and I don't know anyone who is. My name is Goro."  
 "No funny business little guy. Are you meaning to tell me this isn't you?" The man held up the piece of paper towards Goro. On it was an expertly drawn portret. There was no mistaking it, that was Goro's face in his hands.  
-"I'll be honest that does look like me," Goro replied convincingly, "but you could say the same thing about most Halflings! Not to be rude, but we do look a lot like eachother. That could be any halfling you're holding up."  
+"I'll be honest that does look like me," Goro replied convincingly, "but you could say the same thing about most halflings! Not to be rude, but we do look a lot like each other. That could be any halfling you're holding up."  
 
-_In the meantime Suki was just kinda spectating, but the commotion had woken up their mates in the room nextdoor. Snass sensed something was wrong and woke Mortharai up._
+_In the meantime Suki was just kinda spectating, but the commotion had woken up their mates in the room next door. Snass sensed something was wrong and woke Mortharai up._
 
-A smidge of doubt appeared in the man's face, but he quickly rubbed it off. "Bullshit. We spent a lot of time and money traning you, you know!?"  
+A smudge of doubt appeared in the man's face, but he quickly rubbed it off. "Bullshit. We spent a lot of time and money traning you, you know!?"  
 "Mate, I don't know! You've been following the wrong guy, but I can help you if you want. Let's just talk, who are you people and what did this 'Gael' do?"  
-"Stop. Messing. With. Us," the Thiefling said menicingly.  
+"Stop. Messing. With. Us," the Thiefling said menacingly.  
 "Where did you get that fancy rapier from then?" the man questioned. "Or that nice crossbow?"  
-Goro plighted that, "The rapier was a workrelated gift from the government, the crossbow I actually bought myself."   
+Goro plighted that, "The rapier was a work-related gift from the government, the crossbow I actually bought myself."   
 The man had heard enough and readied his attack.  
 "No stop!" Goro panicked. "I serve duke Pilkington of Dagonsland and I can prove it!  
 
-But before Goro could prove anything the door to their room swung open. Snass and Mortharai sprung into action, blasting the bountyhunters with their spells. Goro took this opportunity to throw his hidden blade towards the thieflings head, but only hitting her shoulder, and to jump out of his sheets to grab his weapons. Suki didn't mind the comfort of her bed, so she grabbed her huge longbow and started shooting at the baddies while just laying there.  
+But before Goro could prove anything the door to their room swung open. Snass and Mortharai sprung into action, blasting the bounty hunters with their spells. Goro took this opportunity to throw his hidden blade towards the thieflings head, but only hitting her shoulder, and to jump out of his sheets to grab his weapons. Suki didn't mind the comfort of her bed, so she grabbed her huge longbow and started shooting at the baddies while just laying there.  
 How long she had been high on shrooms nobody knew, but the effects are getting clearer by the day.  
 
-With four against two the bountyhunters stood no chance. As their bodies hit the floor so did peace return to the inn. Luckily they were the only ones that were staying there, so no other visitors were actually disturbed. The heroes looted the bodies, trying to find some information on them. Nothing of value was found. Goro did like the portrait the man had of him, so he took that for himself.
+With four against two the bounty hunters stood no chance. As their bodies hit the floor so did peace return to the inn. Luckily they were the only ones that were staying there, so no other visitors were actually disturbed. The heroes looted the bodies, trying to find some information on them. Nothing of value was found. Goro did like the portrait the man had of him, so he took that for himself.
 
 Suki was still chilling in bed. She looked at her peers with raised eyebrows and spoke. "What the fuck?"
 
@@ -128,18 +128,18 @@ The two of them bickered on for a short while until another lady barged into the
 
 Like deer in headlights the heroes stared at the innkeeper. Snass was the first one to break the silence with a magnificent retort.  
 "Kinda harsh to say that about Halflings, lady. There's no need for discrimination."  
-The innkeep kept on yelling. "I WANT YOU ALL OUT! THE LOT OF YE!"   
+The innkeeper kept on yelling. "I WANT YOU ALL OUT! THE LOT OF YE!"   
 "Sure, we'll do that," Goro tried to reason. "but should we help rid the bodies first?"  
 Suki quickly added to that, "And could we also get refunds because we only stayed half a night?"  
-"OUT! OUT! OUT! OUT! OUT! OUT! OUT! NOW!!" the innkeeper squeeled.  
+"OUT! OUT! OUT! OUT! OUT! OUT! OUT! NOW!!" the innkeeper squealed.  
 
 The group quickly packed their stuff and left the building. Even the power of sassiness could aid them against this foe.
 The outside was still pitchblack and cold, within minutes they were drenched. Quickly they found the driest possible place in the nearby forest and tried to get through this godforsaken night in peace.  
 The group woke up to more rain. Suki did the usual and scavenged the forest for something edible. On her hunt for berries an old man approached her. Like her he was also looking to find some breakfast. He asked if perhaps she was one of the people who got kicked out of the inn last night. The innkeep had been blabbering about it all morning to everyone she knew.  
-Suki sheepishly confirmed this, but the old man wasn't one to judge. He figured she and her companions were probably travelling and needed to get to ferrytown. Old man river offered his boatservices to the troubled adventurers as he knew most other ferries wouldn't dare cross during this storm, but he was confident in his experiences. He told Suki where to find him and went back is own way.
+Suki sheepishly confirmed this, but the old man wasn't one to judge. He figured she and her companions were probably travelling and needed to get to ferrytown. Old man river offered his boatingservices to the troubled adventurers as he knew most other ferries wouldn't dare cross during this storm, but he was confident in his experiences. He told Suki where to find him and went back is own way.
 
 Suki rejoined the group and they discussed their next steps while they ate. There was lot's of back and forth, but they concluded that the old man was their only realistic option. The storm could still go on for days, and there were still some bad folk hunting for them mind you. Taking a different route would add weeks if not months to their journey.  
-Snass however was fine with whatever other plan, the little Kobold was still terrified of open waters. Goro had a little heart-to-heart with him to calm his nerves. Goro promised Snass they would do everything necessary to keep him safe on the trip, keep close to eachother, keep eachother tethered with rope. The boat would probably have some cabin to stay dry. Afterward he would be rewarded with any food he wanted.
+Snass however was fine with whatever other plan, the little Kobold was still terrified of open waters. Goro had a little heart-to-heart with him to calm his nerves. Goro promised Snass they would do everything necessary to keep him safe on the trip, keep close to eachother, keep each other tethered with rope. The boat would probably have some cabin to stay dry. Afterward he would be rewarded with any food he wanted.
 The words seemed to get through to Snass and finally he too agreed to set sail.
 
 The gang went to the old man's boathouse. Moored near it was a dinky little wooden boat - no cabin - that had room for about 6 people. Everyone looked at the little vessel in silence, doubt manifesting itself again within them. 
@@ -156,10 +156,10 @@ Suki greeted him back.
 Goro interjected, "Is that the boat that will take us?" Pointing towards the dinky vessel.  
 "Yessiree, that there is my lil' ol' trustworthy."  
 "And you're sure that thing will survive the trip?"  
-"Oh cerainly it will! I've done this trip thousands a times. Hundreds o' thousands a times!" the man stated confidently.  
+"Oh certainly it will! I've done this trip thousands a times. Hundreds o' thousands a times!" the man stated confidently.  
 "A hundred thousand times? That's a lot," Mortharai said.  
 "Hundreds, or thousands." The man repeated.   
-The group looked at eachother.  
+The group looked at each other.  
 Goro sighed. "Let's strap in."
 
 The group got into the boat and everyone except Mortarai secured themselves with rope. Mortarai was too cool for rope.  
@@ -170,12 +170,12 @@ The old captain of the dinky vessel was kindly paid and tipped by the adventurer
 
 ## Letma Give You a Warm Welcome
 Shortly after the heroes arrived at Ferrytown the storm settled and the rain stopped. Snass was pissed, for it seemed the gods were playing cruel tricks on them. There was no reason overstay their welcome there. They made haste towards their destination to the west. Their journey was quick. As they crossed into the Greygallows the trees and fields began to lose their colour, the settlements felt less friendly. The Greygallows really did feel 'grey' in many ways.   
-There was some smalltalk while they travelled. Goro asked if "anyone feels like they aren't really walking, but that the world kind of moves around them?" Nobody answered like usual. Goro never did get an answer on whether Harpies lay eggs.
+There was some small talk while they traveled. Goro asked if "anyone feels like they aren't really walking, but that the world kind of moves around them?" Nobody answered like usual. Goro never did get an answer on whether Harpies lay eggs.
 
 Pretty soon they arrived at Castle Letma. A guard at the entrance asked them their business. Goro felt the eyes of his peers focused on him, so he stepped forward.
 "Hi there, we are...visiting Lady Letma."
 The guard raised his right eyebrow silently.
-"We're on a... businesstrip from House Manderly. Just checking up on stuff, you know how it is."
+"We're on a... business trip from House Manderly. Just checking up on stuff, you know how it is."
 The guard looks up bored. "Carry on."
 
 The adventurers enter the castle doors into a big hall where a middle-aged lady stood talking to a older silver-haired man. The two quickly noticed the weird group of strangers standing in the hall. The man went off whilst the lady approached them.  
@@ -188,9 +188,9 @@ Heloise stared silently for a moment, processing all the information.
 They had been led into what looked like an alchemists laboratory. Bottles and vials in different shapes and colors filled the surfaces of every table.  
 
 The door closed. Heloise turned to the group raising her little crossbow.   
-"Woah, hold on. You don't want to do that," Goro stammered. Snass in reflex cast a spell, but she countered it immediately and shot a bolt straight into Goro's forehead. It neatly nestling itself in his skull but luckily not pearcing it.  
+"Whoah, hold on. You don't want to do that," Goro stammered. Snass in reflex cast a spell, but she countered it immediately and shot a bolt straight into Goro's forehead. It neatly nestling itself in his skull but luckily not pearcing it.  
 "You don't understand, I have to. I haven't a choice," Heloise said almost trembling.  
-"Listen, if you shoot that thing again I can assure you things will not end well for you. We are not here to fight you, we just need to talk." Goro said while blood poured down his face. He slowly stepped forward and as he ended his sentance he made a swift movement, snatching the empty crossbow from her hand and simultaneously also grabbing the second one from next to her on the table. 
+"Listen, if you shoot that thing again I can assure you things will not end well for you. We are not here to fight you, we just need to talk." Goro said while blood poured down his face. He slowly stepped forward and as he ended his sentence he made a swift movement, snatching the empty crossbow from her hand and simultaneously also grabbing the second one from next to her on the table. 
 
 "I need to know if I can trust you," Heloise pleaded.  
 "If you please, could you drink this potion?" she said after grabbing a specific bottle and offering it to Goro.  
@@ -203,9 +203,9 @@ Goro questionably looked back to his companions. Suki just shrugged, she already
 Goro swallowed the strange liquid. It was thicker then he expected. The bottle was passed around until everyone had their share.
 
 "Good," Heloise said. "What you just drank was a potion of protection against a specific form of enchantment magic. The woman you defeated on Asulam, did she happen to have a book with her?"   
-"Well, yes she did. She used it to protect herself and to attack us. The thing was damn neer untouchable," Suki replies.  
+"Well, yes she did. She used it to protect herself and to attack us. The thing was damn near untouchable," Suki replies.  
 "Did it have a symbol on it?"
-"Yes, a swirl connected to some kind of zigzaggy pattern."
+"Yes, a swirl connected to some kind of zig-zaggy pattern."
 "And where is it now?"  
 "It's in Whiteport, at Manderly's palace. I gave it to Lord Wendel before he died."  
 "By the Gods, it's worse than I thought."  
@@ -253,7 +253,7 @@ Surprisingly no one except Snass was particularly hungry for Salmonella.
 ## Letma follow you for a while
 Soon at dusk they noticed the silver-haired advisor leave the castle. They recognized this one as Romuald. The gang held their distance and followed him to a house. Snass did a quick vibe-check, but felt nothing suspicious inside.  
 Romuald left surprisingly quickly, almost spotting the poorly hidden knights. He entered an old shack further down the road. When the gang entered behind him they found nothing. Just an abandoned shack.   
-Snass did another vibe-check and this time he did find something weird. He felt a tunnelsystem beneath the ground. After some rummaging they discovered a hidden entrance behind closet drawers.
+Snass did another vibe-check and this time he did find something weird. He felt a tunnel system beneath the ground. After some rummaging they discovered a hidden entrance behind closet drawers.
 
 Instead of everyone going in guns blazing, Mortharai came up with the idea of an inconspicuous scout. He summoned his snake familiar to explore the cave while the heroes hid in some bushes.  
 Not far for the tunnel entrance the slithering scout came upon a big green beaked dinosaur-looking creature (let's call it a Clannfear). It didn't take long for the familiar to become its snack. At the very least the heroes knew a bit more of what they could find down there.
@@ -280,13 +280,13 @@ Wait till he regains consciousness and question him? Who cares, he's just a nobo
 "I guess we should kill him too," said Suki.  
 "Fair enough!" Replied Snass, driving a dagger through his face.  
 
-As he retrieved his dagger from the wet hold of brainmatter Snass faced his clueless companions. "Wait, wasn't this Collin? The guy from the letter? We could've asked him lots of stuff to prepare and stuff."  
+As he retrieved his dagger from the wet hold of brain matter Snass faced his clueless companions. "Wait, wasn't this Collin? The guy from the letter? We could've asked him lots of stuff to prepare and stuff."  
 
 Everybody looked at the fresh corpse.  
-"His clothes do look a bit cultish," Goro remarked. "Well, Fuck. That's a shame."  
+"His clothes do look a bit cult-ish," Goro remarked. "Well, Fuck. That's a shame."  
 "No going back now, what do we do with the bodies. Burn them? Or make the cave collapse on them or something?"  
 Mortharai thought it best to just leave them there. "Nobody's gonne come here anyways. And collapsing a cave right under a village may not be the best idea."  
-The gang decided to leave, but right at the entrance another hooded figure stood which they recognised as advisor #2: Firmin. The shock in his eyes told them enough. He was not allowed to escape. Goro succesfully grappled him in the hopes of getting some information from him. With Firmin in his arms his companions unleashed all their attacks on him. And before Goro could even utter a word Firmin fucked him up so had that he instantly blacked out.  
+The gang decided to leave, but right at the entrance another hooded figure stood which they recognized as advisor #2: Firmin. The shock in his eyes told them enough. He was not allowed to escape. Goro successfully grappled him in the hopes of getting some information from him. With Firmin in his arms his companions unleashed all their attacks on him. And before Goro could even utter a word Firmin fucked him up so had that he instantly blacked out.  
 Shortly after Firmin too was dead and the group was none the wiser.   
 Suki dragged Goro out of the cave. The combination of fresh air and Snass' healing spell brought him back to reality. 
 
@@ -294,8 +294,32 @@ And so the valiant heroes of 'kill first, questions later' returned to house Let
 "So, how did it go!" Asked the fair lady. This was the beginning of a very awkward conversation.
 Goro, the diplomat of the group, stumbled through the answers because he knew they kinda fucked up.
 
-"It went relatively good I'd say. We followed Romuald like you suggested. Followed him all the way into a cave beneath an abandoned cabin." 
+"Ehh, it went relatively good I'd say. We followed Romuald like you suggested. Followed him all the way into a cave beneath an abandoned cabin."  
 "Oh where was this cave?"   
 "On the edge of the village. About an half an hour walk that way," Goro said pointing into a general direction 90 degrees off target.  
-"Allright. We'll have to investigate that cave then!" Heloise said enthusiastically.
+"Alright. We'll have to investigate that cave then!" Heloise said enthusiastically.  
+"Well... We kinda already did. When we entered we almost immediately got ambushed by summoned monsters. Huge beaked lizards with very thick skulls. I call them Yoshis."  
+"My. I can't say I've ever heard of those. So where is Romuald now?"   
+"Oh... He's still in there. I think he's gonna stay there for a while."  
+"You didn't kill him did you?"  
+"We didn't want to but he left us no choice! The monsters alerted him to our presence, he recognized us so we couldn't exactly leave. He and his apprentice fought tooth and nail using all kinds of magic. We barely made it out alive!" Goro explained.  
+"Ooohh that could cause a lot of trouble." Heloise said worryingly.  
+"We didn't come back empty handed though. Here's a letter we found on him."
+
+Goro presents the letter to Heloise. As she reads her eyes widen. "This is great news! This actually could be our chance to save the world! This is cause for celebration!"  
+
+It's unclear whether Goro felt lucky or still felt lightheaded from passing out recently, but he suddenly tried flirting with lady Letma.   
+"Oh I've already got the wine with me. Maybe we could share a couple of glasses."  
+Mortharai was not impressed. Neither was Lady Letma really, but she still felt sorry for shooting Goro in the face.  
+She responds, "Perhaps, but at a later time. The next full moon is tomorrow. So we have to prepare quickly. Goro, I think you should be the one to go to this ceremony as Corrin."
+
+Heloise grabs a book of encyclopedic proportions.   
+"Remember the book I told you about, with the magical properties. That's called the 'Straus Mysterium', after Straus, the god of storms and madness. The cult of Straus is led by their messiah, an old elf named Ansis Pare. He wrote this book I have here, 'The evaluation of the Straus Mysterium'. As you can see it's quite comprehensive, and this is only part 1 of 4. We don't have time for you to read all of this, so make sure to use a lot of magic cult talk."  
+
+Lastly Heloise told the group to come back tomorrow for a last briefing before going to the crater. And with that she left the room, leaving the heroes alone surrounded by potions. She didn't even offer them a bed for the night. So the heroes found the Letma Inn, the shoddiest and dirtiest inn in all the land.
+
+The next day brought them back into the potion room headquarters. Heloise was already waiting there. She gave the heroes a potion of invisibility. So the rest of Goro's companions could follow him inside. She included magic eyedrops so they could see each other. As they were about to leave Heloise mentioned if Goro wasn't going to change his outfit. "You don't look very cult-y," she said. "Don't you have some cult robes?"   
+"Not really. But that guy we killed in the cave did now that I think of it." Said Goro.
+
+So the heroes made a quick stop at Corrin's corpse to grab the robe before moving on to the crater. They arrived there just before sunset. Everyone assumed they were gonna get picked up, so they stood there for an uncomfortably long time. Eventually someone noticed a hole on the far side of the crater. Everyone except Goro took the potions and they 
 
