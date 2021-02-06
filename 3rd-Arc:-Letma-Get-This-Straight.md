@@ -271,7 +271,7 @@ _Greetings Romuald._
 _You will be glad to know that your letter of recommendation on the advancement of Corrin was to our liking. Considering we also have a member whom is advanced enough for accession, we would like to propose to hold the two accession ceremonies simultaneously. We understand that your work is of utmost importance, therefor our advise is to let him come on his own. Because we wouldn't be able to recognize Corrin we have sent with this letter a golden insignia to use as identification.  
 The ceremony starts at sunset the first day after a full moon. We request of him to arrive early at the Dead Lake, so we'll have plenty of time to give him a tour first._
 
-It hasn't been signed by the sender. Only one way to find out. One of the heroes will be the Corrin they expect.
+It hadn't been signed by the sender. Only one way to find out, one of the heroes will be the Corrin they expect.
 
 # Session 10
 ## A Crater filled with Regret
@@ -290,9 +290,12 @@ The gang decided to leave, but right at the entrance another hooded figure stood
 Shortly after Firmin too was dead and the group was none the wiser.   
 Suki dragged Goro out of the cave. The combination of fresh air and Snass' healing spell brought him back to reality. 
 
-And so the valiant heroes of 'kill first, questions later' returned to house Letma. On entering, lady Heloise immediately took them to the potion room which apperently now was the headquarters of secret operations.  
+And so the valiant heroes of 'kill first, questions later' returned to house Letma. On entering, lady Heloise immediately took them to the potion room which apparently now was the headquarters of secret operations.  
 "So, how did it go!" Asked the fair lady. This was the beginning of a very awkward conversation.
 Goro, the diplomat of the group, stumbled through the answers because he knew they kinda fucked up.
 
-"Oh well you know, it went alright. Yeah pretty good. We followed Romuald like you suggested. Followed him all the way into a cave beneath an abandoned cabin on the edge of the village.
+"It went relatively good I'd say. We followed Romuald like you suggested. Followed him all the way into a cave beneath an abandoned cabin." 
+"Oh where was this cave?"   
+"On the edge of the village. About an half an hour walk that way," Goro said pointing into a general direction 90 degrees off target.  
+"Allright. We'll have to investigate that cave then!" Heloise said enthusiastically.
 
