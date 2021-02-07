@@ -376,7 +376,7 @@ Mortharai wasn't as interested in the whole ordeal. He wanted to know what was b
 
 More cultist were on their way. The invisible group had to move, and they decided the newly discovered hallway was their best bet. After entering the thumping was replaced with silence and shuffling. Snass held up two fingers and pointed in the direction of the sounds. Mortharai snuck around the corner to see two cultist half naked quickly putting their clothes on. 
 
-The invisibles now stuck between a rock and a hard place, decided to turn back towards the ceremonial chamber. There was a gap between the cultist just large enough to pass through. Suki hid in the leftmost corner, while Snass and Mortharai hid in the right.   
+The invisibles now stuck between a rock and a hard place, decided to turn back towards the ceremonial chamber. There was a gap between the cultist just large enough to pass through. Suki hid in the leftmost corner, while Snass and Mortharai hid on the right.   
 
 Ansis was telepathically congratulating Corrin one more time when he suddenly mentioned that "he felt the presence of strangers in the room."  
 The elf could see them standing in the corners, and with his might undid their invisibility.  
