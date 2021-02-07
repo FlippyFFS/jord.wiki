@@ -315,11 +315,22 @@ She responds, "Perhaps, but at a later time. The next full moon is tomorrow. So 
 
 Heloise grabs a book of encyclopedic proportions.   
 "Remember the book I told you about, with the magical properties. That's called the 'Straus Mysterium', after Straus, the god of storms and madness. The cult of Straus is led by their messiah, an old elf named Ansis Pare. He wrote this book I have here, 'The evaluation of the Straus Mysterium'. As you can see it's quite comprehensive, and this is only part 1 of 4. We don't have time for you to read all of this, so make sure to use a lot of magic cult talk."  
+Lastly Heloise told the group to come back tomorrow for a last briefing before going to the crater.  
+"Oh by the way," asked Goro, "how bad would it be if Firmir also didn't how up to work? Hypothetically speaking."  
+"Why do you ask? What happened to Firmir?"  
+"Oh, ehh, I don't know. Just asking." Goro bluffed.  
+The expression on the lady's face made clear she understood perfectly what happened. 
 
-Lastly Heloise told the group to come back tomorrow for a last briefing before going to the crater. And with that she left the room, leaving the heroes alone surrounded by potions. She didn't even offer them a bed for the night. So the heroes found the Letma Inn, the shoddiest and dirtiest inn in all the land.
+Heloise sighed. And with that she left the room, leaving the heroes alone surrounded by potions. She didn't even offer them a bed for the night. So the heroes found the Letma Inn, the shoddiest and dirtiest inn in all the land.
 
-The next day brought them back into the potion room headquarters. Heloise was already waiting there. She gave the heroes a potion of invisibility. So the rest of Goro's companions could follow him inside. She included magic eyedrops so they could see each other. As they were about to leave Heloise mentioned if Goro wasn't going to change his outfit. "You don't look very cult-y," she said. "Don't you have some cult robes?"   
-"Not really. But that guy we killed in the cave did now that I think of it." Said Goro.
+The next day brought them back into the potion room headquarters. Heloise was already waiting there. She gave the heroes a potion of invisibility so the rest of Goro's companions could follow him inside. She included magic eyedrops for them to be able to see each other. As they were about to leave Heloise mentioned if Goro wasn't going to change his outfit. "You're not gonna go like that are you? You don't look very cult-y," she said. "Don't you have some cult robes? And you better leave all that stuff here instea of carrying it around."   
+"I don't really have a cult outfit, But that guy we killed in the cave did now that I think of it." Said Goro.  
+He also stripped himself from all the weapons and gears, leaving himself only with his armor and backpack carrying some candles and water. Feeling a bit too vulnerable he strapped his daggers on his arms under his clothes. "Much better."  
 
-So the heroes made a quick stop at Corrin's corpse to grab the robe before moving on to the crater. They arrived there just before sunset. Everyone assumed they were gonna get picked up, so they stood there for an uncomfortably long time. Eventually someone noticed a hole on the far side of the crater. Everyone except Goro took the potions and they 
+Snass suddenly came up with a an idea. "Maybe you should bring a bottle of wine with you?"  
+"Ooooh that may be a good idea! Bringing it as a present, I bet they'd love that!" Goro remarked while putting a bottle in his bag.
+
+The heroes made a quick stop at Corrin's corpse to grab the robe before moving on to the crater. They arrived there just before sunset. Goro had already put on the robes and pinned the ensignia. Everyone assumed they were gonna get picked up, so they stood there for an uncomfortably long time. Eventually someone noticed a hole on the far side of the crater. All except Goro took the potion and off they went.
+
+In the hole on the side of the crater they found a wooden door. 
 
