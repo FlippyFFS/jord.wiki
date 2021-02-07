@@ -332,5 +332,73 @@ Snass suddenly came up with a an idea. "Maybe you should bring a bottle of wine 
 
 The heroes made a quick stop at Corrin's corpse to grab the robe before moving on to the crater. They arrived there just before sunset. Goro had already put on the robes and pinned the ensignia. Everyone assumed they were gonna get picked up, so they stood there for an uncomfortably long time. Eventually someone noticed a hole on the far side of the crater. All except Goro took the potion and off they went.
 
-In the hole on the side of the crater they found a wooden door. 
+In the hole on the side of the crater they found a wooden door. Goro nervously knocked beofre going in. The rest of the group stayed waited outside.  
+After going through a small hallway Goro met with two cultmembers. One of them, a very friendly lady named Rosemary, welcomed him. Goro introduced himself as Corrin and offered the insignia as identification.  
 
+The other member, a moody looking bloke, came over to check Goro's belongings.  
+"I'm gonna have to check you and your bag."
+"Is zhat really necessary?" Rosemary asked in a French accent (whatever that is). 
+"Yes, come here".  
+
+"It's fine," Goro said.  
+The cultist patted him down, but luckily didn't find the daggers.  
+"Allright, and the bag."  
+Goro opened up his bag and removed the contents.  
+"Some water, a couple of candles just to be sure. Oh and I brought a bottle of wine as a gift."  
+The man looked annoyed at Goro. "Is this a joke?"  
+Goro's heart began racing. "Ehh, no. I thought it would be a nice little gift for my new family," he said like a nervous wreck.  
+"You thought it be a good idea to bring alcohol? You know that's forbidden here."  
+"Oh I'm so sorry. My masters are very busy, I think they forgot to mention it."  
+"Mention? What? Haven't you read the manuscripts!?"  
+Goro was just about ready to use those hidden daggers on himself. "Oh I must've missed it or forgotten. You know how big those 4 books are. Lot's of text..."  
+"I can't believe they chose you for the accession. I'm gonna have to confiscate this. Go on."  
+"Yes of course, thank you."  
+Goro had never felt such shame in his life.  
+"Alor... zhat Was a bit awkward" said Rosemary. "Let me show you around now.  
+
+Rosemary and Goro just entered the canteen before another cultist told her that they were gonna do the ceremony now. The tour would have to wait.  
+The two of them moved into the ceremonial chamber. There were heightened plateaus leading to more chambers on each side. In the middle was also a heightened stage with on the far side a statue and on the near side an altar on which a unique looking dagger lay.  
+
+Meanwhile team transparent decided to finally move in, awkwardly dodging the guarding cultists.   
+
+The ceremonial room filled with more and more people. About 30 or so. The messiah himself, Ansis Pare, appeared. Moving onto the stage. He gave a compelling speech about how the time of the awakening of the Storm neared. He mentioned their plans to overrule king Dagon. Very soon they would rule the world.  
+
+During his speech team transparent managed to move to the entrance of the ceremonial room, just in time to see the accession of 'Corrin'.
+ 
+From the left entrance of the room a Kobold was being carried towards the statue. Cultist lay the paralyzed Kobold on a stone slab. While this happened Goro heard a voice in his head. Ansis' voice, but his mouth wasn't moving. He heard him say that he had nothing to worry about. That he (Corrin) had done magnificent work for the cult. Then with his real voice, the elf called Corrin up to the stage.  
+
+Goro was instructed to take the ceremonial dagger and to perform the sacrificial rite. Without much of a choice Goro did what he was told. He took the blade and turned towards the poor Kobold all while avoiding his gaze. Goro knew what was expected from him, blood must flow. He raised the dagger above his head, and then brought it down fiercely into the Kobold's abdomen. Goro knew piercing the heart would get it stuck between the ribs. Blood must flow.   
+He dragged the dagger down, tearing scales, splitting flesh. Blood flowed off of the slab, painting the floor a dark red.  
+The crowd cheered, Ansis congratulated him.   
+
+Snass was initially horrified, until he found out that the sacrificial Kobold was of another skin color than him. Still he wanted to try and save him. While the cultist surrounded Goro to congratulate him, Snass managed to cast Heal Wounds on the Kobold, keeping it alive.  
+Mortharai wasn't as interested in the whole ordeal. He wanted to know what was behind this door at the end of the hall. He slowly opened it, discovering yet another hallway leading somewhere. There was a strange rhythmic thumping sound coming from the other end.
+
+More cultist were on their way. The invisible group had to move, and they decided the newly discovered hallway was their best bet. After entering the thumping was replaced with silence and shuffling. Snass held up two fingers and pointed in the direction of the sounds. Mortharai snuck around the corner to see two cultist half naked quickly putting their clothes on. 
+
+The invisibles now stuck between a rock and a hard place, decided to turn back towards the ceremonial chamber. There was a gap between the cultist just large enough to pass through. Suki hid in the leftmost corner, while Snass and Mortharai hid in the right.   
+
+Ansis was telepathically congratulating Corrin one more time when he suddenly mentioned that "he felt the presence of strangers in the room."  
+The elf could see them standing in the corners, and with his might undid their invisibility.  
+"My followers, it seems we have some uninvited guests." He said while pointing towards the intruders.  
+"What are you waiting for. Get them." And then he teleported away.
+
+## Outnumbered
+Goro saw 30 cultist turn towards his companions, each ready to strike with daggers. But he could do nothing to help them.
+
+Hell broke loose. Suki's first instinct was to start shooting and slicing. Mortharai carefully chose his attacks in between his defensive spells.  
+Snass avoided the action and jumped around till he got to the Kobold, trying to speak to him. The Kobold was unresponsive. From his position at the back of the room Snass summoned his sword to aid him and his friends.  
+
+Now the group really did fight tooth and nail to get out of this situation alive. All while Goro put up the performance of his live acting completely confused and surprised towards the attack of these strangers.
+
+They quickly realized that their only chance of survival is to flee, so they did. All three of them managed to fight their way into the western entrance of the ceremonial chamber.
+
+[Shit over deuren baricaderen]
+
+[Shit over Super Kobold Snass]
+
+[Shit over Warlock babe en het veel te lange gevecht tegen een standbeeld]
+
+[Shit over arme Rosemary vermoorden]
+
+[Twist over wielstoelman]
