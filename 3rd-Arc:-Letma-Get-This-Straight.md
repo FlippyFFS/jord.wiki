@@ -354,7 +354,7 @@ Goro was just about ready to use those hidden daggers on himself. "Oh I must've 
 "I can't believe they chose you for the accession. I'm gonna have to confiscate this. Go on."  
 "Yes of course, thank you."  
 Goro had never felt such shame in his life.  
-"Alor... zhat Was a bit awkward" said Rosemary. "Let me show you around now.  
+"Alor... zhat was a bit awkward" said Rosemary. "Let me show you around now.  
 
 Rosemary and Goro just entered the canteen before another cultist told her that they were gonna do the ceremony now. The tour would have to wait.  
 The two of them moved into the ceremonial chamber. There were heightened plateaus leading to more chambers on each side. In the middle was also a heightened stage with on the far side a statue and on the near side an altar on which a unique looking dagger lay.  
