@@ -393,10 +393,19 @@ Now the group really did fight tooth and nail to get out of this situation alive
 
 They quickly realized that their only chance of survival is to flee, so they did. All three of them managed to fight their way into the western entrance of the ceremonial chamber.
 
+--------------------------
+Goro, surrounded by his fake new family can just barely notice his party of misfits rush out of the altar room. They left him alone in a strange place, surrounded by strange people. Distant shouts, cries of pain and blasts of coloured light coming from the corridor leaves him paranoid, unknowing what is happening to his friends.
 
-[Shit over deuren baricaderen]
+### The run
+Mortharai, Suki and Snass all quickly make their way through the dimly lit winding rocky corridors. Running from what seems like an endles stream of angry cultists. After a few tense seconds of running they stumble upon a crossing. They are left with a choice. To their left, a door that they do not know what is behind or where it leads.  Or the right, where they hear the roars of more cultists eager for a fight.
 
-[Shit over Super Kobold Snass]
+While Mortharai and Snass catch up. Suki, the fastest of the group, made the split second decision to try and open the door. But alas, it proved too sturdy for her elven nimbleness. Being slowly backed into the corner Snass felt that Suki was struggleing to open the large wooden door. Trusting that Mortharai would be able to handle himself the kobold drank one of the potions they found a day ago. From the moment the liquid touched his lips a surge of energy rushed throughout Snass's body and gave him strenght he never felt before. From behind his blindfold his pupils were dialating with adrenaline. The once weak little kobold pushed Suki aside and forced the big wooden door open.
+
+Mortharai saw his opening and quickly lept away from the cultists that were slowly surrounding him and dashed through the door. Pulling Suki with him. Sensing that his friend were inside, Snass picked up a large crate and barricaded the door. With the sounds of bonking at the door, the trio had to quickly act. They have seemd to enter some sort of storage room, with on the other end another door. Mortharai checked it out and discoverd that it lead to another corridor and an even larger door. This door had the possibility to be barricated with a wooden latch. And with a little hesitation Mortharai dropped the latch in its place. Just mere seconds after he did this, there was also sounds of bonking coming from the other side of that door. "Go around, you guys in the back. go around!" The voiced on the other side yelled out. 
+
+Snass, still in somewhat of a besrking rage over his newly aquired strenght picked up a filled barrel with ease. Fealing that they might be cut off from the other end, the trio pushed on with haste. only to stumble upon a downward leading slopen leading to a large room, with a big towering stone platform in the middle. Upon it stoot a familiar face. It was the same woman that fell through the earth at Rodricks tower many weeks ago. Without a moment hesitation, Snass chucked the barrel at the woman. Only to come up short and it dropping a couple of feet infront of her. "Ohh~ this is going to be fun" the mysterious woman exlaimed. 
+
+
 
 [Shit over Warlock babe en het veel te lange gevecht tegen een standbeeld]
 
