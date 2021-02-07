@@ -393,6 +393,7 @@ Now the group really did fight tooth and nail to get out of this situation alive
 
 They quickly realized that their only chance of survival is to flee, so they did. All three of them managed to fight their way into the western entrance of the ceremonial chamber.
 
+
 [Shit over deuren baricaderen]
 
 [Shit over Super Kobold Snass]
