@@ -395,7 +395,7 @@ They quickly realized that their only chance of survival is to flee, so they did
 
 Goro, surrounded by his new family can just barely see his party of misfits rush out of the altar room. They left him alone in a strange place, surrounded by strange people. Distant shouts, cries of pain and blasts of coloured light coming from the corridor leaves him paranoid, unknowing what is happening to his friends. Leaving his thoughts to run wild with what could happen.
 
-### The Escape
+## The Escape
 Mortharai, Suki and Snass all quickly make their way through the dimly lit winding rocky corridors. Running from what seems like an endless stream of angry cultists. After a few tense seconds of running they stumble upon a crossing. They are left with a choice. To their left, a door that they do not know what is behind or where it leads.  Or the right, where they hear the roars of more cultists eager for a fight.
 
 While Mortharai and Snass catch up. Suki, the fastest of the group, made the split second decision to try and open the door. But alas, it proved too sturdy for her elven nimbleness. Being slowly backed into the corner Snass felt that Suki was struggleing to open the large wooden door. Trusting that Mortharai would be able to handle himself the kobold drank one of the potions they found a day ago. From the moment the liquid touched his lips a surge of energy rushed throughout Snass's body and gave him strength he has never felt before. From behind his blindfold his pupils were dilating with adrenaline. The once weak little kobold pushed Suki aside and forced the big wooden door open.
