@@ -426,7 +426,7 @@ Goro put on his best performance to save his life. He nervously scratched his ri
 Questions kept being flung at him. "Why were they here", "why was the kobold still alive", "why didn't you fight back".   
 Unwaveringly he denied any involvement in the attack. Desperately he tried to answer the cultists.  
 
-His saving grace was a young thiefling named Kyra who doubted that Corrin have orchestrated such an attack. Better yet she figures that Straus in all his love and wisdom would not allow an impostor to come into their ranks. It was this that finally put an end to this nerve wrecking argument. 
+His saving grace was a young thiefling named Kyra who doubted that Corrin, being a halfling, could have orchestrated such an attack. Better yet she figures that Straus in all his love and wisdom would not allow an impostor to come into their ranks. It was this that finally put an end to this nerve wrecking argument. 
 "Fine," an older high ranking cultist said. "We don't know how much of the ceremony the intruders had seen, but if they know about our mission involving king Dagon then we have a serious problem. The Straus Mysterium is currently moving with a convoy. We have to intercept the convoy to protect the holy book. Berkas, I want you to go on this mission. And take Faticus Kyra and Faticus Corrin with you."  
 "Him!?" Berkas blurted out.
 "Yes. You will leave tomorrow morning."
@@ -467,13 +467,13 @@ Finally he put the book aside, and as he lay in this strange new bed he couldn't
 It was the first time in months that Goro was so distant from his friends. Fate had brought the little group of outcasts together. Even though he didn't want anything to do with them initially, somehow they had grown on Goro without him even noticing. He wasn't aware of it, but he did miss them.  
 His thoughts drifted, weariness took over. As he fell asleep in the midst of enemy territory he reminisced on earlier adventures.
 
-Goro awoke to the sound of knocking at his bedroom door. It was Kyra.  
+Goro awoke to the sound of knocking at his bedroom door. It was one of the cultist.  
 "Corrin, we're leaving soon. Gather your things and come to the entrance hall."  
 
 He didn't have much to pack. He got dressed, daggers still strapped to his arms, his smudge still itching. He took the book with him just to be sure. 
 When he got to the entrance hall most of the group was already there. Berkas, Kyra and a couple initiates which would become 9 in total. Goro noticed that nobody had their robes on anymore except for him. Silently, but nevertheless awkwardly he took of his own and stuffed it in his backpack. Luckily he still had his regular outfit on him. 
 
-They left for the Shrieking Pass. The journey through the Greygallows and Alderage was mostly uneventful. Lot's of boring scenery. Hills and grassy plains as far as the eye can see.  
+They left for the Shrieking Pass. No horses or carriges, they travveld by foot. After a couple of days travvel the ground started to shake. Confusion arose in the group and Kyra realised it was a worm. She orderd the cultists to get ready on the north side. But the shaking slowly died off. After this weird event, the group went back into formation and carried on. The rest of the journey was quite uneventfull. Lot's of boring scenery. Hills and grassy plains as far as the eye can see.  
 They visited tiny villages and slept in tents each night.
 
 On the second night Goro's peaceful sleep was horribly disturbed. Goro awoke outside, all tied up. Berkas stood before him.   
@@ -515,19 +515,19 @@ Goro, shocked that this actually worked, rushed to Berkas to apologize. Berkas b
 Continuing towards the destination Goro's mind wandered again. Why have I been bestowed with this power that wasn't meant for me. Is it so easy to fool a god? And if not, why was I still chosen?  
 Goro wasn't sure if he liked his new ability. He hoped the itching would eventually go away.
 
-After three full days of travel they finally reached the Shrieking Pass. They found their carriage surrounded by human and orc corpses. The Straus Mysterium was gone. Kyra checked the bodies.  
-"The kills are very fresh, they couldn't have gone far."  
-Berkas worriedly turned to the group. "Find out which way they went, now!"  
+After three full days of travel they finally reached the Shrieking Pass. They found their carriage surrounded by a dozen human and a couple of orc corpses. It was the caravan they had been tasked to find. The one carrying the Straus Mysterium. And it was gone. Kyra checked the bodies,  
+"The kills are very fresh." She said to Berkas, after which she started to make a cut to draw blood and store them in small glass vials. "God dammit Kyra, this is not the time." Berkas said. He worriedly turned to the rest of the group. "Find out which way they went, now!"  
 
-"Orcs stealing an important book, sounds familiar" he thought to himself.  
+"Orcs stealing an important book, sounds familiar" he Goro thought to himself.  
 Goro grabbed a short sword while looking for clues from one of the corpses. It seemed a brawl was surely brewing and he was without his trusty rapier.  
 Meanwhile an initiate found a trail of blood leading further into the mountains. Following this trail eventually led to a clearing near the bottom of a crevice where many orcs were just orc-ing about.
-The cultists charged into an all-out attack. Initiates and orcs fighting left and right while Goro and his two peers take out two orcs that charged right at them. With those dispatched they hurried deeper into the crevice where four more orcs sat idling around a campfire. With no long-range abilities Goro had no choice to try and sneak up on them. He moved closer to get some free damage in. Berkas and Kyra had other plans though and watched from a safe distance.  
-Mere seconds from striking distance the orcs noticed the sneaking halfling. The surprise was gone and Goro, startled by the orcs being startled, forgot his newfound ability and instinctively grabbed for his sword.  
-He was not in a good position. The orcs initially hadn't noticed the others and focussed their attacks on him. Multiple slashes and javelins made devestating contact before Kyra and Berkas joined in. Hanging on by the skin of his teeth Goro managed to blast the nearest orcs away from him to flee to safety. The orcs persued him, but Goro was now in the company of his two fellow cultists whom managed to finish them off.   
+The group snuck up on them and Berkas, using hand signals orderd everybody to get ready for an all-out attack. Then when he gave the order the Initiates rushed in and faced the orcs head on. While the Initiates and orcs were fighting left and right of the crevice entrance two more orcs charged up to the three Fatici. Quite easily the three of them took care of the pair. With those dispatched they moved into the crevice, 'Corrin'taking the lead closely follwed by Berkas, and Kyra leisurly follwed them. 
 
-The three took a short breather near the campfire and Kyra patched Goro up a bit when suddenly in the distance a tiny ugly orc-child was stood watching them. In his arms he held the Straus Mysterium.  
-"The book is mine! You'll never catch me!" the little orc screamed.
+Four more orcs sat idling around a campfire. With no long-range abilities Goro had no choice to try and sneak up on them. He moved closer to get some free damage in. Berkas and Kyra had other plans though and watched from a safe distance. Mere seconds from striking distance the orcs noticed the sneaking halfling. The surprise was gone and Goro, startled by the orcs being startled, forgot his newfound ability and instinctively grabbed for his blade.  
+He was not in a good position. The orcs initially hadn't noticed the others and focussed their attacks on him. Multiple slashes and javelins made devestating contact before Kyra and Berkas joined in. "Pfft. Halflings Kyra remarked whist watching 'Corrin' fight for his life. Hanging on by the skin of his teeth Goro managed to blast the nearest orcs away from him to flee to safety. The orcs persued him, but Goro was now in the company of his two fellow Fatici whom managed to finish them off.   
+
+The three took a short breather near the campfire and Kyra patched 'Corrin' up a bit when suddenly in the distance a tiny ugly orc-child crawled out of a hole and was watching them. In his arms he held the Straus Mysterium.  
+"The book is mine! You'll never catch me! Hahahahaaa" the little orc screamed whislt he was running up a thin pathway up the walls of the crevas.
 "After him!" shouted Berkas as the three went into a chase.
 
 # Session 11
