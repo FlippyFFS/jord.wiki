@@ -427,7 +427,7 @@ Questions kept being flung at him. "Why were they here", "why was the kobold sti
 Unwaveringly he denied any involvement in the attack. Desperately he tried to answer the cultists.  
 
 His saving grace was a young thiefling named Kyra who doubted that Corrin have orchestrated such an attack. Better yet she figures that Straus in all his love and wisdom would not allow an impostor to come into their ranks. It was this that finally put an end to this nerve wrecking argument. 
-"Fine," an older high ranking cultist said. "We don't know how much of the ceremony the intruders had seen, but if they know about our mission involving king Dagon then we have a serious problem. The Straus Mysterium is currently moving with a convoy. We have to intercept the convoy to protect the holy book. Berkas, I want you to go on this mission. And take Kyra and Corrin with you."  
+"Fine," an older high ranking cultist said. "We don't know how much of the ceremony the intruders had seen, but if they know about our mission involving king Dagon then we have a serious problem. The Straus Mysterium is currently moving with a convoy. We have to intercept the convoy to protect the holy book. Berkas, I want you to go on this mission. And take Faticus Kyra and Faticus Corrin with you."  
 "Him!?" Berkas blurted out.
 "Yes. You will leave tomorrow morning."
 
@@ -435,7 +435,7 @@ The meeting ended. Together with the cultists Goro left the room. He was now alo
 Goro noticed that the old man was still sitting at the meeting table. Perhaps he could help him.  
 
 Goro went back in. 
-"Oh hi Corrin. Can I help you? the old man asked."  
+"Oh Faticus Corrin. Can I help you? the old man asked."  
 "Hi, yes. I'm looking for some reading material. Is there a library section here?"  
 "No, not really. But you could read the evaluations, couldn't you?"  
 "Well, I haven't brought my own. I was looking where I could find them."  
