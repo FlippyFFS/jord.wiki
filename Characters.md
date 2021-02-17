@@ -5,7 +5,7 @@ On this page you can find information on many of the Lords and other people of s
 The Manderly Household is the governing body of the Headlands. They are located in Whiteport. Sigil, a Trident with blue background.
 
 **Wilfred Manderly**, Lord of Whiteport and acting Warden of The Headlands
-* His late father, {Wendel Manderly}, hanged under mysterious circumstances
+* His late father, {Wendel Manderly}. Decesed, hanged under mysterious circumstances
 * His sister, Walda
 * His brother, Willem, training with The Exioms
 * His household:
@@ -16,7 +16,7 @@ The Manderly Household is the governing body of the Headlands. They are located 
 * Lords/Knights sworn under him:
   * Vance Pipar, Lord of Wickenden, now a captive of Wilfred Manderly
     * His wife, creepily young
-    * {Sir Reynald de Chauteur}, Death by beheading for high treason
+    * {Sir Reynald de Chauteur}, Deceased, death by beheading for high treason
     * Marco and Palu, two of his soldiers
   * {Sir Rodrik}, former knight, killed by party
     * Unnamed Warlock lover of Rodrick who disappeared into the ground
@@ -68,3 +68,6 @@ The Factici
 The Initiates
 * Bow, The initiate that gave the tour of their base to 'Corrin' and let him borrow his copy of The evaluation of the Straus Mysterium part 1.
 * Rosamary, The female cultist that first welcomed 'Corrin' to their base. Decesed, killed by Suki, whilst the party was making their escape.
+
+Unknown,
+* Unnamed Warlock lover of Rodrick. Decesed, killed by Snass Coppersnout.
