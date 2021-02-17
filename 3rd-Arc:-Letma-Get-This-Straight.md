@@ -429,12 +429,26 @@ Unwaveringly he denied any involvement in the attack. Desperately he tried to an
 His saving grace was a young thiefling named Kyra who doubted that Corrin have orchestrated such an attack. Better yet she figures that Straus in all his love and wisdom would not allow an impostor to come into their ranks. It was this that finally put an end to this nerve wrecking argument. 
 "Fine," an older high ranking cultist said. "We don't know how much of the ceremony the intruders had seen, but if they know about our mission involving king Dagon then we have a serious problem. The Straus Mysterium is currently moving with a convoy. We have to intercept the convoy to protect the holy book. Berkas, I want you to go on this mission. And take Kyra and Corrin with you."  
 "Him!?" Berkas blurted out.
+"Yes. You will leave tomorrow morning."
 
+The meeting ended. Together with the cultists Goro left the room. He was now alone. It was late and he had to wake up early, but he was not ready to sleep just yet. Goro came here too unprepared, he had to learn more about the cult before things went even more south for him.
+Goro noticed that the old man was still sitting at the meeting table. Perhaps he could help him.  
 
-The meeting ended, the cultists left. Goro was left alone. It was late and he had to wake up early, but he was not ready to sleep just yet. Goro came here too unprepared, he had to learn more about the cult before things went even more south.
+Goro went back in. 
+"Oh hi Corrin. Can I help you? the old man asked."  
+"Hi, yes. I'm looking for some reading material. Is there a library section here?"  
+"No, not really. But you could read the evaluations, couldn't you?"  
+"Well, I haven't brought my own. I was looking where I could find them."  
+"I see. You haven't gotten your stuff yet. You should ask Rosemary, she can help you."  
+"Ah yes. I met her earlier today but I haven't seen her since the attack. Do you know where I could find her?"  
+"She's often stands on guard near the entrance. You should look for her there."
 
+Goro thanked the old man and went to look for her.  
+In the entrance hall he met another cultist on guard.  
 
-
-
-
-
+"Hi. Do you know where I could find Rosemary?" Goro asked.  
+The cultist's friendly smile disappeared. Goro knew exactly what had happened from the way the cultist looked at him with sad eyes.  
+"I'm sorry," the guard said. "Rosemary didn't make it. Those...Those bastards killed her."  
+Goro felt genuinely appalled to hear that. He liked her. He didn't know her at all, but she was only ever kind to him. For all he knew she didn't deserve to die.  
+"That's terrible..." Goro replied.  
+"They will pay for what they have done. Her death, and the death of all who have fallen, will be avenged." The cultist's words rang sincere, but they lacked anger. It was clear that he and many other were simply crestfallen. The wounds of battle were still very fresh.
