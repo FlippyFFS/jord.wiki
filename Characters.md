@@ -58,13 +58,13 @@ Group of kobolds who believe a long-lost dragon named 'Aes' to be their deity.
 * Her daughter, Heloise Letma, acting Lady of Castle Letma
 
 ### The Cult of Straus
-** Ansis Pare, an old elf and the leader of the cult. Also the author of The evaluation of the Straus Mysterium. (4 parts)
+* Ansis Pare, an old elf and the leader of the cult. Also the author of The evaluation of the Straus Mysterium. (4 parts)
 
-*The Factici
-Faticus Berkas, The cultist who confiscated 'Corrins' wine and doubted his loyalty from the beginning.
-Faticus Kyra, Tiefling that went on the quest with Berkas and Corring to secure the Straus Mysterium.
-Faticus Corrin, Decesed, killed by part. Halfling, soon to be Faticus in the Cult of Straus. Currently being impersonated by Goro.
+The Factici
+* Faticus Berkas, The cultist who confiscated 'Corrins' wine and doubted his loyalty from the beginning.
+* Faticus Kyra, Tiefling that went on the quest with Berkas and Corring to secure the Straus Mysterium.
+* Faticus Corrin, Decesed, killed by part. Halfling, soon to be Faticus in the Cult of Straus. Currently being impersonated by Goro.
 
-*The Initiates
-Bow, The initiate that gave the tour of their base to 'Corrin' and let him borrow his copy of The evaluation of the Straus Mysterium part 1.
-Rosamary, The female cultist that first welcomed 'Corrin' to their base. Decesed, killed by Suki, whilst the party was making their escape.
+The Initiates
+* Bow, The initiate that gave the tour of their base to 'Corrin' and let him borrow his copy of The evaluation of the Straus Mysterium part 1.
+* Rosamary, The female cultist that first welcomed 'Corrin' to their base. Decesed, killed by Suki, whilst the party was making their escape.
