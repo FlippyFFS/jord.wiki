@@ -16,9 +16,9 @@ The Manderly Household is the governing body of the Headlands. They are located 
 * Lords/Knights sworn under him:
   * Vance Pipar, Lord of Wickenden, now a captive of Wilfred Manderly
     * His wife, creepily young
-_    * {Sir Reynald de Chauteur}, Death by beheading for high treason_
+     * _{Sir Reynald de Chauteur}, Death by beheading for high treason_
     * Marco and Palu, two of his soldiers
-_  * {Sir Rodrik}, former knight, killed by party_
+   * _{Sir Rodrik}, former knight, killed by party_
     * Unnamed Warlock lover of Rodrick who disappeared into the ground
   * Sir Goro Marmidas, a halfling
   * Sir Suki Sagelock, a wood elf
@@ -46,9 +46,9 @@ Group of kobolds who believe a long-lost dragon named 'Aes' to be their deity.
 
 ### Other
 
-_* {David van Propria}, a supposed writer, killed by party_
-_  * His supposed assistent, {Ryan}, killed by party_
-_* {Unknown old woman}, who planned on sacrificing the Saltpans villagers for some ritual, killed by party_
+* _{David van Propria}, a supposed writer, killed by party_
+  * _His supposed assistent, {Ryan}, killed by party_
+* _{Unknown old woman}, who planned on sacrificing the Saltpans villagers for some ritual, killed by party_
 * Will, older gentleman in a rollchair. Suspected of being part in the hanging of Wendel Manderly
 
 # Greygallows
@@ -67,7 +67,7 @@ The Factici
 
 The Initiates
 * Bow, The initiate that gave the tour of their base to 'Corrin' and let him borrow his copy of The evaluation of the Straus Mysterium part 1.
-_* Rosamary, The female cultist that first welcomed 'Corrin' to their base. Killed by Suki, whilst the party was making their escape._
+* _Rosamary, The female cultist that first welcomed 'Corrin' to their base. Killed by Suki, whilst the party was making their escape._
 
 Unknown,
-_* Unnamed Warlock lover of Rodrick. Killed by Snass Coppersnout._
+* _Unnamed Warlock lover of Rodrick. Killed by Snass Coppersnout._
