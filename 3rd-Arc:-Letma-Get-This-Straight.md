@@ -527,7 +527,7 @@ Mere seconds from striking distance the orcs noticed the sneaking halfling. The 
 He was not in a good position. The orcs initially hadn't noticed the others and focussed their attacks on him. Multiple slashes and javelins made devestating contact before Kyra and Berkas joined in. Hanging on by the skin of his teeth Goro managed to blast the nearest orcs away from him to flee to safety. The orcs persued him, but Goro was now in the company of his two fellow cultists whom managed to finish them off.   
 
 The three took a short breather near the campfire and Kyra patched Goro up a bit when suddenly in the distance a tiny ugly orc-child was stood watching them. In his arms he held the Straus Mysterium.  
-"The book is mine! You'll never catch me!" the orc-brat screamed.
+"The book is mine! You'll never catch me!" the little orc screamed.
 "After him!" shouted Berkas as the three went into a chase.
 
 # Session 11
