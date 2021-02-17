@@ -458,13 +458,13 @@ Goro nodded. The cultist's words rang sincere, but they lacked anger. It was cle
 Goro explained that Rosemary was supposed to give him a tour, but that never happened. He would also like to read the evaluation, just to get his mind off things. Relax for a bit through the words of Ansis. The reason for wanting the book was of course a lie.  
 "Oh it would be my pleasure to show you around," said the cultist.  
 
-After a quick tour he gave Goro his own copy of volume 1. Goro thanked his new peer again and went into his sleeping quarters.
+After a quick tour he gave Goro his own copy of Volume 1. Goro thanked his new peer again and went into his sleeping quarters.
 Another friendly person Goro thought to himself.  
 In his room he noticed that an itch that started an hour ago was still stubbornly present. He checked his arm and saw a shocking visual. A dark smudge had manifested itself on his skin. It itched like crazy and it wouldn't come off. While looking at Goro remembered seeing tattoos of Straus' symbol on this exact spot on the arms of all other cultists. The smudge faintly had the shape of the symbol as well.  
-Goro tried to ignore the itching for now. He dove into the book, stayup up untill the late hours to find any information that could help him. He didn't find anything particular of direct value. Nothing about the smudge. Nothing interesting on Ansis except for his narcissism. Only thing that stood out was the many mentions of love. The love of Straus. Lot's of love. Goro didn't exactly know what this meant.
+Goro tried to ignore the itching for now. He dove into the book, staying up until the late hours to find any information that could help him. He didn't find anything particular of direct value. Nothing about the smudge. Nothing interesting on Ansis except for his narcissism. Only thing that stood out was the many mentions of love. The love of Straus. Lot's of love. Goro didn't exactly know what this meant.
 
 Finally he put the book aside, and as he lay in this strange new bed he couldn't help but wonder. Were these people really bad? Or were they mere victims of Ansis' narcissistic complex. What is their plan for a new world order, can it really be that bad if they speak so much about love? And what the hell did Corrin do to deserve such praise from these people.  
-It was the first time in months that Goro was so distant from his friends. Fate had brought the little group of outcasts together. Even though he didn't want anything to do with them initally, somehow they had grown on Goro withouth him even noticing. He wasn't aware of it, but he did miss them.  
+It was the first time in months that Goro was so distant from his friends. Fate had brought the little group of outcasts together. Even though he didn't want anything to do with them initially, somehow they had grown on Goro without him even noticing. He wasn't aware of it, but he did miss them.  
 His thoughts drifted, weariness took over. As he fell asleep in the midst of enemy territory he reminisced on earlier adventures.
 
 Goro awoke to the sound of knocking at his bedroom door. It was Kyra.  
@@ -478,7 +478,7 @@ They visited tiny villages and slept in tents each night.
 
 On the second night Goro's peaceful sleep was horribly disturbed. Goro awoke outside, all tied up. Berkas stood before him.   
 Goro tried to keep his cool but Berkas was having none of it.   
-"You are not really Corrin. Tell me who you really are." Berkas said menicingly.  
+"You are not really Corrin. Tell me who you really are." Berkas said menacingly.  
 Goro knew Berkas was suspicious, but this came kinda out of nowhere. How did he know? Goro faked ignorance again.  
 "I don't know what you're talking about. I know you don't trust me but I'm really Corrin."  
 "NO YOU'RE NOT. TELL ME WHO YOU ARE! WHAT DID YOU DO?" Yelled Berkas.  
@@ -497,7 +497,7 @@ Barely able to speak he muttered, "if you kill me now you'll be dead as well."
 Berkas put his hand on Goro's shoulder one more time. With the pain came an overwhelming blast in sight and sound, blowing his tent away.  
 Goro lay on his bedroll with clear skies above him. He grabbed his right arm which was painfully stinging and he noticed that he was not tied up anymore.  
 The blast had awoken all the other cultists whom had come to see what happened.  
-Kyra checked if Goro was allright. She turned to Berkas and said that "it had already started".  
+Kyra checked if Goro was alright. She turned to Berkas and said that "it had already started".  
 Berkas nodded. "It seems you were indeed chosen by Straus, and who am I to against his will."  
 He pointed to an initiate. "You. Help Corrin get his tent back up."
 
@@ -508,17 +508,26 @@ During a break later that day Berkas walked up to him.
 Berkas nodded in a way that said 'Go on'.
 
 Goro had no affiliation with magic at all, so he wasn't really sure what he was doing. He tried to sense if he felt something different in or on his body. The only thing which he felt was out of the ordinary was the itching on his arm. Maybe that's the key, he thought. Goro decided to try something, no idea if it would actually work.  
-Goro focussed really hard on the itch with the intent to try and make it move. As he focussed he imagined the itch spreading through his arm, moving lower and lower. And as he imagined this he actually did feel it. The itch spread across his lower arm, into his wrist, palm, and fingers. When it reached his fingertips it started tingling more and more until he felt that he needed to discharge it somehow.   
+Goro focused really hard on the itch with the intent to try and make it move. As he focused he imagined the itch spreading through his arm, moving lower and lower. And as he imagined this he actually did feel it. The itch spread across his lower arm, into his wrist, palm, and fingers. When it reached his fingertips it started tingling more and more until he felt that he needed to discharge it somehow.   
 Goro stretched his arm and opened his hand wide. At that exact moment a thunderous shockwave was released around him about 15 meters in diameter. Berkas, who was standing a bit too close, was blasted back about 10 meters.  
 Goro, shocked that this actually worked, rushed to Berkas to apologize. Berkas burst out in laughter. "You seem to have gotten the hang of it pretty quickly."
 
 Continuing towards the destination Goro's mind wandered again. Why have I been bestowed with this power that wasn't meant for me. Is it so easy to fool a god? And if not, why was I still chosen?  
 Goro wasn't sure if he liked his new ability. He hoped the itching would eventually go away.
 
-After three full days of travel they finally reached the Shrieking Pass. They found their carriage surrounded by human and orcish corpses. The Straus Mysterium was gone. Kyra checked the bodies.  
+After three full days of travel they finally reached the Shrieking Pass. They found their carriage surrounded by human and orc corpses. The Straus Mysterium was gone. Kyra checked the bodies.  
 "The kills are very fresh, they couldn't have gone far."  
 Berkas worriedly turned to the group. "Find out which way they went, now!"  
 
-Goro wile looking for clues grabbed a short sword from one of the corpses. It seemed a fight was due soon and he was without his rapier.  
-"Orcs stealing an important book, sounds familiar" he tought to himself.  
-Meanwhile an ini
+"Orcs stealing an important book, sounds familiar" he thought to himself.  
+Goro grabbed a short sword while looking for clues from one of the corpses. It seemed a brawl was surely brewing and he was without his trusty rapier.  
+Meanwhile an initiate found a trail of blood leading further into the mountains. Following this trail eventually led to a clearing near the bottom of a crevice where many orcs were just orc-ing about.
+The cultists charged into an all-out attack. Initiates and orcs fighting left and right while Goro and his two peers take out two orcs that charged right at them. With those dispatched they hurried deeper into the crevice where four more orcs sat idling around a campfire. With no long-range abilities Goro had no choice to try and sneak up on them. He moved closer to get some free damage in. Berkas and Kyra had other plans though and watched from a safe distance.  
+Mere seconds from striking distance the orcs noticed the sneaking halfling. The surprise was gone and Goro, startled by the orcs being startled, forgot his newfound ability and instinctively grabbed for his sword.  
+He was not in a good position. The orcs initially hadn't noticed the others and focussed their attacks on him. Multiple slashes and javelins made devestating contact before Kyra and Berkas joined in. Hanging on by the skin of his teeth Goro managed to blast the nearest orcs away from him to flee to safety. The orcs persued him, but Goro was now in the company of his two fellow cultists whom managed to finish them off.   
+
+The three took a short breather near the campfire and Kyra patched Goro up a bit when suddenly in the distance a tiny ugly orc-child was stood watching them. In his arms he held the Straus Mysterium.  
+"The book is mine! You'll never catch me!" the orc-brat screamed.
+"After him!" shouted Berkas as the three went into a chase.
+
+# Session 11
