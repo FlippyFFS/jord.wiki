@@ -56,3 +56,6 @@ Group of kobolds who believe a long-lost dragon named 'Aes' to be their deity.
 
 **Hannah Letma**, Lady of Castle Letma, missing
 * Her daughter, Heloise Letma, acting Lady of Castle Letma
+
+### The Cult of Straus
+* Ansis Pare, an old elf and the leader of the cult. Also the author of The evaluation of the Straus Mysterium. (4 parts)
