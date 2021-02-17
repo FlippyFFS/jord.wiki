@@ -5,7 +5,7 @@ On this page you can find information on many of the Lords and other people of s
 The Manderly Household is the governing body of the Headlands. They are located in Whiteport. Sigil, a Trident with blue background.
 
 **Wilfred Manderly**, Lord of Whiteport and acting Warden of The Headlands
-_* His late father, {Wendel Manderly}. Hanged under mysterious circumstances_
+* _His late father, {Wendel Manderly}. Hanged under mysterious circumstances_
 * His sister, Walda
 * His brother, Willem, training with The Exioms
 * His household:
