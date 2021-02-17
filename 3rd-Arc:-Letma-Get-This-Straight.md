@@ -422,7 +422,7 @@ Goro was sat in what looked like a meeting room. He still hadn't gotten his tour
 Anger was also among them. Especially the cultist Berkas who at this moment was yelling at who he thought was Corrin. It was the same one from earlier that day who had confiscated the bottle of wine.
 
 He accused Corrin of bringing the intruders in. He accused Corrin of being an impostor. He blamed Corrin for the death of his fellow men. The room was filled with piercing eyes and questioning murmurs.  
-Goro put on his best performance to save his life. He faked ignorance, told the room he had no idea who the attackers were.  
+Goro put on his best performance to save his life. He nervously scratched his right arm and faked ignorance, told the room he had no idea who the attackers were.  
 Questions kept being flung at him. "Why were they here", "why was the kobold still alive", "why didn't you fight back".   
 Unwaveringly he denied any involvement in the attack. Desperately he tried to answer the cultists.  
 
@@ -450,5 +450,27 @@ In the entrance hall he met another cultist on guard.
 The cultist's friendly smile disappeared. Goro knew exactly what had happened from the way the cultist looked at him with sad eyes.  
 "I'm sorry," the guard said. "Rosemary didn't make it. Those...Those bastards killed her."  
 Goro felt genuinely appalled to hear that. He liked her. He didn't know her at all, but she was only ever kind to him. For all he knew she didn't deserve to die.  
-"That's terrible..." Goro replied.  
-"They will pay for what they have done. Her death, and the death of all who have fallen, will be avenged." The cultist's words rang sincere, but they lacked anger. It was clear that he and many other were simply crestfallen. The wounds of battle were still very fresh.
+"That's terrible..." Goro replied while scratching his arm.  
+"They will pay for what they have done. Her death, and the death of all who have fallen, will be avenged."  
+Goro nodded. The cultist's words rang sincere, but they lacked anger. It was clear that he and many other were simply crestfallen. The wounds of battle were still very fresh.  
+
+"Is there anything that I can help you with?" the cultist asked.  
+Goro explained that Rosemary was supposed to give him a tour, but that never happened. He would also like to read the evaluation, just to get his mind off things. Relax for a bit through the words of Ansis. The reason for wanting the book was of course a lie.  
+"Oh it would be my pleasure to show you around," said the cultist.  
+
+After a quick tour he gave Goro his own copy of volume 1. Goro thanked his new peer again and went into his sleeping quarters.
+Another friendly person Goro thought to himself.  
+In his room he noticed that an itch that started an hour ago was still stubbornly present. He checked his arm and saw a shocking visual. A dark smudge had manifested itself on his skin. It itched like crazy and it wouldn't come off. While looking at Goro remembered seeing tattoos of Straus' symbol on this exact spot on the arms of all other cultists. The smudge faintly had the shape of the symbol as well.  
+Goro tried to ignore the itching for now. He dove into the book, stayup up untill the late hours to find any information that could help him. He didn't find anything particular of direct value. Nothing about the smudge. Nothing interesting on Ansis except for his narcissism. Only thing that stood out was the many mentions of love. The love of Straus. Lot's of love. Goro didn't exactly know what this meant.
+
+Finally he put the book aside, and as he lay in this strange new bed he couldn't help but wonder. Were these people really bad? Or were they mere victims of Ansis' narcissistic complex. What is their plan for a new world order, can it really be that bad if they speak so much about love? And what the hell did Corrin do to deserve such praise from these people.  
+It was the first time in months that Goro was so distant from his friends. Fate had brought the little group of outcasts together. Even though he didn't want anything to do with them initally, somehow they had grown on Goro withouth him even noticing. He wasn't aware of it, but he did miss them.
+His thoughts drifted, weariness took over. As he fell asleep in the midst of enemy territory he reminisced on earlier adventures.
+
+Goro awoke to the sound of knocking at his bedroom door. It was Kyra.
+"Corrin, we're leaving soon. Gather your things and come to the entrance hall."  
+
+He didn't have much to pack. He got dressed, daggers still strapped to his arms, his smudge still itching. He took the book with him just to be sure. 
+When he got to the entrance hall most of the group was already there. Berkas, Kyra and a couple initiates which would become 9 in total. Goro noticed that nobody had their robes on anymore except for him. Silently, but nevertheless awkwardly he took of his own and stuffed it in his backpack. Luckily he still had his regular outfit on him. 
+
+They left for 
