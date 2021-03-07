@@ -531,3 +531,20 @@ The three took a short breather near the campfire where Kyra could patch Corrin 
 "After him!" shouted Berkas as the three hurried into chase.
 
 # Session 11
+As Suki, Mortharai and Snass exit the cultist's cave. A familiar face greets them, it is Will, the man in the rollchair. "You guys look like you need some help". Our heroes did not believe him and were ready to strike. But after a bit of back and forth, they decide. This was not the time and the place. And that he could possible answer many of their questions. Thus they tagged him along and ran back to Letma castle.
+
+After a bit more than an hour running they noticed the cultists were catching up on then. The were moving unnaturally fast and were gaining on them. Knowing that they couldnt outrun their enemies. Especially while pusing along a man in a rollchair. They decided to hide in one of the many unnatural holes in the landscape. As they were waiting for their foe's to get closer suddenly the ground started to shake, first a little bit, the harder and harder.
+
+The Cultists, knowing what was about to happen stopped, and didnt move a muscle. The shaking prooved to be almost to much for Snass, who relied on tremors for sight, was nearly blinded by the amount of shaking going on. Suddenly a massive worm like creature, with a big gaping maw and teeth the size of swords shot out of the ground. Nobody moves a muscle, not wanting to alert the worm. Everything seemed fine, untill the cultists started to shoot arrows at the group. These arrows did not hit anyone, but did create noise and vibration when landing on the rocky gound. The worm, now knew where he needed to go went back down and moved towards the party.
+
+Quickly the party reacted by doing the same back. And so it went on for a few tense minuites. The tremors coming from the ground moving ever so slightly towards either of the party's. Then, Snass who was seperated from the group tried to join his friends. But made a bit too much noise and attracted the monsterous worm. With some quick thinking he chucked a boupld of coings down one of the holes, succesfully distracting the creature with the sounds of coins dropping down a stone hole. This gave both parties a chance to advance. TO BE CONTINUED BY KEVIN
+
+
+
+
+
+
+
+
+
+
