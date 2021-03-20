@@ -4,7 +4,7 @@ The three Fatici, Berkas, Kyra and Goro, went after the little Orc whom had take
 
 The three tactically fought the Orc. Goro managed to sneak behind it for some critical stabs, Kyra sent out a barrage from a safe distance, and Berkas took some hits for the team. After chipping away some health from the brutish beast Goro blasted it down the cliff, it fell a significant height down into the water. Berkas was also hit. The blast knocked him right out and sent him flying into the water below as well.
 
-The Orc managed to get out onto land, but now wet and staggered it was barely able to keep it's composure. Only one good strike more was needed to make it drop to the ground for good. Kyra quickly dragged Berkas out of the water. Berkas surprisingly was still alive. Suddenly more footsteps and voices were heard coming towards them.
+The Orc climbed out of the pool, but now wet and staggered it was barely able to keep it's composure. Only one good strike more was needed to make it drop to the ground for good. Kyra quickly dragged Berkas out of the water. Berkas surprisingly was still alive. Suddenly more footsteps and voices were heard coming towards them.
 
 Three familiar faces stood in the opening of the crevice.  
 "Hey look it's Goro! Goro hey!!! It's us! We found you Goro! Do you have the book?" A familiar little Kobold yelled.  
