@@ -24,27 +24,55 @@ Behind Mortarai lay a tied up unconscious Berkas. Goro saw Kyra as well, tied to
 "I'm on a horse." Goro started talking.  
 "Where are we? What happened to the book?"  
 "None of your concern." Suki replied.  
-Goro felt ashamed, he sadly remembered everything clearly. He remembered how he lost control and attacked Snass.  
-Nobody spoke for a while until a groan disturbed the silence. Berkas has just woken up.
+Goro felt ashamed, he sadly remembered everything clearly. He remembered how he lost control and attacked Snass. This was not how he wanted to greet them.  
+Nobody spoke for a while until a groan disturbed the silence. Berkas had just woken up.
 
-"What is this! UNTIE ME RIGHT NOW YOU ASSHOLES, I WILL MURDER EACH AND EVERYONE OF YOU FOR WHAT YOU'VE DONE!"
+"What is this! UNTIE ME RIGHT NOW YOU ASSHOLES, I WILL MURDER EACH AND EVERYONE OF YOU FOR WHAT YOU'VE DONE!"  
 He frantically thrashed about on the horse's back.  
-"Oh hey Berkas," Goro said awkardly.  
-"Corrin! What? Why aren't you tied up!?"
+"Oh hey Berkas," Goro said awkwardly.  
+"Corrin! What? Why aren't you tied up!?"  
 "Oh well, I was out of breath and surrounded. Can't beat them on my own so I agreed to come along and they decided there was no need to tie me up. Can't really run anyway, it would be suicide."  
 Berkas groaned some more.
 
 Snass suddenly chuckled. "Oh yeah, he still thinks you're Corrin."  
 "What!" Berkas blurted. "So you really weren't who you said you were Corrin!   
-"No, wait. th..." Goro tried to interject. 
-"I knew I shouldn't have trusted you Corrin! I should have killed you right then and there!"
-"SHUT UP! You ruined it!" Goro suddenly burst out.  
-"... What?" 
-"I gave these people a fake name! I told them I was some guy named Goro so they couldn't trace any other cultists! But now they know so it doesn't matter anymore!"
-Berkas actually seemed to believe this, but he still had the weirdest look of confusion on his face.  
+"No, wait. th..." Goro tried to interject.  
+"I knew I shouldn't have trusted you Corrin! I should have killed you right then and there!" Berkas was almost foaming at the mouth.  
+"SHUT UP! You've ruined it!" Goro suddenly burst out.  
+"... What?"  
+"I gave these people a fake name! I told them I was just some guy named Goro so they couldn't trace any other cultists back through me! But now they know so it doesn't matter anymore!"  
+Berkas actually seemed to believe this bluff, but he still looked painfully confused by this fake revelation.  
 
 Nevertheless he struggled and tried to loosen the ropes around his wrists and ankles. Mortharai was well aware of this and gave Berkas a stern talking to. It didn't work. Mortharai looked at Berkas for an awkwardly long period of time until he managed to free himself.  
 Berkas jumped off the horse and just ran as fast as he could into a general direction.
 "Ehh, should let him get away." said Goro.  
 "No worries." replied Snass. He shot one of his spells with pinpoint accuracy at Berkas. He just dropped like a dead fly. No point in carrying him anymore.  
+
+## Genocide of the Innocent Horde
+Catle Letma was still a a long way to go, but time was running out. Their potions which protected them from the power of the Mysterium would only last for so long, they needed to make more. It wasn't a difficult potion to make. One of the main components, the needed flowers, could be found anywhere in abundance. It was the second component, alcohol, which they were lacking. If only Goro still had his wine still. They wouldn't make it back in time, and fermenting piss would take too long. They had to look for a shop in a nearby village.
+
+A couple hours of walking later they entered a quaint little settlement. As they approached the first houses the residents came out to greet them. Weird people they were, staring at them wide-eyed, holding pitchforks, brooms and all kinds of household weapons. It's true that they were a peculiar group, but something felt off.  
+"Hello. Nice weather we're having, aren't we?" the nearest resident said to them.  
+Goro replied, "Ah yes, indeed we are."  
+
+Slowly they moved into the village, and slowly more and more people came out staring at them.  
+Suki felt really suspicious. "I think we should turn back now."  
+"Nah", said Goro. "We've seen stranger things. They're just a bit eccentric around here."
+
+"Hello. Nice weather we're having, aren't we?" "Hello. Nice weather we're having, aren't we?" "Hello. Nice weather we're having, aren't we?"   
+Every person kept repeating the same question, the response didn't matter. The same greeting, over and over again, while the mass of people slowly came closer.  
+Even Goro started to feel uneasy. By now half of the village had gathered in front of them and everyone had completely stopped moving.  
+"Hello. Nice weather were having, aren't we?" asked Goro.  
+A grand "Yes, indeed we are." erupted simultaneously from the mass and they started to run towards the group.  
+Panic hit like a speeding carriage into a brick wall. "Let's get the fuck out!" 
+
+Suki and Mortharai immediately climbed onto the same horse and galloped the fuck away. Snass, who was blind and couldn't actually ride a horse got stuck between a house and a tree with the horde slowly approaching him and Kyra.  
+Goro had also never ridden a horse, but he had seen people do it before. With the help of his intuition and some luck he knew to steer it towards Snass. When in range Goro grabbed Snass' rein and pulled the horse into the right direction.  
+One of the villagers in the meantime had gotten close enough to plunge his pitchfork into the right leg of Snass' horse. It fell over, as did Snass. Now on the ground he could sense the immediate danger around him. The surrounded villagers started whacking and stabbing at the Kobold while he tried his best to dodge every attack.  
+
+Suki was the first to fire a shot at the villagers, but she aimed not to kill but to incapacitate. Mortharai however did not share the same intentions and initiated the massacre of the horde from a safe distance.  
+There were still too many around Snass. Kyra was just cackling like a maniac. Goro noticed that she wasn't being attacked and figured that this might be her doing. She needed to be taken care of. Goro charged towards his little friend, jumped off his horse, and slapped it on its behind to make it run away. He saw that once when he was younger. Goro stood in between Snass and Kyra used his powers to blast her away. He hoped knock her out and to create some space between them and the horde. Kyra did get knocked out, but another unforeseen consequence was many people right out dying from the blast. There was no time to think about that yet. Snass and Goro ran as far as they could towards Suki and Morthy, but the horde was too vast and fast. In a matter of seconds they were surrounded again. They were still attacking, even though Kyra was down. Were they ever gonna change back? Goro couldn't think straight and felt like he had no choice but to fight.  
+
+Suki and Mortharai kept their attacks up while Snass and Goro defended in close combat. Another thunderblast to clear the area around them. There weren't many left. 
+
 
