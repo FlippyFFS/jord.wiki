@@ -67,12 +67,32 @@ A grand "Yes, indeed we are." erupted simultaneously from the mass and they star
 Panic hit like a speeding carriage into a brick wall. "Let's get the fuck out!" 
 
 Suki and Mortharai immediately climbed onto the same horse and galloped the fuck away. Snass, who was blind and couldn't actually ride a horse got stuck between a house and a tree with the horde slowly approaching him and Kyra.  
-Goro had also never ridden a horse, but he had seen people do it before. With the help of his intuition and some luck he knew to steer it towards Snass. When in range Goro grabbed Snass' rein and pulled the horse into the right direction.  
+Goro had also never ridden a horse, but he had seen people do it before. With the help of his intuition and some luck he knew to steer it towards Snass. When in range Goro grabbed Snass' rein and pulled the horse into the right direction.   
 One of the villagers in the meantime had gotten close enough to plunge his pitchfork into the right leg of Snass' horse. It fell over, as did Snass. Now on the ground he could sense the immediate danger around him. The surrounded villagers started whacking and stabbing at the Kobold while he tried his best to dodge every attack.  
 
 Suki was the first to fire a shot at the villagers, but she aimed not to kill but to incapacitate. Mortharai however did not share the same intentions and initiated the massacre of the horde from a safe distance.  
 There were still too many around Snass. Kyra was just cackling like a maniac. Goro noticed that she wasn't being attacked and figured that this might be her doing. She needed to be taken care of. Goro charged towards his little friend, jumped off his horse, and slapped it on its behind to make it run away. He saw that once when he was younger. Goro stood in between Snass and Kyra used his powers to blast her away. He hoped knock her out and to create some space between them and the horde. Kyra did get knocked out, but another unforeseen consequence was many people right out dying from the blast. There was no time to think about that yet. Snass and Goro ran as far as they could towards Suki and Morthy, but the horde was too vast and fast. In a matter of seconds they were surrounded again. They were still attacking, even though Kyra was down. Were they ever gonna change back? Goro couldn't think straight and felt like he had no choice but to fight.  
 
-Suki and Mortharai kept their attacks up while Snass and Goro defended in close combat. Another thunderblast to clear the area around them. There weren't many left. 
+Suki and Mortharai kept their attacks up while Snass and Goro defended in close combat. Another thunderblast to clear the area around them. There weren't many left standing. The chaos was suddenly interrupted by screams of terror. It seems that some villagers had come back to their senses, but were now running away in dreadful fear. It was clear why. In the field lay corpses of about 25 innocent men, dirt soaking in gallons of fresh blood. It must've been one of the most horrific sights they would ever see. One that was a bit too familiar to Goro, only now he was the perpetrator. He felt absolutely sick to his stomach, he felt like he wanted to be among the corpses. But things were about to get from godawful to even fucking worse.
 
+While contemplating suicide Goro was caught off guard by Snass whom suddenly started to attack Mortharai. Not a word came from the Kobold, he just started to attack. Mortharai wasn't sure yet why, and was just as hesitant now as he was with Berkas' escape. Goro still felt guilty for attacking him earlier, but figured he must be under the influence of the Mysterium. They took the potions together, but Snass is the first to turn, so he must hold the book Goro figured. Snatching it and running away would give them a chance to get their shit together again.  
+Goro attempted to grab it out of Snass' bag while he was busy murdering Mortharai. The fist attempt failed, but on the second he noticed that the book wasn't even on him. At the same time as that revelation Snass managed to smack the confused wizard down. The look in Snass' eyes told Goro that he was next. A shot from Suki and a hit from Goro forced the Kobold to retaliate into a nearby house. 
 
+Meanwhile Goro noticed, from the corner of his eyes, that the last standing villager kicked Mortharai while he was down. A bit unnecessary, he thought.  
+Suki looked worriedly at Goro and said, "He still has a potion of Giant's Strength. There's a big chance he's using it now. You haven't seen what he can do with when he's on it, but believe me when I say he's extremely dangerous."  
+No time to waste then. Goro had to get close, that was the only way to get a good hit. He knew Snass. He knew his sensing abilities and that almost nothing could get past him. But if there's one thing Goro's good at, that's sneaking up on people. (Except that one time.)
+
+Goro managed, with much caution, to sneak up behind the corner of the front door. Suki was also ready.  
+The moment Snass obliterates the front door and steps out Goro stabs him in the back and Suki fires a shot. It's enough physical trauma to end the Kobold's tirade. They could finally breathe for a moment amidst the death they sowed.  
+
+Goro was first stabilizing Snass, making sure he wouldn't bleed out. As he did he saw a little girl slowly walk towards one of the corpses.  
+"Mommy?" she said crying. Another memory hit Goro like a ton of bricks. He hadn't the emotional capacity to react to it right now. He walked towards Mortharai. He tried to make sure he was alright as well. After a minute or so Goro discovered that Mortharai wasn't breathing anymore.  
+"He's gone," Goro said.  
+Suki and Goro looked at each other for answers how to handle this, but they became none the wiser.  
+
+Like a bunch of shiteagles they had flown right into the perfect shitstorm, which turned into a shithurricane and flooded everything in pure and utter shit. This was indeed not how Goro imagined this day to go. Everything was absolutely fucked and it didn't look like it was getting better anytime soon. 
+
+Goro stood up and left Mortharai there. He walked through the corpses, his shoes shining bright red. He could not yet process what happened but he feared the moment when he eventually could. Kyra seemed to still me alive, so he plunged his shortsword into her skull.
+
+After a moment of silence Suki said, "We still have to make that potion, so I'm gonna try and find something alcoholic in the houses."
+Goro replied. "I don't think that's necessary."
