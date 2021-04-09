@@ -4,19 +4,19 @@ The three Fatici, Berkas, Kyra and Goro, went after the little Orc whom had take
 
 The three tactically fought the Orc. Goro managed to sneak behind it for some critical stabs, Kyra sent out a barrage from a safe distance, and Berkas took some hits for the team. After chipping away some health from the brutish beast Goro blasted it down the cliff, it fell a significant height down into the water. Berkas was also hit. The blast knocked him right out and sent him flying into the water below as well.
 
-The Orc climbed out of the pool, but now wet and staggered it was barely able to keep it's composure. Only one good strike more was needed to make it drop to the ground for good. Kyra quickly dragged Berkas out of the water. Berkas surprisingly was still alive. Suddenly more footsteps and voices were heard coming towards them.
+The orc climbed out of the pool, but now wet and staggered it was barely able to keep it's composure. Only one good strike more was needed to make it drop to the ground for good. Kyra quickly dragged Berkas out of the water. Berkas surprisingly was still alive. Suddenly more footsteps and voices were heard coming towards them.
 
 Three familiar faces stood in the opening of the crevice.  
-"Hey look it's Goro! Goro hey!!! It's us! We found you Goro! Do you have the book?" A familiar little Kobold yelled.  
+"Hey look it's Goro! Goro hey!!! It's us! We found you Goro! Do you have the book?" A familiar little kobold yelled.  
 Goro should have been happy to see them, he thought about this moment a lot. He wanted to be glad to see them, but all he could feel was confusion and anger. Something clouded his mind. The cloud grew quickly and in mere seconds he lost himself in a shroud of darkness.  
 Kyra sharply turned to Goro. "Corrin, what are they talking about?" she asked.  
 "I don't know, but it seems they want to steal our Mysterium. We have to protect it."  
 
 The words came out of Goro's mouth but he hadn't consciously said them. Goro felt as if he was watching through the eyes of another person, unable to take control. Forced to act upon unknown emotions.  
 Goro yelled back, "You won't lay a single finger on our sacred book! You will never get the Mysterium and you will die trying." 
-He ran towards the group and attack the nearest target which was the Kobold.  
+He ran towards the group and attack the nearest target which was the kobold.  
 "Ahh! Why!!" The kobold yelled as the short sword made contact.  
-Luckily for them Goro was still wounded from fighting a hive of orcs. The Kobold, together with the Wood Elf and Thiefling, made him quickly eat dirt. Goro blacked out.
+Luckily for them Goro was still wounded from fighting a hive of orcs. The kobold, together with the Wood elf and thiefling, made him quickly eat dirt. Goro blacked out.
 
 After some time Goro's eyes opened again. He saw grass moving, bouncing from left to right. It wasn't just the grass which bounced, he felt his whole body moving up and down. It took a couple of seconds for Goro to get back to Earth and figure out he was on a horse. His head hurt, but his mind was clear again. He looked up and saw two other horses, on one of them sat Mortharai. Next to the other was Snass. Suki sat right in front of him on the same horse.  
 Behind Mortarai lay a tied up unconscious Berkas. Goro saw Kyra as well, tied to Snass' horse, following behind it. They locked eyes but she said nothing, he couldn't read her expression. She looked indifferent to the whole situation.
@@ -38,10 +38,10 @@ Snass suddenly chuckled. "Oh yeah, he still thinks you're Corrin."
 "What!" Berkas blurted. "So you really weren't who you said you were Corrin!   
 "No, wait. th..." Goro tried to interject.  
 "I knew I shouldn't have trusted you Corrin! I should have killed you right then and there!" Berkas was almost foaming at the mouth.  
-"SHUT UP! You've ruined it!" Goro suddenly burst out.  
+"SHUT UP! You've ruined it!!" Goro suddenly burst out.  
 "... What?"  
 "I gave these people a fake name! I told them I was just some guy named Goro so they couldn't trace any other cultists back through me! But now they know so it doesn't matter anymore!"  
-Berkas actually seemed to believe this bluff, but he still looked painfully confused by this fake revelation.  
+Berkas actually seemed to believe this bluff, but he still looked painfully confused by this revelation.  
 
 Nevertheless he struggled and tried to loosen the ropes around his wrists and ankles. Mortharai was well aware of this and gave Berkas a stern talking to. It didn't work. Mortharai looked at Berkas for an awkwardly long period of time until he managed to free himself.  
 Berkas jumped off the horse and just ran as fast as he could into a general direction.
@@ -49,7 +49,7 @@ Berkas jumped off the horse and just ran as fast as he could into a general dire
 "No worries." replied Snass. He shot one of his spells with pinpoint accuracy at Berkas. He just dropped like a dead fly. No point in carrying him anymore.  
 
 ## Genocide of the Innocent Horde
-Catle Letma was still a a long way to go, but time was running out. Their potions which protected them from the power of the Mysterium would only last for so long, they needed to make more. It wasn't a difficult potion to make. One of the main components, the needed flowers, could be found anywhere in abundance. It was the second component, alcohol, which they were lacking. If only Goro still had his wine still. They wouldn't make it back in time, and fermenting piss would take too long. They had to look for a shop in a nearby village.
+Castle Letma was still a a long way to go, but time was running out. Their potions which protected them from the power of the Mysterium would only last for so long, they needed to make more. It wasn't a difficult potion to make. One of the main components, the needed flowers, could be found anywhere in abundance. It was the second component, alcohol, which they were lacking. If only Goro still had his wine still. They wouldn't make it back in time, and fermenting piss would take too long. They had to look for a shop in a nearby village.
 
 A couple hours of walking later they entered a quaint little settlement. As they approached the first houses the residents came out to greet them. Weird people they were, staring at them wide-eyed, holding pitchforks, brooms and all kinds of household weapons. It's true that they were a peculiar group, but something felt off.  
 "Hello. Nice weather we're having, aren't we?" the nearest resident said to them.  
@@ -68,22 +68,22 @@ Panic hit like a speeding carriage into a brick wall. "Let's get the fuck out!"
 
 Suki and Mortharai immediately climbed onto the same horse and galloped the fuck away. Snass, who was blind and couldn't actually ride a horse got stuck between a house and a tree with the horde slowly approaching him and Kyra.  
 Goro had also never ridden a horse, but he had seen people do it before. With the help of his intuition and some luck he knew to steer it towards Snass. When in range Goro grabbed Snass' rein and pulled the horse into the right direction.   
-One of the villagers in the meantime had gotten close enough to plunge his pitchfork into the right leg of Snass' horse. It fell over, as did Snass. Now on the ground he could sense the immediate danger around him. The surrounded villagers started whacking and stabbing at the Kobold while he tried his best to dodge every attack.  
+One of the villagers in the meantime had gotten close enough to plunge his pitchfork into the right leg of Snass' horse. It fell over, as did Snass. Now on the ground he could sense the immediate danger around him. The surrounded villagers started whacking and stabbing at the kobold while he tried his best to dodge every attack.  
 
 Suki was the first to fire a shot at the villagers, but she aimed not to kill but to incapacitate. Mortharai however did not share the same intentions and initiated the massacre of the horde from a safe distance.  
 There were still too many around Snass. Kyra was just cackling like a maniac. Goro noticed that she wasn't being attacked and figured that this might be her doing. She needed to be taken care of. Goro charged towards his little friend, jumped off his horse, and slapped it on its behind to make it run away. He saw that once when he was younger. Goro stood in between Snass and Kyra used his powers to blast her away. He hoped knock her out and to create some space between them and the horde. Kyra did get knocked out, but another unforeseen consequence was many people right out dying from the blast. There was no time to think about that yet. Snass and Goro ran as far as they could towards Suki and Morthy, but the horde was too vast and fast. In a matter of seconds they were surrounded again. They were still attacking, even though Kyra was down. Were they ever gonna change back? Goro couldn't think straight and felt like he had no choice but to fight.  
 
 Suki and Mortharai kept their attacks up while Snass and Goro defended in close combat. Another thunderblast to clear the area around them. There weren't many left standing. The chaos was suddenly interrupted by screams of terror. It seems that some villagers had come back to their senses, but were now running away in dreadful fear. It was clear why. In the field lay corpses of about 25 innocent men, dirt soaking in gallons of fresh blood. It must've been one of the most horrific sights they would ever see. One that was a bit too familiar to Goro, only now he was the perpetrator. He felt absolutely sick to his stomach, he felt like he wanted to be among the corpses. But things were about to get from godawful to even fucking worse.
 
-While contemplating suicide Goro was caught off guard by Snass whom suddenly started to attack Mortharai. Not a word came from the Kobold, he just started to attack. Mortharai wasn't sure yet why, and was just as hesitant now as he was with Berkas' escape. Goro still felt guilty for attacking him earlier, but figured he must be under the influence of the Mysterium. They took the potions together, but Snass is the first to turn, so he must hold the book Goro figured. Snatching it and running away would give them a chance to get their shit together again.  
-Goro attempted to grab it out of Snass' bag while he was busy murdering Mortharai. The fist attempt failed, but on the second he noticed that the book wasn't even on him. At the same time as that revelation Snass managed to smack the confused wizard down. He turned to Goro next. A shot from Suki and a hit from Goro forced the Kobold to retaliate into a nearby house. 
+While contemplating suicide Goro was caught off guard by Snass whom suddenly started to attack Mortharai. Not a word came from the kobold, he just started to attack. Mortharai wasn't sure yet why, and was just as hesitant now as he was with Berkas' escape. Goro still felt guilty for attacking him earlier, but figured he must be under the influence of the Mysterium. They took the potions together, but Snass is the first to turn, so he must hold the book Goro figured. Snatching it and running away would give them a chance to get their shit together again.  
+Goro attempted to grab it out of Snass' bag while he was busy murdering Mortharai. The fist attempt failed, but on the second he noticed that the book wasn't even on him. At the same time as that revelation Snass managed to smack the confused wizard down. He turned to Goro next. A shot from Suki and a hit from Goro forced the kobold to retaliate into a nearby house. 
 
 Meanwhile Goro noticed, from the corner of his eyes, that the last standing villager kicked Mortharai while he was down. A bit unnecessary, he thought.  
 Suki looked worriedly at Goro and said, "He still has a potion of Giant's Strength. There's a big chance he's using it now. You haven't seen what he can do with when he's on it, but believe me when I say he's extremely dangerous."  
 No time to waste then. Goro had to get close, that was the only way to get a good hit. He knew Snass. He knew his sensing abilities and that almost nothing could get past him. But if there's one thing Goro's good at, that's sneaking up on people. (Except that one time.)
 
 Goro managed, with much caution, to sneak up behind the corner of the front door. Suki was also ready.  
-The moment Snass obliterates the front door and steps out Goro stabs him in the back and Suki fires a shot. It's enough physical trauma to end the Kobold's tirade. They could finally breathe for a moment amidst the death they sowed.  
+The moment Snass obliterates the front door and steps out Goro stabs him in the back and Suki fires a shot. It's enough physical trauma to end the kobold's tirade. They could finally breathe for a moment amidst the death they sowed.  
 
 Goro was first stabilizing Snass, making sure he wouldn't bleed out. As he did he saw a little girl slowly walk towards one of the corpses.  
 "Mommy?" she said crying. Another memory hit Goro like a ton of bricks. He hadn't the emotional capacity to react to it right now. He walked towards Mortharai. He tried to make sure he was alright as well. After a minute or so Goro discovered that Mortharai wasn't breathing anymore.  
