@@ -43,9 +43,8 @@ Snass suddenly chuckled. "Oh yeah, he still thinks you're Corrin."
 "I gave these people a fake name! I told them I was just some guy named Goro so they couldn't trace any other cultists back through me! But now they know so it doesn't matter anymore!"  
 Berkas actually seemed to believe this bluff, but he still looked painfully confused by this revelation.  
 
-Nevertheless he struggled and tried to loosen the ropes around his wrists and ankles. Mortharai was well aware of this and gave Berkas a stern talking to. It didn't work. Mortharai looked at Berkas for an awkwardly long period of time until he managed to free himself.  
-Berkas jumped off the horse and just ran as fast as he could into a general direction.
-"Ehh, should let him get away." said Goro.  
+Nevertheless he struggled and tried to loosen the ropes around his wrists and ankles. Berkas managed used a spell to command Mortharai to untie him. Mortharai wasn't able to resist the magic and started loosening the rope. The other three heroes just watched it happen. Nobody did anything, they just let it happen. And because nobody interfered Berkas did manage to get loose. He jumped off the horse and just ran as fast as he could into a general direction.
+"Ehh, we shouldn't let him get away." said Goro.  
 "No worries." replied Snass. He shot one of his spells with pinpoint accuracy at Berkas. He just dropped like a dead fly. No point in carrying him anymore.  
 
 ## Genocide of the Innocent Horde
@@ -105,3 +104,5 @@ Goro felt bad for what he was about to say to her, but he felt this was necessar
 "I'm so sorry for your loss," he said to the girl. She didn't respond.  
 "I know what your going through is difficult, but you must know that these lost lives weren't in vain. You see that horned devilish-looking girl over there? She did this. Her evil deeds caused these people to die, but we stopped her. She can't do no harm anymore and we managed to save you and the rest of the village."  
 Goro lied through his teeth. She was young and probably naive enough to believe this. And if she could share this lie to her peers they'd have good chance to keep their reputation.
+
+Suki heard the bullshit that came from Goro, but for once she didn't interject. It seems she knew the shit they got themselves into. Instead she too deeply apologized to the girl. She meant it too. Suki grabbed her bag and gave the girl 
