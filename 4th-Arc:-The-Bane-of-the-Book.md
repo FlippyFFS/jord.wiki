@@ -105,5 +105,9 @@ Goro felt bad for what he was about to say to her, but he felt this was necessar
 "I know what your going through is difficult, but you must know that these lost lives weren't in vain. You see that horned devilish-looking girl over there? She did this. Her evil deeds caused these people to die, but we stopped her. She can't do no harm anymore and we managed to save you and the rest of the village."  
 Goro lied through his teeth. She was young and probably naive enough to believe this. And if she could share this lie to her peers they'd have good chance to keep their reputation.
 
+The girl looked him in the eyes. "Can you save my mommy too?" 
+Goro didn't respond. 
+
+
 Suki heard the bullshit that came from Goro, but for once she didn't interject. It seems she knew the shit they got themselves into. Instead she too deeply apologized to the girl. She meant it too. Suki grabbed her bag and gave the girl 50 gold.  
 "I want you to keep this money. Share it with the survivors 
