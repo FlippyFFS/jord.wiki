@@ -69,7 +69,7 @@ Suki and Mortharai immediately climbed onto the same horse and galloped the fuck
 Goro had also never ridden a horse, but he had seen people do it before. With the help of his intuition and some luck he knew to steer it towards Snass. When in range Goro grabbed Snass' rein and pulled the horse into the right direction.   
 One of the villagers in the meantime had gotten close enough to plunge his pitchfork into the right leg of Snass' horse. It fell over, as did Snass. Now on the ground he could sense the immediate danger around him. The surrounded villagers started whacking and stabbing at the kobold while he tried his best to dodge every attack.  
 
-Suki was the first to fire a shot at the villagers, but she aimed not to kill but to incapacitate. Mortharai however did not share the same sympathy and initiated the massacre of the horde from a safe distance.  
+Suki was the first to fire a shot at the villagers, but she aimed not to kill but to incapacitate. Mortharai however did not share the same sentiment and initiated the massacre of the horde from a safe distance.  
 There were still too many around Snass. Kyra was just cackling like a maniac. Goro noticed that she wasn't being attacked and figured that this might be her doing. She needed to be taken care of. Goro charged towards his little friend, jumped off his horse, and slapped it on its behind to make it run away. He saw that once when he was younger. Goro stood in between Snass and Kyra used his powers to blast her away. He hoped knock her out and to create some space between them and the horde. Kyra did get knocked out, but another unforeseen consequence was many people right out dying from the blast. There was no time to think about that yet. Snass and Goro ran as far as they could towards Suki and Mortharai, but the horde was too vast and fast. In a matter of seconds they were surrounded again. They were still attacking, even though Kyra was down. Were they ever gonna change back? Goro couldn't think straight and felt like he had no choice but to fight.  
 
 Suki and Mortharai kept their attacks up while Snass and Goro defended in close combat. Another thunderblast to clear the area around them. There weren't many left standing. The chaos was suddenly interrupted by screams of terror. It seems that some villagers had come back to their senses, but were now running away in dreadful fear. It was clear why. In the field lay corpses of about 25 innocent men, dirt soaking in gallons of fresh blood. It must've been one of the most horrific sights they would ever see. One that was a bit too familiar to Goro, only now he was the perpetrator. He felt absolutely sick to his stomach, he felt like he wanted to be among the corpses. But things were about to get from godawful to even fucking worse.
@@ -105,9 +105,27 @@ Goro felt bad for what he was about to say to her, but he felt this was necessar
 "I know what your going through is difficult, but you must know that these lost lives weren't in vain. You see that horned devilish-looking girl over there? She did this. Her evil deeds caused these people to die, but we stopped her. She can't do no harm anymore and we managed to save you and the rest of the village."  
 Goro lied through his teeth. She was young and probably naive enough to believe this. And if she could share this lie to her peers they'd have good chance to keep their reputation.
 
-The girl looked him in the eyes. "Can you save my mommy too?" 
+The girl looked him in the eyes. "Can you save my mommy too?"  
 Goro didn't respond. 
 
-
 Suki heard the bullshit that came from Goro, but for once she didn't interject. It seems she knew the shit they got themselves into. Instead she too deeply apologized to the girl. She meant it too. Suki grabbed her bag and gave the girl 50 gold.  
-"I want you to keep this money. Share it with the survivors 
+"I want you to keep this money. Share it with the survivors. Is there a safe place where you can go? Other family and friends that live nearby?"  
+"I know a friendly woman who lives in a village nearby."
+
+While Suki and the girl talked Goro decided to go to Mortharai's body one last time. He checked if he had anything useful on him but didn't find anything. Mortharai did however have a full bag of money. That Goro could take with him. Before he left him there for good Goro remembered to take their emblem off of his clothes. The less information they leave about themselves, the better.
+
+Goro returned to the two girls.  
+"I think it's time for us to go." He didn't mention Suki's name just in case. Suki nodded.  
+"Can I come with you?" the little girl asked. Suki let out an endearing gasp. Goro was baffled as to why she would even want that.  
+"I'm sorry," Goro responded, "it would be too dangerous for you to come with us. And the people here need you."  
+"Here," Goro dropped Mortharai's bag of coins, "this is about 150 gold worth of coins. Keep this in a save space, this will help you rebuild your community."
+
+"If you need somewhere to go you should visit that nice lady," Suki added. "Like we discussed just now."  
+The girl nodded sadly.  
+"We'll come back to help you. We just have some important matters to tend to first."  
+Goro now turned to Suki.  
+"There's still one horse around, could you get that while I grab Snass."
+
+The three of them got onto the horse and left the village behind that would forever be scarred.
+
+## Bottled up Emotions
