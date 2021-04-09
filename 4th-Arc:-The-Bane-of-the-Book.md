@@ -93,7 +93,7 @@ Like a bunch of shiteagles they had flown right into the perfect shitstorm, whic
 
 Goro stood up and left Mortharai there. He walked through the corpses, his shoes shining bright red. He could not yet process what happened but he feared the moment when he eventually could. Kyra seemed to still me alive, so he plunged his shortsword into her skull.
 
-After a moment of silence Suki said, "We still have to make that potion, so I'm gonna try and find something alcoholic in the houses."
+After a moment of silence Suki said, "We still have to make that potion, so I'm gonna try and find something alcoholic in one of these houses."
 Goro replied. "I don't think that's necessary."  
 
 # Session 13
