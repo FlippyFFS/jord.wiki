@@ -2,7 +2,7 @@
 ## Dire Reunion
 The three Fatici, Berkas, Kyra and Goro, went after the little Orc whom had taken the Mysterium. A quick ranged shot from Kyra took him down. Goro finished the job and handed the book to Kyra. They thought their mission was finally done, but alas more brutish groaning and grunting came forth. A huge boss of an Orc came into the fray. An Orc who's lexicon contained the word 'Motherfucker', which was both a bit intimidating and silly at the same time.
 
-The three tactically fought the Orc. Goro managed to sneak behind it for some critical stabs, Kyra sent out a barrage from a safe distance, and Berkas took some hits for the team. After chipping away some health from the brutish beast Goro blasted it down the cliff, it fell a significant height down into the water. Berkas was also hit. The blast knocked him right out and sent him flying into the water below as well.
+The three tactically fought the orc. Goro managed to sneak behind it for some critical stabs, Kyra sent out a barrage from a safe distance, and Berkas took some hits for the team. After chipping away some health from the brutish beast Goro blasted it down the cliff, it fell a significant height down into the water. Berkas was also hit. The blast knocked him right out and sent him flying into the water below as well.
 
 The orc climbed out of the pool, but now wet and staggered it was barely able to keep it's composure. Only one good strike more was needed to make it drop to the ground for good. Kyra quickly dragged Berkas out of the water. Berkas surprisingly was still alive. Suddenly more footsteps and voices were heard coming towards them.
 
