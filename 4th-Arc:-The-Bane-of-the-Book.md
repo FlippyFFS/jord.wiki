@@ -70,7 +70,7 @@ Goro had also never ridden a horse, but he had seen people do it before. With th
 One of the villagers in the meantime had gotten close enough to plunge his pitchfork into the right leg of Snass' horse. It fell over, as did Snass. Now on the ground he could sense the immediate danger around him. The surrounded villagers started whacking and stabbing at the kobold while he tried his best to dodge every attack.  
 
 Suki was the first to fire a shot at the villagers, but she aimed not to kill but to incapacitate. Mortharai however did not share the same sympathy and initiated the massacre of the horde from a safe distance.  
-There were still too many around Snass. Kyra was just cackling like a maniac. Goro noticed that she wasn't being attacked and figured that this might be her doing. She needed to be taken care of. Goro charged towards his little friend, jumped off his horse, and slapped it on its behind to make it run away. He saw that once when he was younger. Goro stood in between Snass and Kyra used his powers to blast her away. He hoped knock her out and to create some space between them and the horde. Kyra did get knocked out, but another unforeseen consequence was many people right out dying from the blast. There was no time to think about that yet. Snass and Goro ran as far as they could towards Suki and Morthy, but the horde was too vast and fast. In a matter of seconds they were surrounded again. They were still attacking, even though Kyra was down. Were they ever gonna change back? Goro couldn't think straight and felt like he had no choice but to fight.  
+There were still too many around Snass. Kyra was just cackling like a maniac. Goro noticed that she wasn't being attacked and figured that this might be her doing. She needed to be taken care of. Goro charged towards his little friend, jumped off his horse, and slapped it on its behind to make it run away. He saw that once when he was younger. Goro stood in between Snass and Kyra used his powers to blast her away. He hoped knock her out and to create some space between them and the horde. Kyra did get knocked out, but another unforeseen consequence was many people right out dying from the blast. There was no time to think about that yet. Snass and Goro ran as far as they could towards Suki and Mortharai, but the horde was too vast and fast. In a matter of seconds they were surrounded again. They were still attacking, even though Kyra was down. Were they ever gonna change back? Goro couldn't think straight and felt like he had no choice but to fight.  
 
 Suki and Mortharai kept their attacks up while Snass and Goro defended in close combat. Another thunderblast to clear the area around them. There weren't many left standing. The chaos was suddenly interrupted by screams of terror. It seems that some villagers had come back to their senses, but were now running away in dreadful fear. It was clear why. In the field lay corpses of about 25 innocent men, dirt soaking in gallons of fresh blood. It must've been one of the most horrific sights they would ever see. One that was a bit too familiar to Goro, only now he was the perpetrator. He felt absolutely sick to his stomach, he felt like he wanted to be among the corpses. But things were about to get from godawful to even fucking worse.
 
@@ -91,18 +91,19 @@ Suki and Goro looked at each other for answers how to handle this, but they beca
 
 Like a bunch of shiteagles they had flown right into the perfect shitstorm, which turned into a shithurricane and flooded everything in pure and utter shit. This was indeed not how Goro imagined this day to go. Everything was absolutely fucked and it didn't look like it was getting better anytime soon. 
 
-Goro stood up and left Mortharai there. He walked through the corpses, his shoes shining bright red. He could not yet process what happened but he feared the moment when he eventually could. Kyra seemed to still me alive, so he plunged his shortsword into her skull.
+Goro stood up and left Mortharai there. He walked through the corpses, his shoes shining bright red. He could not yet process what happened but he feared the moment when he eventually could. Kyra seemed to still be alive, so he plunged his shortsword into her skull.
 
-After a moment of silence Suki said, "We still have to make that potion, so I'm gonna try and find something alcoholic in one of these houses."
+After a moment Suki breaks the silence, "We still have to make that potion, so I'm gonna try and find something alcoholic in one of these houses."
 Goro replied. "I don't think that's necessary."  
 
 # Session 13
 ## Covering the Bloodied Tracks
-The calm of the midday breeze could not cover the chaos which had ravaged these people. The only sounds that permeated the soft wind were the tears of innocence. The little girl sat on her knees next to her mothers corpse crying her eyes out.  
+The calm of the midday breeze could not cover the chaos which had ravaged these people. The only sounds that permeated the soft wind were the tears of the innocent. The little girl sat on her knees next to her mothers corpse crying her eyes out.  
 Goro felt bad for what he was about to say to her, but he felt this was necessary.
 
 "I'm so sorry for your loss," he said to the girl. She didn't respond.  
 "I know what your going through is difficult, but you must know that these lost lives weren't in vain. You see that horned devilish-looking girl over there? She did this. Her evil deeds caused these people to die, but we stopped her. She can't do no harm anymore and we managed to save you and the rest of the village."  
 Goro lied through his teeth. She was young and probably naive enough to believe this. And if she could share this lie to her peers they'd have good chance to keep their reputation.
 
-Suki heard the bullshit that came from Goro, but for once she didn't interject. It seems she knew the shit they got themselves into. Instead she too deeply apologized to the girl. She meant it too. Suki grabbed her bag and gave the girl 
+Suki heard the bullshit that came from Goro, but for once she didn't interject. It seems she knew the shit they got themselves into. Instead she too deeply apologized to the girl. She meant it too. Suki grabbed her bag and gave the girl 50 gold.  
+"I want you to keep this money. Share it with the survivors 
