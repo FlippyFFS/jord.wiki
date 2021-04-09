@@ -95,4 +95,13 @@ Like a bunch of shiteagles they had flown right into the perfect shitstorm, whic
 Goro stood up and left Mortharai there. He walked through the corpses, his shoes shining bright red. He could not yet process what happened but he feared the moment when he eventually could. Kyra seemed to still me alive, so he plunged his shortsword into her skull.
 
 After a moment of silence Suki said, "We still have to make that potion, so I'm gonna try and find something alcoholic in the houses."
-Goro replied. "I don't think that's necessary."
+Goro replied. "I don't think that's necessary."  
+
+# Session 13
+## Covering the Bloodied Tracks
+The calm of the midday breeze could not cover the chaos which had ravaged these people. The only sounds that permeated the soft wind were the tears of innocence. The little girl sat on her knees next to her mothers corpse crying her eyes out.  
+Goro felt bad for what he was about to say to her, but he felt this was necessary.
+
+"I'm so sorry for your loss," he said to the girl. She didn't respond.  
+"I know what your going through is difficult, but you must know that these lost lives weren't in vain. You see that horned devilish-looking girl over there? She did this. Her evil deeds caused these people to die, but we stopped her. She can't do no harm anymore and we managed to save you and the rest of the village."  
+Goro lied through his teeth. She was young and probably naive enough to believe this. And if she could share this lie to her peers they'd have good chance to keep their reputation.
