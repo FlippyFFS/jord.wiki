@@ -129,3 +129,38 @@ Goro now turned to Suki.
 The three of them got onto the horse and left the village behind that would forever be scarred.
 
 ## Bottled up Emotions
+Suki steered the horse into the general direction of Castle Letma. They traveled for several hours. The village was lost behind the horizon. Suki and Goro did not talk during the ride. Snass didn't either, but he was still unconscious.  
+When the horse took a break, so did they. Goro slid off the horse. It was now that he felt the immense weight in his chest, on his shoulders. He succumbed to it, the guilt felt too heavy on his body. Goro let himself fall to the ground, he lay there exhausted. He didn't want to do anything anymore. He thought his travels had changed him. What happened back there, were those the instinctive actions of his old life, or did he have no other choice. Maybe it was just pure stupidity. He tried not to think about it, or anything at all. He focused on the warm blades of grass caressing his nose and fingertips. Suki said something, but he couldn't make out the words. He was too tired to listen.
+
+Goro stared at the horizon. How long for he didn't know how, the sense of time also got lost to him. Eventually he turned his head to look up to the sky above him. Immediately after something struck the ground right next to his head. What was it? A stick, or a weapon? Was it Suki or maybe Snass, or someone else entirely. These thoughts went so slow through his mind that he forgot to react to it. If someone wanted him dead they could have him.  
+
+Another strike, missed again. Although, it did manage to snap him back to reality.  
+Goro looked up. Suki stood next to him holding a wooden staff. Goro slowly got up to his feet. 
+"What are you doing?"  
+"Don't take this personally, this is for your own good." Suki replied.  
+She swung again, another miss. Goro easily sidestepped it, but it did get awfully close to his face.  
+"Are you trying to annoy me? Just stop."  
+Suki swung one more time, this time it connected with Goro's right eye.
+"Ah fuck, can you fucking stop? If you try to hit me one more time I swear I will make you regret it."  
+Goro sounded serious this time. The air was tense. Suki and Goro stood face-to-face, ready to strike each other at any moment. 
+
+The tension was palpable, as if it could make the ground shake. They could both feel it. Tension turned to confusion when they both realized that they did indeed hear something shake. They looked around. It wasn't the ground but it seemed like something really set off Snass' bag. It rumbled for a couple of seconds before it suddenly burst wide open.  
+The contents flew in all directions. On the shreds of the bag stood a man. A very handsome man. His face was so perfectly symmetrical like you would not believe.
+"Don't mind me. Please, continue what you were doing." He spoke in a handsome voice.  
+"Ehhh, alright." said Suki, turning back to face Goro.  
+"Oh," Goro replied annoyed. "So we're gonna let this slide? A guy just appears out of a bag and you think this is normal?"  
+"We'll get to that later," said Suki while grappling him.  
+"Hey guy. Do you have a rope or something?"  
+"Oh yes of course, here you go." The mystery man threw some rope to Suki.
+
+She tried tying Goro's hands and feet together, but the mad flailing of his limbs made that quite difficult.  
+"Oh my god, stop squirming so much and let me tie you down!"  
+"Never!" he yelled, managing to free himself. He stood up again and drew his shortsword.  
+"I don't mind getting tied down by a girl, but I don't think we have that kind of relationship Suki.  
+She drew a disgusted look on her face. "You've been between my legs before haven't you, you pervert."  
+"Not this shit again." Goro said rolling his eyes.  
+Their guest interjected. "Would you like me to tie you up then big boy?"  
+Goro was caught off guard by this question. He managed to think up a response on the fly.  
+"I like the way you speak bagman, but I'll have to decline the offer."
+
+Goro was off guard just long enough for Suki to grapple him again. Goro still held his sword in his hands, he tried to stab her but her grasp was too tight, his arm just couldn't reach her. The attempt at stabbing gave Suki the opportunity to tie his hands together successfully. She quickly grabbed his legs too, which made him fall over. Finally, she tied his feet together. His squirming would not help him now.
