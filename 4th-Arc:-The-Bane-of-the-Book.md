@@ -194,3 +194,10 @@ Goro kinda forgot that his backpack was basically empty because his gear was sti
 The three adventurers got onto the horse, Enzo followed on foot. Off they went towards Castle Letma
 
 ## Barks and Lightning, aren't that Frightening
+The sun had set, they still had a ways to go. They set up camp to finally end this feverdream of a day.
+Suki was on guard when she heard the approach of a pack of creatures. When they got close enough she could see that they were blue, slightly fluorescent lizards. Snass heard their calls and got up to see what was happening. Enzo and Goro couldn't really be bothered.  
+Suki advised not to attack them. "They won't hurt us if we don't hurt them. They're probably just curious."  
+
+Snass tried to befriend them by throwing some leftover rabbit bones from dinner at them. They didn't take kindly to that and started hiss/growling and taking on a defensive stance very nearby. Snass responded with his tail high up and hissing back at them. The commotion woke Goro up, but he didn't feel the need to get up. Everything seemed under control, even though it was a strange sight to say the least. One of those classic awkward interactions.  
+Goro was in a strange place emotionally, but seeing the goofy awkwardness of his peers again felt comfortable.   
+The lizards soon left. After everything that happened today, it ended with nothing. Which was exactly what they needed.
