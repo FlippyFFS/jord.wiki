@@ -190,4 +190,4 @@ Enzo was adamant that they shouldn't go back to Letma, but that they should join
 Enzo then question if Letma was even trustworthy. They could also try and destroy the book, but he had to understand that this was their best next move. Letma would have gone through all this trouble to stab them in the back. And who knows what more evil they could unleash if they harmed the book. They knew not the powers it held.  
 
 Goro was annoyed up to his ears.  
-"If you really want to go to the orcs right now you can do that on your own. We have to go to Castle Letma. This book has caused enough shit already. We cannot forbid you to come with us. If you so wish you can join us. And you can carry Snass' as well since you destroyed his bag.
+"If you really want to go to the orcs right now you can do that on your own. We have to go to Castle Letma. This book has caused enough shit already. We cannot forbid you to come with us. If you so wish you can join us. And you can carry Snass' stuff as well since you destroyed his bag.
