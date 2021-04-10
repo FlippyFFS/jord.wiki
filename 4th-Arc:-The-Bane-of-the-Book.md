@@ -89,10 +89,8 @@ Goro was first stabilizing Snass, making sure he wouldn't bleed out. As he did h
 "He's gone," Goro said.  
 Suki and Goro looked at each other for answers how to handle this, but they became none the wiser.  
 
-Like a bunch of shiteagles they had flown right into the perfect shitstorm, which turned into a shithurricane and flooded everything in pure and utter shit. This was indeed not how Goro imagined this day to go. Everything was absolutely fucked and it didn't look like it was getting better anytime soon. 
-
-Goro stood up and left Mortharai there. He walked through the corpses, his shoes shining bright red. He could not yet process what happened but he feared the moment when he eventually could. Kyra seemed to still be alive, so he plunged his shortsword into her skull.
-
+Like a bunch of shiteagles they had flown right into the perfect shitstorm, which turned into a shithurricane and flooded everything in pure and utter shit. This was indeed not how Goro imagined this day to go. Everything was absolutely fucked and it didn't look like it was getting better anytime soon.  
+Goro stood up and left Mortharai there. He walked through the corpses, his shoes shining bright red. He could not yet process what happened but he feared the moment when he eventually could. Kyra seemed to still be alive, so he plunged his shortsword into her skull.  
 After a moment Suki breaks the silence, "We still have to make that potion, so I'm gonna try and find something alcoholic in one of these houses."
 Goro replied. "I don't think that's necessary."  
 
@@ -103,8 +101,7 @@ Goro felt bad for what he was about to say to her, but he felt this was necessar
 
 "I'm so sorry for your loss," he said to the girl. She didn't respond.  
 "I know what your going through is difficult, but you must know that these lost lives weren't in vain. You see that horned devilish-looking girl over there? She did this. Her evil deeds caused these people to die, but we stopped her. She can't do no harm anymore and we managed to save you and the rest of the village."  
-Goro lied through his teeth. She was young and probably naive enough to believe this. And if she could share this lie to her peers they'd have good chance to keep their reputation.
-
+Goro lied through his teeth. She was young and probably naive enough to believe this. And if she could share this lie to her peers they'd have good chance to keep their reputation.  
 The girl looked him in the eyes. "Can you save my mommy too?"  
 Goro didn't respond. 
 
@@ -126,10 +123,10 @@ The girl nodded sadly.
 Goro now turned to Suki.  
 "There's still one horse around, I'm gonna look for it. Could you in the meantime get Snass and his stuff?"
 
-The three of them got onto the horse and left the village behind that would forever be scarred.
+The three of them got onto the horse and left behind the village that would forever be scarred.
 
 ## Bottled up Emotions
-Suki steered the horse into the general direction of Castle Letma. They traveled for several hours. The village was lost behind the horizon. Suki and Goro did not talk during the ride. Snass didn't either, but he was still unconscious.  
+Suki steered the horse north towards the mountains. They traveled for several hours. The village was lost behind the horizon. Suki and Goro did not talk during the ride. Snass didn't either, but he was still unconscious.  
 When the horse took a break, so did they. Goro slid off the horse. It was now that he felt the immense weight in his chest, on his shoulders. He succumbed to it, the guilt felt too heavy on his body. Goro let himself fall to the ground, he lay there exhausted. He didn't want to do anything anymore. He thought his travels had changed him. What happened back there, were those the instinctive actions of his old life, or did he have no other choice. Maybe it was just pure stupidity. He tried not to think about it, or anything at all. He focused on the warm blades of grass caressing his nose and fingertips. Suki said something, but he couldn't make out the words. He was too tired to listen.
 
 Goro stared at the horizon. How long for he didn't know how, the sense of time also got lost to him. Eventually he turned his head to look up to the sky above him. Immediately after something struck the ground right next to his head. What was it? A stick, or a weapon? Was it Suki or maybe Snass, or someone else entirely. These thoughts went so slow through his mind that he forgot to react to it. If someone wanted him dead they could have him.
@@ -190,4 +187,10 @@ Enzo was adamant that they shouldn't go back to Letma, but that they should join
 Enzo then question if Letma was even trustworthy. They could also try and destroy the book, but he had to understand that this was their best next move. Letma would have gone through all this trouble to stab them in the back. And who knows what more evil they could unleash if they harmed the book. They knew not the powers it held.  
 
 Goro was annoyed up to his ears.  
-"If you really want to go to the orcs right now you can do that on your own. We have to go to Castle Letma. This book has caused enough shit already. We cannot forbid you to come with us. If you so wish you can join us. And you can carry Snass' stuff as well since you destroyed his bag.
+"If you really want to go to the orcs right now you can do that on your own. We have to go to Castle Letma. This book has caused enough shit already. We cannot forbid you to come with us. If you so wish Bottleboy, you can join us. And you can carry Snass' stuff as well since you destroyed his bag."  
+Snass interrupted to say that he'd rather have Suki or Goro carry it. And Suki kindly agreed.  
+Goro kinda forgot that his backpack was basically empty because his gear was still waiting for him at the castle. Nevertheless things were finally settled.
+
+The three adventurers got onto the horse, Enzo followed on foot. Off they went towards Castle Letma
+
+## Barks and Lightning, aren't that Frightening
