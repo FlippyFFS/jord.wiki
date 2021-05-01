@@ -239,7 +239,7 @@ Nevertheless they could not stay here. They left the inn as unsuspicious-looking
 
 The group went straight to the mountains and avoided the road to Brotherleigh completely. They set up camp at almost the exact same spot as they were two days ago. For dinner they had a huge, slimy, roasted worm that Snass managed to catch. It wasn't the worst thing Goro had eaten, but it certainly was the weirdest. Goro checked his arm before going to sleep. The tattoo-like mark was fading, and the itch was also dying down. His first experience with magical abilities was short-lived, he would not use them anymore. Worse yet is he feared that he might have actually pissed off a god. Quite a feat if true. Also quite scary.
 
-## Enzeom von Strayed off the Beaten Path
+## Enzeom von Strayed of the Beaten Path
 Well, they were at the Mountains, it was only a matter of finding the hideout now. Enzo seemed like he knew where he was going so he led the way. Enzo led the way into the completely wrong direction for at least a day. It took another day to walk back into the right direction, and a bit more to actually find the trail they were looking for.  
 Goro didn't mind, the longer they weren't in the public eye for the better. Their faces need to be forgotten as soon as possible. At some point the group started discussing ways to hide their identity. A couple idea's were thrown about. There was one that seemed like it could work. Suki and Goro disguising themselves as humans, Goro being a small child and Suki a bigger sister or mother. Snass chimed in that he could walk on all fours and act like their pet. Enzo didn't really care, he wasn't wanted after all.  
 
