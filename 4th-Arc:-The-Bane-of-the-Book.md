@@ -233,4 +233,4 @@ Suki was kinda shocked however and offered double the original price for the bag
 With that awkwardness out of the way the group questioned what their next step would be. They would eventually need to report back to Wilfred, but Whiteport was a week or two of constant travel away. The Orc hideout Enzo talked about should be somewhere in the Grey Mountain, which is on route anyway. So that was their next goal, finding the orcs and hopefully finding at least a clue to the whereabouts of the book of dragons.   
 Chasing rare books seems to be their forte now.
 
-From crosstown the group took a cab to the shrieking pass, but stopped for a layover at Tripointdale. The group entered an inn and payed for a couple of rooms. 
+From crosstown the group took a cab to the shrieking pass, but stopped for a layover at Tripointdale. The group entered an inn and payed for a couple of rooms. However, next 
