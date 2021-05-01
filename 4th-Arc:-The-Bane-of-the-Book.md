@@ -209,8 +209,8 @@ It was a new sunny day. The adventurers chatted as they neared their destination
 He raised his eyebrows. "Not that I know of."  
 
 Suki put her bag down expecting it to blow up like it did yesterday, but it didn't. Instead three lightning-like bolts shot upwards out of the bag, and aggressively curved back down into the ground. There where the bolts connected three Clannfears now stood ready to charge. Well, two actually. One immediately spawned in a hole connecting to a worm tunnel.  
-The two creatures weren't much of a challenge, but there was another unexpected surprise for Goro, his newfound powers had turned against him. In the midst of battle he tried to use his thunderwave ability, but it quite literally blew up in his face sending him flying. And as if that wasn't enough the Clannfears took turn fucking him. Had he chosen a life of martyrdom he still wouldn't be so often near death as he is now.  
-Nevertheless, the Clannfears were no match. As the dust from the last slain dissolved the book again began to rumble in Suki's bag.   
+The two creatures weren't much of a challenge, but there was another unexpected surprise for Goro, his newfound powers had turned against him. In the midst of battle he tried to use his thunderwave ability, but it quite literally blew up in his face sending him flying. And as if that wasn't enough the Clannfears took turn fucking him up even more. Had he chosen a life of martyrdom he still wouldn't be so often near death as he is now.  
+Nevertheless, the Clannfears were no match. As the dust from the last slain creature dissolved the book again began to rumble in Suki's bag.   
 It's rumble increased, the group was at the ready. But this time instead of flashes of light the only thing the Mysterium could muster was the sad sound of a dying wet fart.  
 It was as tired as they were. 
 
@@ -233,4 +233,5 @@ Suki was kinda shocked however and offered double the original price for the bag
 With that awkwardness out of the way the group questioned what their next step would be. They would eventually need to report back to Wilfred, but Whiteport was a week or two of constant travel away. The Orc hideout Enzo talked about should be somewhere in the Grey Mountain, which is on route anyway. So that was their next goal, finding the orcs and hopefully finding at least a clue to the whereabouts of the book of dragons.   
 Chasing rare books seems to be their forte now.
 
-From crosstown the group took a cab to the shrieking pass, but stopped for a layover at Tripointdale. The group entered an inn and payed for a couple of rooms. However, next 
+From crosstown the group took a cab to the shrieking pass, but stopped for a layover at Tripointdale. The group entered an inn and payed for a couple of rooms. On the wall next to them however they saw three familiar faces. A wanted poster for the murderers of Brotherleigh depicting an elf, halfling, and blindfolded Kobold. Goro felt his stomach sink as if he swallowed a brick. They looked around. Nobody noticed them. The innkeeper was also gone. This was a pretty poor region, maybe people don't know how to read. That was a comforting thought.  
+Nevertheless they could not stay here. They left the inn as unsuspicious-looking as possible. Enzo also quickly visited the other inn where the cabby stayed to give the me
