@@ -225,7 +225,7 @@ Goro was eyeballing his his gear the entire discussion and he could finally reun
 The castle staff and guards already had their share.  
 The group met up outside, and soon after a guard appeared. They handed the Mysterium over and he disappeared taking it to a safe location, hopefully forever.
 
-## Haggler On The Run
+## Hagglers On The Run
 Snass was still without a bag. A perfect time to go shopping. They entered the local general store where Enzo took it upon himself to buy a bag. 
 The price of 1 gold was a bit too steep for the proud celestial. He offered 8 silver, but the poor shopkeep surviving day by day in this barren place would not budge. After a few more failed tries to haggle the man any form of friendliness was thrown out. It took until the moment of Enzo leaving and telling the shopkeep to go fuck himself for the price to drop, but it was too late then. Pride stood above bargain.  
 Suki was kinda shocked however and offered double the original price for the bag, they still needed it.  
