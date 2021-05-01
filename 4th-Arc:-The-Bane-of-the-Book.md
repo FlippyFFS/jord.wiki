@@ -198,6 +198,25 @@ The sun had set, they still had a ways to go. They set up camp to finally end th
 Suki was on guard when she heard the approach of a pack of creatures. When they got close enough she could see that they were blue, slightly fluorescent lizards. Snass heard their calls and got up to see what was happening. Enzo and Goro couldn't really be bothered.  
 Suki advised not to attack them. "They won't hurt us if we don't hurt them. They're probably just curious."  
 
-Snass tried to befriend them by throwing some leftover rabbit bones from dinner at them. They didn't take kindly to that and started hiss-growling very close and very defensively. Snass responded by raising his tail high up and hissing back at them. The commotion woke Goro up, but he didn't feel the need to interfere. Everything seemed under control, even though it was a strange sight to say the least. One of those classic awkward interactions.  
+Snass tried to befriend the creatures by throwing some leftover rabbit bones from dinner at them. They didn't take kindly to that and started hiss-growling very close and very defensively. Snass responded by raising his tail high up and hissing back at them. The commotion woke Goro up, but he didn't feel the need to interfere. Everything seemed under control, even though it was a strange sight to say the least. One of those classic awkward interactions.  
 Goro was in a strange place emotionally, but seeing the goofy awkwardness of his peers again felt comfortable.   
 The lizards soon left. After everything that happened today, it ended with nothing. Which was exactly what they needed.
+
+# Session 13
+## Letma Give You This Book
+It was a new sunny day. The adventurers chatted as they neared their destination. There would finally be an end to this madness once they return this goddamned book, at least for a bit. But it wouldn't go down without a fight of course. It was now Suki's bag which suddenly rumbled.  
+"Did you bring some friends in bottles Enzo?" Goro snarked.  
+He raised his eyebrows. "Not that I know of."  
+
+Suki put her bag down expecting it to blow up like it did yesterday, but it didn't. Instead three lightning-like bolts shot upwards out of the bag, and aggressively curved back down into the ground. There where the bolts connected three Clannfears now stood ready to charge. Well, two actually. One immediately spawned in a hole connecting to a worm tunnel.  
+The two creatures weren't much of a challenge, but there was another unexpected surprise for Goro, his newfound powers had turned against him. In the midst of battle he tried to use his thunderwave ability, but it quite literally blew up in his face sending him flying. And as if that wasn't enough the Clannfears took turn fucking him. Had he chosen a life of martyrdom he still wouldn't be so often near death as he is now.  
+Nevertheless, the Clannfears were no match. As the dust from the last slain dissolved the book again began to rumble in Suki's bag.   
+It's rumble increased, the group was at the ready. But this time instead of flashes of light the only thing the Mysterium could muster was the sad sound of a dying wet fart.  
+It was as tired as they were. 
+
+Finally they stood at the castle grounds. To not cause another little mistake of genocidal proportions Snass and Enzo agreed to wait outside with the Mysterium, far away from potential minds to be controlled.  
+Suki and Goro went inside, Heloise looked ecstatic to see them. She quickly led them to the only room they'd ever see in this castle, and wanted to know everything that happened.  
+Suki and Goro told her. Goro tried to ignore the genocidal elephant in the room, but eventually fessed up. Heloise was pretty shocked, but seemed to understand that they had no choice what with the previous potion running out and having to make a new one somehow.  
+She made it clear that what had happened won't blow over easily, and there will me a big chance that we'd have to deal with the repercussions. But the sacrifices necessary to bring the Mysterium here would prevent hundreds of thousands of deaths. If worse comes to worst and we get prosecuted, she promised she would vouch for our innocence.  
+Lastly, as a reward she offered a tiny vial with clear liquid. A potion she has spent years on making it. A potion of undying. In theory it could bring someone back from the dead, but it has never been tested before.  
+
