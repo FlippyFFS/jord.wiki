@@ -212,7 +212,7 @@ Suki put her bag down expecting it to blow up like it did yesterday, but it didn
 The two creatures weren't much of a challenge, but there was another unexpected surprise for Goro, his newfound powers had turned against him. In the midst of battle he tried to use his thunderwave ability, but it quite literally blew up in his face sending him flying. And as if that wasn't enough the Clannfears took turn fucking him up even more. Had he chosen a life of martyrdom he still wouldn't be so often near death as he is now.  
 Nevertheless, the Clannfears were no match. As the dust from the last slain creature dissolved the book again began to rumble in Suki's bag.   
 It's rumble increased, the group was at the ready. But this time instead of flashes of light the only thing the Mysterium could muster was the sad sound of a dying wet fart.  
-It was as tired as they were. 
+The book was probably as they were. 
 
 Finally they stood at the castle grounds. To not cause another little mistake of genocidal proportions Snass and Enzo agreed to wait outside with the Mysterium, far away from potential minds to be controlled.  
 Suki and Goro went inside, Heloise looked ecstatic to see them. She quickly led them to the only room they'd ever see in this castle, and wanted to know everything that happened.  
@@ -234,4 +234,8 @@ With that awkwardness out of the way the group questioned what their next step w
 Chasing rare books seems to be their forte now.
 
 From crosstown the group took a cab to the shrieking pass, but stopped for a layover at Tripointdale. The group entered an inn and payed for a couple of rooms. On the wall next to them however they saw three familiar faces. A wanted poster for the murderers of Brotherleigh depicting an elf, halfling, and blindfolded Kobold. Goro felt his stomach sink as if he swallowed a brick. They looked around. Nobody noticed them. The innkeeper was also gone. This was a pretty poor region, maybe people don't know how to read. That was a comforting thought.  
-Nevertheless they could not stay here. They left the inn as unsuspicious-looking as possible. Enzo also quickly visited the other inn where the cabby stayed to give the me
+Nevertheless they could not stay here. They left the inn as unsuspicious-looking as possible. Enzo also quickly left a message at the other inn where the cabby was staying that they would continue on foot.  
+
+The group went straight to the mountains and avoided the road to Brotherleigh completely. They set up camp at almost the exact same spot as they were two days ago. For dinner they had a huge, slimy, roasted worm that Snass managed to catch. It wasn't the worst thing Goro had eaten, but it certainly was the weirdest.
+
+
