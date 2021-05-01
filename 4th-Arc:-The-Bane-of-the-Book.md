@@ -203,7 +203,7 @@ Goro was in a strange place emotionally, but seeing the goofy awkwardness of his
 The lizards soon left. After everything that happened today, it ended with nothing. Which was exactly what they needed.
 
 # Session 13
-## Letma Give You This Book
+## Letma Take This From You
 It was a new sunny day. The adventurers chatted as they neared their destination. There would finally be an end to this madness once they return this goddamned book, at least for a bit. But it wouldn't go down without a fight of course. It was now Suki's bag which suddenly rumbled.  
 "Did you bring some friends in bottles Enzo?" Goro snarked.  
 He raised his eyebrows. "Not that I know of."  
@@ -220,3 +220,17 @@ Suki and Goro told her. Goro tried to ignore the genocidal elephant in the room,
 She made it clear that what had happened won't blow over easily, and there will me a big chance that we'd have to deal with the repercussions. But the sacrifices necessary to bring the Mysterium here would prevent hundreds of thousands of deaths. If worse comes to worst and we get prosecuted, she promised she would vouch for our innocence.  
 Lastly, as a reward she offered a tiny vial with clear liquid. A potion she has spent years on making it. A potion of undying. In theory it could bring someone back from the dead, but it has never been tested before.  
 
+Goro was eyeballing his his gear the entire discussion and he could finally reunite with his belongings. His bouncy rapier, his comfortable cloak. He was back in his 'Goro-suit'. Heloise explained her next steps while he geared up.  
+"It's time to prepare enough potion for the entire world. We need to make vast amounts to distribute."   
+The castle staff and guards already had their share.  
+The group met up outside, and soon after a guard appeared. They handed the Mysterium over and he disappeared taking it to a safe location, hopefully forever.
+
+## Haggler On The Run
+Snass was still without a bag. A perfect time to go shopping. They entered the local general store where Enzo took it upon himself to buy a bag. 
+The price of 1 gold was a bit too steep for the proud celestial. He offered 8 silver, but the poor shopkeep surviving day by day in this barren place would not budge. After a few more failed tries to haggle the man any form of friendliness was thrown out. It took until the moment of Enzo leaving and telling the shopkeep to go fuck himself for the price to drop, but it was too late then. Pride stood above bargain.  
+Suki was kinda shocked however and offered double the original price for the bag, they still needed it.  
+
+With that awkwardness out of the way the group questioned what their next step would be. They would eventually need to report back to Wilfred, but Whiteport was a week or two of constant travel away. The Orc hideout Enzo talked about should be somewhere in the Grey Mountain, which is on route anyway. So that was their next goal, finding the orcs and hopefully finding at least a clue to the whereabouts of the book of dragons.   
+Chasing rare books seems to be their forte now.
+
+From crosstown the group took a cab to the shrieking pass, but stopped for a layover at Tripointdale. The group entered an inn and payed for a couple of rooms. 
