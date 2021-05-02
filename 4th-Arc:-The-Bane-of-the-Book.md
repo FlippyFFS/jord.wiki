@@ -202,7 +202,7 @@ Snass tried to befriend the creatures by throwing some leftover rabbit bones fro
 Goro was in a strange place emotionally, but seeing the goofy awkwardness of his peers again felt comfortable.   
 The lizards soon left. After everything that happened today, it ended with nothing. Which was exactly what they needed.
 
-# Session 13
+# Session 14
 ## Letma Take This From You
 It was a new sunny day. The adventurers chatted as they neared their destination. There would finally be an end to this madness once they return this goddamned book, at least for a bit. But it wouldn't go down without a fight of course. It was now Suki's bag which suddenly rumbled.  
 "Did you bring some friends in bottles Enzo?" Goro snarked.  
