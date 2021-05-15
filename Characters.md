@@ -5,7 +5,7 @@ On this page you can find information on many of the Lords and other people of s
 The Manderly Household is the governing body of the Headlands. They are located in Whiteport. Sigil, a Trident with blue background.
 
 **Wilfred Manderly**, Lord of Whiteport and acting Warden of The Headlands
-* _His late father, {Wendel Manderly}. Hanged under mysterious circumstances_
+* _His late father, {Wendel Manderly}. Hanged by Will_
 * His sister, Walda
 * His brother, Willem, training with The Exioms
 * His household:
@@ -31,6 +31,8 @@ The Manderly Household is the governing body of the Headlands. They are located 
   * Feinstein, a gnome jewelry store owner in Whiteport
   * Berend, a fletcher from De Berenjager in Whiteport
   * Martha, innkeeper from The Inn of the Mint, in Huddington
+  * _{Mortharai}, A Tiefling Wizard killed by a possessed Snass Coppersnout
+  * Slog, A Halforc living in Keyhold, who acts as a criminal broker between evil pillaging Orcs and the civilized world
 
 ### The Exioms
 Monks living in the Grey Mountains.
@@ -58,7 +60,7 @@ _**Hannah Letma**, Lady of Castle Letma, Killed by the part on Asulam_
 * Her daughter, Heloise Letma, acting Lady of Castle Letma
 
 ### The Cult of Straus
-* Ansis Pare, an old elf and the leader of the cult. Also the author of The evaluation of the Straus Mysterium. (4 parts)
+* Ancis Parre, an old elf and the leader of the cult. Also the author of The evaluation of the Straus Mysterium. (4 parts)
 
 The Factici
 * Faticus Berkas, The cultist who confiscated 'Corrins' wine and doubted his loyalty from the beginning.
@@ -66,8 +68,8 @@ The Factici
 * Faticus Corrin, Decesed, killed by part. Halfling, soon to be Faticus in the Cult of Straus. Currently being impersonated by Goro.
 
 The Initiates
-* Bow, The initiate that gave the tour of their base to 'Corrin' and let him borrow his copy of The evaluation of the Straus Mysterium part 1.
+* Bo, The initiate that gave the tour of their base to 'Corrin' and let him borrow his copy of The evaluation of the Straus Mysterium part 1.
 * _Rosamary, The female cultist that first welcomed 'Corrin' to their base. Killed by Suki, whilst the party was making their escape._
 
 Unknown,
-* _Unnamed Warlock lover of Rodrick. Killed by Snass Coppersnout._
+* _Unnamed Warlock lover of Rodrik. Killed by Snass Coppersnout._
