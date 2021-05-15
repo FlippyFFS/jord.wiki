@@ -265,4 +265,5 @@ Suki ran into the chamber and shot one of the orcs dead instantly. Goro and the 
 The group left the cave and the rocky terrain on the south side. They moved along the perimeter of the base until they were far enough out of sight. 
 
 ## Delivery for Slog
-The group sets up camp in nearby near the base but out of sight. They hang about for two days until they see a carriage come through the gates. Inside of it they see the chest with the books, and in front of it are two bulky orcs pulling it. And they're really making a run for it. 
+The group sets up camp in nearby near the base but out of sight. They hang about for two days until they see a carriage come through the gates. Inside of it they see the chest with the books, and in front of it are two bulky orcs pulling it. And they're really making a run for it. The group follows them, running for hours, until they were close to Keyhole. The carriage stopped on a rocky plateau, still in the mountains. A small half-orc was waiting for them.
+
