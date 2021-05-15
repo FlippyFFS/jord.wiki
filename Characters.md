@@ -32,7 +32,7 @@ The Manderly Household is the governing body of the Headlands. They are located 
   * Berend, a fletcher from De Berenjager in Whiteport
   * Martha, innkeeper from The Inn of the Mint, in Huddington
   * _{Mortharai}, A Tiefling Wizard killed by a possessed Snass Coppersnout
-  * Slog, A Halforc living in Keyhold, who acts as a criminal broker between evil pillaging Orcs and the civilized world
+  * Slog, A Halforc living in Keyhole, who acts as a criminal broker between evil pillaging Orcs and the civilized world
 
 ### The Exioms
 Monks living in the Grey Mountains.
