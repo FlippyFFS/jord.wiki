@@ -31,7 +31,7 @@ The Manderly Household is the governing body of the Headlands. They are located 
   * Feinstein, a gnome jewelry store owner in Whiteport
   * Berend, a fletcher from De Berenjager in Whiteport
   * Martha, innkeeper from The Inn of the Mint, in Huddington
-  * _{Mortharai}, A Tiefling Wizard killed by a possessed Snass Coppersnout
+  * _{Mortharai}, A Tiefling Wizard killed by a possessed Snass Coppersnout_
   * Slog, A Halforc living in Keyhole, who acts as a criminal broker between evil pillaging Orcs and the civilized world
 
 ### The Exioms
@@ -48,6 +48,7 @@ Group of kobolds who believe a long-lost dragon named 'Aes' to be their deity.
 
 ### Other
 
+* Enzeom von Straya Ina Dreupiari, a mysterious Aasimar travelling with the party.
 * _{David van Propria}, a supposed writer, killed by party_
   * _His supposed assistent, {Ryan}, killed by party_
 * _{Unknown old woman}, who planned on sacrificing the Saltpans villagers for some ritual, killed by party_
