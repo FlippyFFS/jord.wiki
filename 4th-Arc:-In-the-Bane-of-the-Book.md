@@ -256,7 +256,7 @@ They climbed through mountainous terrain on the north side of the base, unnotice
 By now Enzo too had joined the group. The first building they entered turned out to be for weapon storage. A chest was filled with spears and axes. Goro tried to break them for an uncomfortable amount of time, but decided it wasn't worth their time.
 
 They continued past other buildings, almost getting caught by talking too loud. At the southern wall of the base they found a little hut with mushrooms growing all around them. It was at this point that Snass shared that he had learned a new spell recently that would silence all sounds in an area. This was the time to use it. The entire hut was cast in silence, the three opened the front door. Inside was a very confused orc alchemist trying to figure out why he went deaf. The clash of weapons was completely obscured. The alchemist went down with an inaudible scream. Goro was impressed, he had no interests in magic but this was a spell he wouldn't mind having in his own arsenal.   
-There was one more hut filled with orcs, but no treasure of any kind to be found. Someone however noticed that the southern path from the entrance did not connect to southern end of the base. Goro climbed onto another rocky hill to see the southern path on the other side. It led to a cave in the central rockhill which was guarded by a single orc.   
+There was one more hut filled with orcs, but no treasure of any kind to be found. Someone however noticed that the southern path from the entrance did not connect to southern end of the base. Goro climbed onto another rocky hill to see the southern path on the other side. It led to a cave in the central rocky hill which was guarded by a single orc.   
 
 Goro helped Snass and Enzo onto the hill, meanwhile Suki had also traveled the perimeter of the base to get closer to them. Snass used his silencing spell once more on the cave entrance. The guard looked visibly confused. Goro meanwhile snuck up behind him and stabbed him in the back. To everyone's surprise the orc was instantly dead. Fell down like a sack of potatoes. Goro looked towards his companions. Snass kinda pulled his arms up in a questioning way. Goro shrugged. He was secretly pretty pleased with himself, he had never killed an orc in a single strike before.
 
@@ -288,6 +288,33 @@ After putting some more pressure on Slog he tells them that almost all books are
 They were done here, it was time they saw Ataz again. But before they left Goro mentioned to Slog that he shouldn't believe the wanted posters. Also the whole business he's running is highly illegal, but if he doesn't speak about us visiting Keyhole, we would stay silent about his little operation as well. Slog agreed.
 
 Taking the road to Whiteport would be somewhat risky with all the wanted posters spread around. They were close to Sir Rodrick's little castle which they had inherited. That would be a good place to stay the night. It was theirs after all, and it was (mostly) safe and out of sight. They walked northeast from Keyhole, near the base of the Grey Mountains. Snass mentioned that his clan actually lived fairly close by. The group agreed to visit some time soon. Goro and Suki were especially excited to meet his family.   
-Deep in the night the group arrived at their hideout. The was still standing somehow and it wasn't smoldering anymore, which was good. The entrance and courtyard was still filled with corpses which by now were very much rotting, which was not so good. The smell of sweet sickly rot was very noticable, but less so inside.  
+Deep in the night the group arrived at their hideout. The was still standing somehow and it wasn't smoldering anymore, which was good. The entrance and courtyard was still filled with corpses which by now were very much rotting, which was not so good. The smell of sweet sickly rot was very noticeable, but less so inside.  
 "Welcome to our home, bottleboy." Goro said half-jokingly.  
 Enzo looked at the display of death and destruction. "What the actual hell happened here?"
+
+# Session 16
+## Don't Act Suspicious
+The seasons were changing, the world was getting colder again. It was the perfect time for a spring cleaning. The majority of the group felt like cleaning their little place. That meant getting all the soft, moist and rotting bodies onto a pile and to burn it up. It was a bit of a hassle, but after they were done it did make the place feel a bit more homely. Also a bit more inviting to potential squatters, so they locked the place up good before they left.
+
+They still had to steer clear of the main road, but there was no other way to cross the river except through Wickenden. The group traveled through the forest and discussed their disguises until they were near the crossing. There they set up camp. The next morning they changed their outfits. Suki put on her dress and Goro put on his kids clothes. With his disguise kit he changed Suki's skin color to a more human one, and made her ears a bit less pointy. Snass was a bit more difficult, a disguise would not be enough, so he had to go into Suki's bag. And just to be absolutely sure they also agreed on false names. While wearing their disguises Suki would be known as Sandra and Goro as Gijs. If anyone asked, they were just a normal family going back home from a visit.  
+
+Right before the bridge the guards stopped them to ask what their business was. It looked like they were doing their regular routine. After paying the toll the heroes went on their way. The guards completely fell for it.
+With Wickenden out of sight they let Snass out and continued off-road again.  
+They kept their disguises on just in case. Near Whiteport Snass got into the bag again until they were certain that it was safe. Suki, Enzo and Goro entered one of Whiteport's taverns to check if there were any wanted posters, and sadly there were. They had to clear their names, and the only way to do that is to report back to Wilfred. If he knew their story or if he got in contact with Letma, he would understand. 
+
+The group walked towards the palace. The guards in front of the courtyard stopped them and asked them what they wanted. Suki answered that they wish to speak to Wilfred, which made the guards look a bit befuddled. A strange request from a bunch of commoners they must've thought. One of the guards responded that that's not possible, but they could the Whiteport council meeting in three days from now.  
+
+Goro did not feel like waiting three days.   
+"I know we look like some regular commoners, but we're not." Goro said. "We are knights of the house Manderly and wish to report back to Wilfred."  
+The guard looked amused and bent over to him.  
+"Oh are you now, you cute little fella. Where is your weapon then, knight?"  
+With a sigh Goro opened his bag.  
+"Here's my rapier, here's our emblem of knighthood. We were sent on a mission by the late Wendel Manderly and have come to report back."  
+
+The guard's grin faded and he slowly looked back at his colleague who suddenly looked a lot more concerned.  
+"Wait here for a moment please." they said and left. It was no surprise what came next.   
+About a minute later the courtyard was filled with guards. The group was surrounded by many sharp ends of spears. The previous guard stood in front of them.  
+"You are under arrest on suspicion of the massacre at Brotherleigh."  
+
+This seemed only fair and logical for the palace guards to do, so nobody opposed this. Except for Enzo of course. 
+He immediately started making a fuss about how they can't and shouldn't arrest him. 
