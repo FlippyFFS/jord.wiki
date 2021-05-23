@@ -386,9 +386,21 @@ Wilfred was just about ready to behead this annoying kobold, but he heard someth
 "Is your word binding?" His words came out slow but firm.  
 Goro knew the dangers of such promises. "Snass think about what you're doing, you're selling your soul to this man!"   
 His words fell on deaf ears, Snass was adamant. "Yes." he replied again.  
-"Well then, we have an agreement. You are free to explore the library kobold, but be careful. You are on thin ice.
+"Well then, we have an agreement. You are free to explore the library kobold, but only under the supervision of a guard."  
+The guards uncrossed their spears, standing at rest again at both sides of the entrance.  
+"Thanks," Snass said. "but can I bring someone with me? I'm blind so I can't read myself."  
+"My god, yeah sure whatever." Wilfred left the hall.  
 
+Snass, Suki and one of the guards entered the library where they Ataz. Snass, just like Enzo, askes about the encyclopedia of Dragons and gets the same respons in return.  
+"Oh are you sure," Snass asks. "Because I was under the impression that it should be in your posession."  
+Ataz feigns ignorance and replied curtly that he didn't have it.  
+Snass continues. "We recently met up with a half-orc named Slog, maybe you know him. He said that the encyclopedia got recently delivered to you."  
+Ataz didn't expect to hear this and for a split second glances over at the guards before saying that he'd 'look in the back'.  
+A couple of minutes later he emerges with a very hefty book.  
+"Ah I was able to find something, I believe you're looking for this."  
 
-
-- Snass, accompanied by Suki and the two guards goes to the library. Speaks to Ataz, mentions Slog. Ataz finds it 'in the back'. Suki skims all the pages. Finds 20 yellow dragons based on the pictures. In the entry of the Golden Starkdragon kobolds are mentioned. 
-Snass wants to buy the book. Ataz is not willing at first, but at the price of 5 platinum he would sell them a copy. With a bit of more persuasion Ataz agrees to give lend them the book for 5 plat. 
+Suki tries to skim the book, but it's contents are vast and there is no index whatsoever. Luckily there drawings, so she flips through it and finds about 20 entries of yellow colored dragons. By skimming those 20 entries she finds just one where kobolds are mentioned. It's in the chapter about a _Golden Starkdragon_.   
+Snass is overjoyed upon hearing this. He asks Ataz if he can buy it, but he sadly just can't do that. Ataz offers to sell a copy of the book, but it would take many weeks to copy a book of this size. Copying just the contents about the Golden Starkdragon would be much faster, but Snass wants it all. It's everything or nothing, and nothing's not an option.  
+Eventually they settle on an agreement. Snass paid 5 platinum to borrow the book for the duration of the mission, and getting a copy of it when they return. Ataz wasn't particularly happy, but the temptation of 5 platinum coins was too much.  
+"But please be very careful. This encyclopedia is ancient. It's fragile and extremely rare, it may be one of a kind."  
+Snass put it in his backpack, he was ready to go.
