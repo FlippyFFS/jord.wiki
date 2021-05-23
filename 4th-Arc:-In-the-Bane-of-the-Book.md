@@ -401,6 +401,6 @@ A couple of minutes later he emerges with a very hefty book.
 
 Suki tries to skim the book, but it's contents are vast and there is no index whatsoever. Luckily there drawings, so she flips through it and finds about 20 entries of yellow colored dragons. By skimming those 20 entries she finds just one where kobolds are mentioned. It's in the chapter about a _Golden Starkdragon_.   
 Snass is overjoyed upon hearing this. He asks Ataz if he can buy it, but he sadly just can't do that. Ataz offers to sell a copy of the book, but it would take many weeks to copy a book of this size. Copying just the contents about the Golden Starkdragon would be much faster, but Snass wants it all. It's everything or nothing, and nothing's not an option.  
-Eventually they settle on an agreement. Snass paid 5 platinum to borrow the book for the duration of the mission, and getting a copy of it when they return. Ataz wasn't particularly happy, but the temptation of 5 platinum coins was too much.  
+Eventually they settle on an agreement. Snass paid 5 platinum to borrow the book for the duration of the mission, and when he go back, he would let Ataz create a copy of it and Snass would keep the original. Ataz wasn't particularly happy, but the temptation of 5 platinum coins was too much.  
 "But please be very careful. This encyclopedia is ancient. It's fragile and extremely rare, it may be one of a kind."  
 Snass put it in his backpack, he was ready to go.
