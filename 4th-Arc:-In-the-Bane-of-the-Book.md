@@ -328,7 +328,7 @@ Next Wilfred mentioned that his guard told him that he (Enzo) was found casually
 Wilfred did have some questions though. Why didn't Enzo fight them, or kill them, or at least tie them up? What did he do to earn their trust? What the hell did he say to convince them to come here?  
 Enzo bluffed through all of Wilfred's doubts. No matter how ridiculous the answers sounded, in the end Wilfred let him go. He apologized to Enzo for any inconveniences and gave him the freedom to roam around the palace if he so wished. It's not sure if Wilfred really believed Enzo's tall tales, or if he didn't want to risk getting into trouble with the Von Straya Ina Dreupiari family. It was however certain that Wilfred didn't particularly care for the truth, which would also become clear really soon from his interrogation with the heroes from Saltpans.
 
-Enzo got his gear and left the palace dungeons to explore the library. He met up with Ataz and asked him if he had some books about dragons, preferably an encyclopedia. Ataz told him that they don't have anything, except some picturebooks for children. He couldn't really pressure Ataz more because he'd risk fouling his reputation, so he left it at that.  
+Enzo got his gear and left the palace dungeons to explore the library. He met up with Ataz and asked him if he had some books about dragons, preferably an encyclopedia. Ataz told him that they don't have anything, except some picture books for children. He couldn't really pressure Ataz more because he'd risk fouling his reputation, so he left it at that.  
 Meanwhile Suki, Goro and Snass were summoned by Wilfred. The four of them were alone in a small room, no guards. no windows, closed door. Their mere presence seemed to bother Wilfred.  
 "Well, what have you got to tell me."  
 It was of course Goro's job to do the talking, but even he was struggling to explain the situation because a metric fuckton of weird shit had happened since they last spoke with Wilfred. He tried though. Goro spoke about the magic book called the Mysterium, which they found with Letma's mother on Asulam, and it's mind-controlling abilities. He explained how Wendel was murdered because the book controlled him. Goro couldn't say who the murderer exactly was when asked about it, which didn't do them any favors with Wilfred. Goro explained how Letma sent them on a mission to infiltrate a cult and recover the book. And that on the way back they were forced to enter Brotherleigh, whose residents had then become enraged zombies, and how their deaths meant saving millions more. Lastly he explained that Letma could vouch for their innocence if ever need be, and that if Wilfred would contact her this entire story would be validated.  
@@ -349,7 +349,7 @@ Wilfred interrupts, "I don't care what your relation is with him. He has already
 Those words kept ringing in Goro's ears. "He has already told me the truth". Wilfred doesn't care for their side of the story, but apparently he believes whatever Enzo had told him. Goro couldn't help but wonder what the hell kind of bullshit Enzo had been spouting. Goro felt so mad, he felt betrayed by both Enzo and Wilfred. He felt hyperaware of the daggers strapped to his forearms. He was extremely eager to cut his wrists loose and to slit the throat of the fatso in front of him, but he knew they wouldn't leave the palace alive if he gave in. Little did he know that at that moment Snass shared the same eagerness. The group left the dungeons, and headed towards the library as Snass wanted to visit it as well.
 
 Laban walked with the group, but when he found out that Snass wanted to visit the library he stepped in.  
-"You are not to go into the library kobold! You have no reason to visit it now, you can do that after retrieving the great Wylkend stone."  
+"You are not to go into the library kobold! You have no reason to visit it now, you can do that after retrieving the great Welkynd stone."  
 "Yes I have. I came here to find a book, and I'm not going on your mission if I can't see it."  
 "Guards, don't let this kobold into the library."  
 Two guards next to the library entrance nodded in silence and crossed their spears in front of the door.
@@ -376,8 +376,8 @@ A couple of minutes pass until Laban returns with a very disgruntled Wilfred.
 "What is the meaning of this, kobold?" Wilfred bellowed.  
 "I need to speak with Ataz and I'm not going on your mission until I do so." Snass repeats.  
 "Are you completely out of your mind kobold? Do you think you have any hand in the matter? You have no right to enter that library, and if you don't do as I say I will not only kill you, but I will murder your entire clan. I know where they are, it's Manderly territory after all."  
-"I do have the right sir!" replied Snass agressively. "I know you will let me go in, because you need me! Why else did you sent us on this mission instead of someone else."  
-"Hahahaha, what? You naive idiot, I don't need you. I chose you because you're free and expendable. You are absolutely not essential for the succes of this mission."  
+"I do have the right sir!" replied Snass aggressively. "I know you will let me go in, because you need me! Why else did you sent us on this mission instead of someone else."  
+"Hahahaha, what? You naïve idiot, I don't need you. I chose you because you're free and expendable. You are absolutely not essential for the succes of this mission."  
 Snass' ears drooped down. After staying silent for a couple of seconds he spoke up again.  
 "I don't care about your mission. I left my clan with only one purpose, and that was to find our dragon. I have travelled a lot, done so much to come to this point. I know the information I need is behind these doors, I will not leave before I get what I came for and I will do anything to get it right now.  
 Wilfred was just about ready to behead this annoying kobold, but he heard something very valuable in Snass' words.  
@@ -385,14 +385,14 @@ Wilfred was just about ready to behead this annoying kobold, but he heard someth
 "Yes." replied Snass without much thought.  
 "Is your word binding?" His words came out slow but firm.  
 Goro knew the dangers of such promises. "Snass think about what you're doing, you're selling your soul to this man!"   
-His words fell on deaf ears, Snass was adamant. "Yes." he replied again.  
+His words fell on deaf ears, Snass was adamant. "As binding of any man's word is" he replied.  
 "Well then, we have an agreement. You are free to explore the library kobold, but only under the supervision of a guard."  
 The guards uncrossed their spears, standing at rest again at both sides of the entrance.  
 "Thanks," Snass said. "but can I bring someone with me? I'm blind so I can't read myself."  
 "My god, yeah sure whatever." Wilfred left the hall.  
 
 Snass, Suki and one of the guards entered the library where they Ataz. Snass, just like Enzo, askes about the encyclopedia of Dragons and gets the same respons in return.  
-"Oh are you sure," Snass asks. "Because I was under the impression that it should be in your posession."  
+"Oh are you sure," Snass asks. "Because I was under the impression that it should be in your possession."  
 Ataz feigns ignorance and replied curtly that he didn't have it.  
 Snass continues. "We recently met up with a half-orc named Slog, maybe you know him. He said that the encyclopedia got recently delivered to you."  
 Ataz didn't expect to hear this and for a split second glances over at the guards before saying that he'd 'look in the back'.  
