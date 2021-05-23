@@ -348,7 +348,47 @@ Wilfred interrupts, "I don't care what your relation is with him. He has already
 
 Those words kept ringing in Goro's ears. "He has already told me the truth". Wilfred doesn't care for their side of the story, but apparently he believes whatever Enzo had told him. Goro couldn't help but wonder what the hell kind of bullshit Enzo had been spouting. Goro felt so mad, he felt betrayed by both Enzo and Wilfred. He felt hyperaware of the daggers strapped to his forearms. He was extremely eager to cut his wrists loose and to slit the throat of the fatso in front of him, but he knew they wouldn't leave the palace alive if he gave in. Little did he know that at that moment Snass shared the same eagerness. The group left the dungeons, and headed towards the library as Snass wanted to visit it as well.
 
-- Snass wan't to speak to ataz himself. He's not allowed. Laban get's livid, threatens him in Gnomish. Guards get called, while Laban calls Wilfred. Snass is really pushing it, saying he will not cooperate if he doesn't get to speak to Ataz. Eventually sells his soul to Wilfred by saying he'll do anything. 
+Laban walked with the group, but when he found out that Snass wanted to visit the library he stepped in.  
+"You are not to go into the library kobold! You have no reason to visit it now, you can do that after retrieving the great Wylkend stone."  
+"Yes I have. I came here to find a book, and I'm not going on your mission if I can't see it."  
+"Guards, don't let this kobold into the library."  
+Two guards next to the library entrance nodded in silence and crossed their spears in front of the door.
+
+Snass turned to Enzo.  
+"You can go in right? Can you ask Ataz about the book?"  
+Enzo replied that he already asked around but that they didn't have it.  
+"But he has to have it, we know it's here! Can you go ask again?"  
+Enzo was very hesitant and kept coming up with excuses not to do it. They bickered back and forth for minutes. Goro and Suki were just quietly watching, Suki leaning against a wall and Goro sitting on the ground.   
+"Why won't you just do this for me?" Snass asked Enzo frustrated.  
+Goro knew how to answer that. "Because he doesn't care about us."  
+
+Snass was fed up and turned back to Laban.  
+"I need to speak to Ataz, and I'm not going on this mission until I do so."
+"Stupid kobold, do you think you are in any position to argue? You will listen to me."  
+Snass is visibly getting angrier.   
+"Is that a threat?" Snass asks in gnomish.  
+Laban also in gnomish answers back, "Damn right that's a threat motherfucker."  
+It was at this point that Snass had decided that sooner or later, he was definitely going to kill this little bitch.  
+"I don't care. I'm still not going until I speak to Ataz and I'm done arguing with you. I wish to speak with Wilfred."  
+"You stupid stubborn kobold. Guards don't let him in, wait here while I get him." 
+
+A couple of minutes pass until Laban returns with a very disgruntled Wilfred.  
+"What is the meaning of this, kobold?" Wilfred bellowed.  
+"I need to speak with Ataz and I'm not going on your mission until I do so." Snass repeats.  
+"Are you completely out of your mind kobold? Do you think you have any hand in the matter? You have no right to enter that library, and if you don't do as I say I will not only kill you, but I will murder your entire clan. I know where they are, it's Manderly territory after all."  
+"I do have the right sir!" replied Snass agressively. "I know you will let me go in, because you need me! Why else did you sent us on this mission instead of someone else."  
+"Hahahaha, what? You naive idiot, I don't need you. I chose you because you're free and expendable. You are absolutely not essential for the succes of this mission."  
+Snass' ears drooped down. After staying silent for a couple of seconds he spoke up again.  
+"I don't care about your mission. I left my clan with only one purpose, and that was to find our dragon. I have travelled a lot, done so much to come to this point. I know the information I need is behind these doors, I will not leave before I get what I came for and I will do anything to get it right now.  
+Wilfred was just about ready to behead this annoying kobold, but he heard something very valuable in Snass' words.  
+"You'll do anything you say?"  
+"Yes." replied Snass without much thought.  
+"Is your word binding?" His words came out slow but firm.  
+Goro knew the dangers of such promises. "Snass think about what you're doing, you're selling your soul to this man!"   
+His words fell on deaf ears, Snass was adamant. "Yes." he replied again.  
+"Well then, we have an agreement. You are free to explore the library kobold, but be careful. You are on thin ice.
+
+
 
 - Snass, accompanied by Suki and the two guards goes to the library. Speaks to Ataz, mentions Slog. Ataz finds it 'in the back'. Suki skims all the pages. Finds 20 yellow dragons based on the pictures. In the entry of the Golden Starkdragon kobolds are mentioned. 
 Snass wants to buy the book. Ataz is not willing at first, but at the price of 5 platinum he would sell them a copy. With a bit of more persuasion Ataz agrees to give lend them the book for 5 plat. 
