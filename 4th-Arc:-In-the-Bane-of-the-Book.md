@@ -406,4 +406,44 @@ Eventually they settle on an agreement. Snass paid 5 platinum to borrow the book
 Snass put it in his backpack, he was ready to go.
 
 # Session 17
-## The next morning finds the adventurers on route to Ty
+## A Message From Big Giant Head
+The next morning finds the adventurers en route to Tyrosh accompanied by Laban. The journey was a bit uncomfortable with all the tension within the group, so Goro tried to socialize with their new companion.
+
+"We are the heroes of Saltpans you know." Goro suddenly mentions to Laban.  
+"Oh yes... so I've heard. But you're also the mass-murderers of Brotherleigh."  
+"We had no choice! Those innocent people were brainwashed, there was no other way than to fight our way out!"  
+"Ooh yeah, brainwashed. Sure."  
+
+Goro noticed that this conversationpiece was going nowhere, so he changed the subject.  
+"Anyhow, I don't remember seeing you last time we were at the palace. Did you always work for Manderly?"  
+Laban told him that he used to work in an Ayleid museum for a collector, an elf called John. Laban expresses great interest in the Ayleid culture, and mentions that Wilford is a 'very, very good lord'. The previous lords closed the ruins off to preserve the cultural heritage of the Headlands, but Wilford wants to open it up again. In summary he explains that the ancient Ayleids were obsessed with finding the key to immortality, eventually they found it but it turned against them. As immortals they slowly lost their humanity. It corrupted their minds and bodies until there was nothing left but ghouls wandering the ruins of a fallen civilization.
+
+As if this story wasn't ghastly enough on it's own, the weather decided to add to this atmosphere by sending a downpour of rain. A couple of miles further through the rain a strange visage of a face had appeared floating before them. There were almost no discernible features. The visage was mostly invisible, except for the rainwater that streamed along its contours.  
+The visage began to speak in a language that felt incredibly alien to most of the group. Enzo however does understand it, and steps forward to speak. The rest could do nothing but listen to the two for a couple of minutes, until the visage disappeared.  
+"I have studied many languages in my lifetime, but never have I heard something like this" says Laban.  
+"Understandable." Enzo replied almost smugly.  
+
+Suki was the first to ask what that was all about. Enzo explains that he just spoke to a very important person from his homeplace. She's the one who had sent me on my mission. Basically what she told me is that this mission to retrieve the stone is extremely important, and furthermore that we will need each other to succeed.  
+Goro wasn't happy, more vague mysteries surrounding this mystery of a man. He turned to Laban.  
+"Gee, do you really trust this. A man speaking in tongues with an unknown being accompanying us on this mission?  
+"Be careful what you say halfling. You should show some more respect to Enzeom, he is of high nobility."  
+"What kind of nobility?"  
+"That... is something you can discuss between each other." 
+
+They continued walking through the rain until they come across the ruins of an ancient looking city. The white buildings and walls have a strong resemblance to those of Allyria. Laban leads them to the remains of a temple that looks very much like the one in Allyria as well. The large front doors were blocked. They walked around the temple to find another door, barricaded from the outside. Whatever is inside was kept from coming out.  
+Goro and Laban take the barricades off and enter.
+
+## Inside Ayleid Ruins
+Right behind the door is a stairway leading them down below the ground. The stairs end at a small hallway that turns to the right. Coming from the corner they suddenly hear a eerie sounding howl, followed by a creature coming into sight. A large ghoul with freakishly long tongue was coming towards them. Goro, very much focused on the tongue, cuts it off with his rapier. It falls to the ground, but there is no blood. The ghoul, also known as Ghast, barely even reacts to it.
+The rest of the group behind him sprang into action and finished it off. The first of many to come.
+
+They continue along to find themselves in a large room. It is mostly shrouded in darkness except for a couple of light-emanating stones resting on pillars. On the other side of the room they see two Ghasts sitting next to each other in what looked like a hugging position. They too were easily dealt with by a barrage of ranged attacks. Soon after Goro points to one of the glowing rocks.  
+"Is that what we're looking for, Laban?"  
+"No, those are the normal Welkynd stones. You can take them if you like, but that's not what we're looking for."  
+Goro did not hesitate to grab both of the rocks from this room. 
+
+In the southwestern corner of the room they find two sets of doors. Goro tried opening the first set, but couldn't. There were no handles whatsoever, no locks to see either. Some other mechanism probably opens them. He tried the other doors, and these ones did open.  
+Suki and Goro enter, and hear more ghoulish howls. Three Ghasts jump up from the lower level of the room. Two of them looked regular, the other looked stronger. Bigger, darker, and twice the amount of tongue hanging out of his mouth.  
+They immediately start fighting, but they were bottlenecked by the doors. They shot at the Ghasts until they were too close for comfort. The dark Shadowghast managed to bite Goro, a fierce and putrid smell emanated from the wound. He wanted to throw up but managed to keep it inside. 
+One Ghast went down, as well as the Shadowghast. But the third changed his priorities. As soon as the Shadowghast fell he made it his mission to drag him away. Before he could get far, he too was taken down.
+
