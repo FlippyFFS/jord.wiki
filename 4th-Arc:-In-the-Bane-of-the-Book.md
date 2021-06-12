@@ -1,6 +1,6 @@
 # Session 12
 ## Dire Reunion
-The three Fatici, Berkas, Kyra and Goro, went after the little Orc whom had taken the Mysterium. A quick ranged shot from Kyra took him down. Goro finished the job and handed the book to Kyra. They thought their mission was finally done, but alas more brutish groaning and grunting came forth. A huge boss of an Orc came into the fray. An Orc who's lexicon contained the word 'Motherfucker', which was both a bit intimidating and silly at the same time.
+The three Fatici, Berkas, Kyra and Goro, went after the little orc whom had taken the Mysterium. A quick ranged shot from Kyra took him down. Goro finished the job and handed the book to Kyra. They thought their mission was finally done, but alas more brutish groaning and grunting came forth. A huge boss of an Orc came into the fray. An Orc who's lexicon contained the word 'Motherfucker', which was both a bit intimidating and silly at the same time.
 
 The three tactically fought the orc. Goro managed to sneak behind it for some critical stabs, Kyra sent out a barrage from a safe distance, and Berkas took some hits for the team. After chipping away some health from the brutish beast Goro blasted it down the cliff, it fell a significant height down into the water. Berkas was also hit. The blast knocked him right out and sent him flying into the water below as well.
 
@@ -391,7 +391,7 @@ The guards uncrossed their spears, standing at rest again at both sides of the e
 "Thanks," Snass said. "but can I bring someone with me? I'm blind so I can't read myself."  
 "My god, yeah sure whatever." Wilfred left the hall.  
 
-Snass, Suki and one of the guards entered the library where they Ataz. Snass, just like Enzo, askes about the encyclopedia of Dragons and gets the same respons in return.  
+Snass, Suki and one of the guards entered the library where they Ataz. Snass, just like Enzo, askes about the encyclopedia of Dragons and gets the same response in return.  
 "Oh are you sure," Snass asks. "Because I was under the impression that it should be in your possession."  
 Ataz feigns ignorance and replied curtly that he didn't have it.  
 Snass continues. "We recently met up with a half-orc named Slog, maybe you know him. He said that the encyclopedia got recently delivered to you."  
@@ -404,3 +404,6 @@ Snass is overjoyed upon hearing this. He asks Ataz if he can buy it, but he sadl
 Eventually they settle on an agreement. Snass paid 5 platinum to borrow the book for the duration of the mission, and when he go back, he would let Ataz create a copy of it and Snass would keep the original. Ataz wasn't particularly happy, but the temptation of 5 platinum coins was too much.  
 "But please be very careful. This encyclopedia is ancient. It's fragile and extremely rare, it may be one of a kind."  
 Snass put it in his backpack, he was ready to go.
+
+# Session 17
+## The next morning finds the adventurers on route to Ty
