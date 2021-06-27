@@ -493,3 +493,66 @@ They made their way back through the dungeon, but near the entrance, in the firs
 This strategy proved successful when Snass whom could neither see nor sense it, managed to kill it with a precise magical attack.
 
 Out in the fresh air it was already dark. They had managed to successfully (for the most part, RIP Laban) complete their mission, delving deep into ancient dungeons and retrieving a rare and valuable artifact. But what they didn't expect was that the most difficult part was now to come. They had to decide what to do with the stone. Enzo wants and needs to bring it to John. Snass, fearing for his clan, wants to bring it back to Wilfred and clear their names. All agree that Wilfred is shady and not to be trusted. The discourse went on for a long time, many ideas and suggestions were shared, but they couldn't agree on anything. While the two argued, Goro decided to set up camp. They were not going anywhere any time soon, and it had been a long day.
+
+# Session 19
+## The Knight Who's Wife Doesn't Love Him Anymore
+Sessie 19
+-	The day starts with some squabble about what to do with the stone. Then Suki takes her time to read about the dragon while Goro and Enzo played cards. After that the squabbling continued for a bit.
+o	Agree to go meet John first, then decide what to do with the stone.
+-	Two men on horses meet the group near Saltpans. A knight and a squire
+-	The knight David Dunderburough says he wants to challenge one of us to a fight. 
+-	Snass and Suki fuck him up.
+-	Squire tries to run away but goro shoots his horse down.
+-	He pleads for his life. Enzo and Goro try to reason with him, tell him that we’re not that bad. Squire tells that David is a knight from castle Anutwyll. His wife had left him, and that he wanted to do this to regain honor.
+-	Meanwhile Snass was looting the dead body. Goro tried to stop Snass, telling him that we’re not giving a good impression this way. Snass doesn’t care. Snass takes 5 platinum and a ring. Goro grabs the ring out of Snass’ hands. Snass showed his displeasement by drawing his daggers and tellim hi mto give it back. Goro tries one more time to explain the situation that we look like thieving murderes if we takes this from an innocent dead knight. Snass still doesn’t care. Goro now fed up says fine and throws the ring into Snass’ face. Snass wants to rebuttle by hitting back with the bottom of his dagger, but Enzo was just in time to spray the Kobold down. Snass cools down. Snass heals the horse up at least, and Enzo has a quick talk with it before the squire leaves. All-in all this was a very unproductive and even more awkward situation. The group continues to Whiteport
+
+Museum:
+-	The group tries to avoid the main roads in the city while looking for the museum. By subtly asking around they fin dit nearby Antoin’s smithy. Besides the door is a plaque where it says ‘Joan’s Ayleid Museum’. The gang now realised that John was actually a lady named Joan. They enter and greet her. She was very happy to get visitors because the last few days were very boring.
+-	Joan gives a tour. Starting with hankerchiefs
+-	Hankerchief has pentagon of gods symbol on it.
+o	Ayleids worshipped all five gods, but had a different view of them. Strauss was worshipped much like Argos.
+-	Continuing on she shows a welkynd stones
+o	Tells that Whiteport was once called Wilyet
+-	Alyeids were a humanoid race, but we’re taller than the avarage human. More elfish looking, but not really elves.
+-	Goro asks if the stones were a naturally occuring thing. Joan explains that it’s something the Ayleids made themselves. Joan has experimented a lot with them and tried to replicate the process of making a Welkyndstone. She has also managed to transfer the power of a stone into another stone or a whole other object. She explains that the stones are merely a vessel fort he power that the Ayleids put in it. But the vessel could be anything, the Ayleids just used stones because they look nice.
+-	The tour is over and she leaves the group to look around for themselves. They take a moment to discuss their further plans. Decide to check if she’s trustworthy.
+-	Goro talks to her again. Asks her how she knows all this stuff. She says she’s had a good education, but has spent years on her own researching the Ayleid culture. Nobody knows more about it than her.
+-	G: Well, you said the last couple of days were a bit boring, maybe we could change that. He says while looking back to his friends for approval. Nods and thumbs up were reasuring.
+-	Goro explains that they have just returned from Ayleid ruins in Tyrosh. They had been sent there by Wilfred to find something called the Great Welkyndstone. 
+-	Joan remarks that Laban isn’t with them.
+-	Goro falls silent for a moment. “… How did you know he was with us”
+-	“I am aware of your mission. You’re also quite the noticable group. Laban worked here, but he quit to work for Manderly. Before he left he mentioned some plan to get the Great Welkyndstone for himself with the help of some group of adventurers. He meant you.”
+-	“Oh is that so. Well, I’m sad to say that Laban did not make it back. You as the expert are probably aware of the fact that the Ayleids liked the use of traps. Laban stood at the wrong place at the wrong time, and the floor beneath him shot up into the ceiling, crushing him.
+-	“Oh god. I wasn’t particularly on good terms with him, but I do not wish that faith on anyone.
+-	“I agree. But the thing is, we were supposed to bring the stone back to Wilfred. He would clear our names in excange, but we also don’t quite trust him. Also my handsome friend here got a message from his deity that the stone should be here with you.”
+-	“Wait. So you actually found the Great Welkyndstone?”
+-	“Yes, we brought it here first.”
+-	“Can I see it?”
+
+-	Suki takes out the stone and Joan examines it for a while, coming to the conclusion that it is in fact the real deal.
+-	They figured out a plan to fool Wilfred. Joan had a replice Welkyndstone in her museum. In her excitement she magiced the front doors closed and went to the backroom. She imbued the power of 3 regular Welkyndstones into the replica to make it feel ‘greater’. It took a couple of hours, working up a sweat. But she managed to do it. The replica was indistinguishable from the real one.
+-	“Here you go, bring this to Wilfred. But come back afterwards, we still have to discuss a reward. I have to repay you for such a rare artifact.
+
+-	The group went to manderly’s palace and met him there in the great hall.
+-	 “You’re back. I hope you have good news.”
+-	Goro: “We have good news and bad news. What do you want to hear first.”
+-	“Just give it to me straight.”
+-	Suki: “Laban is dead, we have the Great Welkyndstone.”
+-	Wilfred looks up. “You have it! Show me!”
+-	Suki gets it out of her bag and places it on the table in front of him.
+-	Wilfred almost has an orgasm while he caresses it. He says he ‘feels it’. 
+-	“But how will I use it without the help of Laban?” Wilfred ponders worriedly.
+o	Laban mentioned an Ayleid museum in Whiteport he used to work at”, Goro responds. “Maybe you could ask someone there?”
+o	“That’s a good suggestion.”
+-	Besides the awkward caressing and manic laughter of Wilfred everything worked out great. 
+-	“I will rule this land for eternity”
+-	Suki: “So, about clearing our names…” 
+-	“Yes, of course. I am an honourable man of my word, so your names will be cleared. You should speak to Faron, he will handle the rest.
+-	The group meets up with Faron who gives all three of them a letter with a pardon of the lord, and also gives the tip to stay near Whiteport for a week or so untill word spreads around. And maybe to avoid brotherleigh for the time being. 
+-	With their names finally cleared they could enjoy a week’s rest in Whiteport.
+-	To finish the day off, they returned to Joan. She was very grateful and asked what she could give them in return.
+-	After some back and forth she agreed to give Snass another rare Ayleid artifact. A piece of magical tableware that would change after every use of a spell. From dish to cup to fork etcetera. It gave Snass’ spells a bit of extra oomph.
+-	The others didn’t really have any special things in mind, so she gave the three 20 platinum each.
+-	She also helped goro to get a good rubbing on his sword. Goro rubbed his sword real good on the medium Welkyndstone they carried. It let off shiny particles which attached itself to his rapier. The stone’s glow was transferred to Goro’s rapier, also enchanting it with slight magical powers.
+-	She prepared a warm dinner fort the heroes. They celebrated a succesful adventure coming to a close.
+ 
