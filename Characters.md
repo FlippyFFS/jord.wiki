@@ -11,18 +11,22 @@ The Manderly Household is the governing body of the Headlands. They are located 
 * His household:
   * Faron, the steward
   * Ataz, the court wizard
-    * His (what he considers) protégé, Mortharai, a tiefling
+    * _His (what he considers) protégé, {Mortharai}, a tiefling_
   * Cefrey, a commander of The Headlands army
+  * Joan, an elf running the Aylied Museum in Whiteport
+    * _Her assistant, {Laban}, a gnome. Died to an ancient Aylied trap in Tyrosh._
 * Lords/Knights sworn under him:
-  * Vance Pipar, Lord of Wickenden, now a captive of Wilfred Manderly
+  * {Vance Pipar}, former Lord of Wickenden. Executed by Wilfred Manderly for treason
     * His wife, creepily young
-     * _{Sir Reynald de Chauteur}, Death by beheading for high treason_
+    * _{Sir Reynald de Chauteur}, Death by beheading for high treason_
     * Marco and Palu, two of his soldiers
    * _{Sir Rodrik}, former knight, killed by party_
     * Unnamed Warlock lover of Rodrik who disappeared into the ground
   * Sir Goro Marmidas, a halfling
   * Sir Suki Sagelock, a wood elf
   * Sir Snass Coppersnout, a kobold
+  * _{Sir David Dunderburrow}, killed by party_
+    * His unnamed squire
       
 * Citizens under his rule:
   * {Draco}, leader of the bandits who were on Asulam, hanged
@@ -70,7 +74,7 @@ The Factici
 
 The Initiates
 * Bo, The initiate that gave the tour of their base to 'Corrin' and let him borrow his copy of The evaluation of the Straus Mysterium part 1.
-* _Rosamary, The female cultist that first welcomed 'Corrin' to their base. Killed by Suki, whilst the party was making their escape._
+* _{Rosamary}, The female cultist that first welcomed 'Corrin' to their base. Killed by Suki, whilst the party was making their escape._
 
 Unknown,
 * _Unnamed Warlock lover of Rodrik. Killed by Snass Coppersnout._
