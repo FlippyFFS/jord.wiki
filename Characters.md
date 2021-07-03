@@ -70,7 +70,7 @@ _**Hannah Letma**, Lady of Castle Letma, Killed by the part on Asulam_
 The Factici
 * Faticus Berkas, The cultist who confiscated 'Corrins' wine and doubted his loyalty from the beginning.
 * Faticus Kyra, Tiefling that went on the quest with Berkas and Corring to secure the Straus Mysterium.
-* Faticus Corrin, Decesed, killed by part. Halfling, soon to be Faticus in the Cult of Straus. Currently being impersonated by Goro.
+* _{Faticus Corrin}, Hafling killed by party_
 
 The Initiates
 * Bo, The initiate that gave the tour of their base to 'Corrin' and let him borrow his copy of The evaluation of the Straus Mysterium part 1.
