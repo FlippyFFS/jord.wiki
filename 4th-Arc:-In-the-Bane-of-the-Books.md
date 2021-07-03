@@ -533,30 +533,34 @@ Goro falls silent for a moment. "How... did you know he was with us?”
 Joan's eyes lit up.
 “Can I see it?” She asked.
 
-Suki takes out the stone and Joan examines it for a while, coming to the conclusion that it is in fact the real deal.
--	They figured out a plan to fool Wilfred. Joan had a replice Welkyndstone in her museum. In her excitement she magiced the front doors closed and went to the backroom. She imbued the power of 3 regular Welkyndstones into the replica to make it feel ‘greater’. It took a couple of hours, working up a sweat. But she managed to do it. The replica was indistinguishable from the real one.
--	“Here you go, bring this to Wilfred. But come back afterwards, we still have to discuss a reward. I have to repay you for such a rare artifact.
+Suki takes the stone out of her bag and Joan examines it intensely for a short while, coming to the conclusion that it is in fact the real deal. Together they discussed a plan to fool Wilfred. In her excitement she magicked the front doors closed and went to the backroom. Joan had a replica great Welkyndstone in her museum. She imbued the power of 3 regular Welkyndstones into the replica to make it feel ‘greater’. It took a couple of hours of hard work, but she managed to do it. She came out of her room all sweaty and with messy hair. The replica in her hands was indistinguishable from the real one.  
 
--	The group went to manderly’s palace and met him there in the great hall.
--	 “You’re back. I hope you have good news.”
--	Goro: “We have good news and bad news. What do you want to hear first.”
--	“Just give it to me straight.”
--	Suki: “Laban is dead, we have the Great Welkyndstone.”
--	Wilfred looks up. “You have it! Show me!”
--	Suki gets it out of her bag and places it on the table in front of him.
--	Wilfred almost has an orgasm while he caresses it. He says he ‘feels it’. 
--	“But how will I use it without the help of Laban?” Wilfred ponders worriedly.
-o	Laban mentioned an Ayleid museum in Whiteport he used to work at”, Goro responds. “Maybe you could ask someone there?”
-o	“That’s a good suggestion.”
--	Besides the awkward caressing and manic laughter of Wilfred everything worked out great. 
--	“I will rule this land for eternity”
--	Suki: “So, about clearing our names…” 
--	“Yes, of course. I am an honourable man of my word, so your names will be cleared. You should speak to Faron, he will handle the rest.
--	The group meets up with Faron who gives all three of them a letter with a pardon of the lord, and also gives the tip to stay near Whiteport for a week or so untill word spreads around. And maybe to avoid brotherleigh for the time being. 
--	With their names finally cleared they could enjoy a week’s rest in Whiteport.
--	To finish the day off, they returned to Joan. She was very grateful and asked what she could give them in return.
--	After some back and forth she agreed to give Snass another rare Ayleid artifact. A piece of magical tableware that would change after every use of a spell. From dish to cup to fork etcetera. It gave Snass’ spells a bit of extra oomph.
--	The others didn’t really have any special things in mind, so she gave the three 20 platinum each.
--	She also helped goro to get a good rubbing on his sword. Goro rubbed his sword real good on the medium Welkyndstone they carried. It let off shiny particles which attached itself to his rapier. The stone’s glow was transferred to Goro’s rapier, also enchanting it with slight magical powers.
--	She prepared a warm dinner fort the heroes. They celebrated a succesful adventure coming to a close.
- 
+“Here you go. Bring this to Wilfred., but come back afterwards. We still have to discuss a reward. I have to repay you for bringing me such a rare artifact.
+
+## The Great Switcharoo
+The group went to Manderly’s palace and met him there in the great hall.  
+“You’re back. I hope you have good news.”  
+Goro stepped forward. “We have good news and bad news. What do you want to hear first.”  
+“Just give it to me straight.”  
+Suki suddenly blurts out, “Laban is dead, and we have the Great Welkyndstone.”  
+Wilfred looks up. “You actually have it!? Show me!”
+
+Suki gets it out of her bag and places it on the table in front of him. Wilfred almost has an orgasm while he tenderly caresses it. He says he can "feel it's power" and laughs like a proper maniac. This goes on for an uncomfortable amount of time.  
+“But how will I use it without the help of Laban?” Wilfred ponders worriedly.  
+Laban mentioned an Ayleid museum in Whiteport he used to work at”, Goro answers. “Maybe you could ask someone there?”
+“That’s actually a good suggestion...”
+
+Besides the awkward caressing and manic laughter of Wilfred everything worked out great. 
+“I will rule this land for eternity” he exclaims a bit too menacingly. 
+
+“So, about clearing our names.” Suki says before immediately getting interrupted.  
+“Yes, of course. I do like to believe I am an honorable man of my word, so your names will be cleared. You should speak to Faron, he will handle the rest."
+
+The group does exactly that. Faron gives the three wanted ones a letter with the formal pardon of the lord. As a tip he mentions stay near Whiteport for a week or so until word had time to spread around. And maybe to avoid Brotherleigh for the time being.  
+With their names finally cleared they could enjoy a at least a week of rest in Whiteport.
+
+It's getting late, so they quickly returned to Joan. She was incredibly grateful and asked what she could give them in return. After some back and forth she agreed to give Snass a rare Ayleid artifact. A piece of magical tableware that would change it's appearance after every use of a spell, from a dish to a cup to a fork, only time will tell what more. It powered up Snass’ spells to give them a bit of extra 'oomph'.  
+The others didn’t really have any special things in mind, so she gave the three 20 platinum each.  
+She also helped Goro to get a good rubbing on his sword, sadly not in the figurative sense. Goro rubbed his sword on the grey medium-sized Welkyndstone they carried. It let off shiny particles which attached itself to his rapier. The stone lost it's glow, but it had now manifested itself onto Goro’s rapier. Goro was now the proud owner of a glowing sword, which was also enchanted with a slight magical power. 
+
+She prepared a warm dinner for the heroes. They celebrated a successful adventure coming to a close with a new friend, and looked forward to at least a week of doing whatever they liked.
