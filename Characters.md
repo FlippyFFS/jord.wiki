@@ -19,7 +19,7 @@ The Manderly Household is the governing body of the Headlands. They are located 
      * _{Sir Reynald de Chauteur}, Death by beheading for high treason_
     * Marco and Palu, two of his soldiers
    * _{Sir Rodrik}, former knight, killed by party_
-    * Unnamed Warlock lover of Rodrick who disappeared into the ground
+    * Unnamed Warlock lover of Rodrik who disappeared into the ground
   * Sir Goro Marmidas, a halfling
   * Sir Suki Sagelock, a wood elf
   * Sir Snass Coppersnout, a kobold
