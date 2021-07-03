@@ -61,7 +61,7 @@ Group of kobolds who believe a long-lost dragon named 'Aes' to be their deity.
 # Greygallows
 ### House Letma
 
-_**{Hannah} Letma**, Lady of Castle Letma. Killed by the party on Asulam_
+_**{Hannah Letma}**, Lady of Castle Letma. Killed by the party on Asulam_
 * Her daughter, Heloise Letma, acting Lady of Castle Letma
 
 ### The Cult of Straus
