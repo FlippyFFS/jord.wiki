@@ -495,7 +495,7 @@ This strategy proved successful when Snass whom could neither see nor sense it, 
 Out in the fresh air it was already dark. They had managed to successfully (for the most part, RIP Laban) complete their mission, delving deep into ancient dungeons and retrieving a rare and valuable artifact. But what they didn't expect was that the most difficult part was now to come. They had to decide what to do with the stone. Enzo wants and needs to bring it to John. Snass, fearing for his clan, wants to bring it back to Wilfred and clear their names. All agree that Wilfred is shady and not to be trusted. The discourse went on for a long time, many ideas and suggestions were shared, but they couldn't agree on anything. While the two argued, Goro decided to set up camp. They were not going anywhere any time soon, and it had been a long day.
 
 # Session 19
-## The Knight Who's Wife Doesn't Love Him Anymore
+## The Knight Whose Wife Doesn't Love Him Anymore
 
 The day starts with some more squabble about what to do with the great Welkyndstone. With no agreement in sight the group takes a short break. Suki had been up earlier to do some secret shrooms, and then tries to read about Snass' dragon while Goro and Enzo played cards. After that the squabbling continued for a bit.  
 Eventually Goro suggested to go meet John first. Find out what he's like and what he has to offer. If they don't like him they can still go back to Wilfred. The group finally agreed on the plan and were off to Whiteport.
@@ -564,3 +564,46 @@ The others didn’t really have any special things in mind, so she gave the thre
 She also helped Goro to get a good rubbing on his sword, sadly not in the figurative sense. Goro rubbed his sword on the grey medium-sized Welkyndstone they carried. It let off shiny particles which attached itself to his rapier. The stone lost it's glow, but it had now manifested itself onto Goro’s rapier. Goro was now the proud owner of a glowing sword, which was also enchanted with a slight magical power. 
 
 She prepared a warm dinner for the heroes. They celebrated a successful adventure coming to a close with a new friend, and looked forward to at least a week of doing whatever they liked.
+
+# Session 20
+## The Potions Are On Me
+It's been about two and a half weeks since the group heard that they were to lay low for a while in Whiteport. The four gathered in a local tavern to chat about their vacation, what they've all been up to.  
+
+Suki took up a job for a short while at the BerenJaeger for some quick coin, and spent the rest of the time carousing with Enzeom among the upper classes.  
+Goro was cornered by Suki and Snass about him seemingly wandering off to some shady neighborhoods. Goro explained somewhat annoyed that he was just getting to know the city, helping around, and doing some 'diplomacy related work' to earn coin like messaging Lord Pilkington and meeting with other diplomatic types. Very vague things told very convincingly, so nobody questioned it any further. Goro also showed off his new studded leather armor, after which Snass took over to tell about his new armor as well. His story shortly got interrupted by awkward silence when an old familiar joined their table. Will the rollchairless rollchairguy had appeared before them.  
+Will quickly discovered that the guy who still owed him a new rollchair wouldn't be able to do that anymore, then he got back to business. He asked when the last time was that the group took 'the' potion. Everyone simultaneously started mumbling about it being a while ago, followed by subtly refusing the drink because they deem it unnecessary.
+
+"I see how it is." Will sighed. He grabbed a device from his bag that nobody had seen before. It looked like a tube with a glass surface at one end of it. He called it a 'flashlight'. He tried shining it in everybody's faces. Goro and Suki looked right into it, while Enzo managed to look away. Snass is blindfolded of course, so he didn't care. As soon as the light hit Goro and Suki's retinas they changed their minds about wanting the potion, and without further hesitation took a swig.  
+"It's gonna be difficult for a man like me to persuade the other two to take the potion, so I'll leave it up to you." Will said, giving the two woke ones a bottle. 
+
+Asking nicely plainly did not work, so they both resorted to try and sneak the fluid into their respective throats. To no-ones surprise this also did not go well. Goro was already getting fed up with Snass wanting to "save it for later" that he tried to outright force it on him by grappling him, but he wan't able to get a hold of the slippery Kobold.  
+Suki meanwhile lassoed Enzo in the middle of the tavern and with the help of the bartender tied him up real good.
+Snass however was done with Goro fondling him and made a run for it. Goro chased him into the streets.   
+Suki actually succeeded in forcing Enzo to drink the potion, but in a last effort retaliation he cast a spell to make his skin burst into flames. It destroyed the ropes around him, but also damaged him and everyone else in the tavern. 
+ 
+
+
+
+•	A slight bar brawl ensues, with failed grapples and lassoing action. A tied up Enzo has the potion forced down his throat by Will, Suki and the bartender.
+•	Meanwhile Snass is running away. Suki and Goro run after him, but Goro is blinded by a spell in the proces.
+•	Enzo, in the last moment of brainwashedness heats up and burns everyone in the  tavern. Now alone and surrounded by an angry mob ragequits and returns into his bottle.
+•	Suki entraps a far away Snass in vines. Goro uses this time to catch up running over rooftops. When he's close enough to Snass he makes a jump for it with the open potion in hand. Hoping he'd stab his mouth with the bottle. Sadly Goro misses his jump and lands next to him.
+•	Snass summons some protective spirits around him and continues fleeing for an annoying amount of time. Goro is the only time who chases after Snass, and it goes on for many many streets until he finally downed him with a good bolt. Suki finds them after a while. Enzo stayed back with Will to check if there were any casualties.
+•	Eventually Will also catches up and explains that he came to ask for our help. To finish this thing. To destroy the book once and for all. The adventurers are apperently the only one capable of doing it. Also he came to administer the potion because they discovered that the brainwash effect slowly comes back.
+•	They go into their rooms. Suki collects the arrows and bolts out of Snass' butt and unties him. Will again explains the plan to Snass.
+•	The next morning Will wakes them up and instructs them to grab eachothers hands in a circle. He falls backwards and pulls the rest with him. Everyone falls through the floor and finds themselves standing in a vast empty area. The sky is black, and the lands are going on forever. "Welcome to the transportplane". Snass tries to feel around, the ground feels very dense.
+•	Will walks into a random direction he finds correct. The rest follows closely.
+•	Goro asks again why were specifically were chosen. Will answers that he hoped that we were motivated enough. Letma could also do this with her small army of soldiers. But we shouldn't underestimate our own power.
+•	After a while they traverse a more hilly part of the void, and after about 10 minutes leave it again. Snass smartly notices that these hills probably represent the grey mountains. This void is a smaller version of the real world. Goro did not expect the kobold to say something so smart. Will confirms this. 
+•	After some more walking Will says that this is 'about right'. They do the handholding trick again and wake up very close to Castle Letma.
+•	A soldier near the castle asks them to take the potion again. Letma is glad to see them again. Everyone rests for the rest of the day. A discussion happened in a bathroom.
+•	The next day they go to the chamber where the book is stored. The book is stored in a large room, the floor is filled with spikes and any monster that the book spawns instantly die a spiky death.
+•	Letma explains that to destroy the book they need the necklace of Ansis Pare.
+•	He is currently in a place called Paradise, a world he created. Letma has been trying to create a portal to that place for weeks. But there is one material that she's been missing. Yesterday she sent two of her soldiers to get this mineral 'arschmidite'. It's rare and it's pretty useful. There is a mineral collector nearby where she sent the soldiers. they shouldve come back by now but they havent. A couple things coudlve happenend, they couldve been compromised, turned against us. She could sent regular soldiers, but hey were the best. She doesnt want to risk any more soldiers.
+•	I only have 35 soldiers, and most of them are guarding the book or patrolling. We're not a big house.
+•	But how are we gonna use the pendant against the book, Snass asks.
+•	Letma will use an incantation with the help of the necklace. The two items are linked.
+•	The mineral collector is about 10 miles east from here, Ilde. The idea is, if you can find out what happened to the soldiers, and find the minerals, then we can start an assault on Ansis Pare and end this.
+•	But we don't know what to expect everyone says. Will he not use his world against us.
+•	It's just a land, Letma says. He's not a god. And we have no choice.
+•	The guy is so full of himself, he's filled with hubris. He will never suspect us reaching his world.
