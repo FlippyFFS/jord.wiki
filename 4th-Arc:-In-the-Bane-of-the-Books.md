@@ -566,7 +566,7 @@ She also helped Goro to get a good rubbing on his sword, sadly not in the figura
 She prepared a warm dinner for the heroes. They celebrated a successful adventure coming to a close with a new friend, and looked forward to at least a week of doing whatever they liked.
 
 # Session 20
-## The Potions Are On Me
+## Next Round of Potions Is On Me
 It's been about two and a half weeks since the group heard that they were to lay low for a while in Whiteport. The four gathered in a local tavern to chat about their vacation, what they've all been up to.  
 
 Suki took up a job for a short while at the BerenJaeger for some quick coin, and spent the rest of the time carousing with Enzeom among the upper classes.  
@@ -591,13 +591,23 @@ Goro chased after Snass, he knew these streets. He learned his way during his do
 Goro sat on the knocked out body, waiting until someone caught up with him.  
 After about half an hour Suki and Will found the runners. Will didn't wait any longer to pour a couple of gallons of potion into Snass' face. The little guy seemed to need a lot of it. 
 
-The entire day was spent running around like a bunch of maniacs, causing havoc in the streets. There was nothing else to do then to go to an inn. There Will finally explained the reason he came to them. Him and Heloise needed their help to finish what was started. They discovered the hypnotizing effects of the book could return to someone, no matter the time or distance. It needed to be destroyed for good. There was no one else more suitable then them. They go into their rooms. Suki unties Snass and collects her arrows out of his lizard butt. 
+The entire day was spent running around like a bunch of maniacs, causing havoc in the streets. There was nothing else to do then to go to an inn. There Will finally explained the reason he came to them. Him and Heloise needed their help to finish what was started. They discovered that the hypnotizing effects of the book could return to someone, no matter the time or distance, even after taking the potion. It needed to be destroyed for good. There was no one else more suitable then them.  
+They go into their rooms. Suki unties Snass and collects her arrows out of his lizard butt. 
 
-## Who needs wheels when you've got interdimensional roads
+## Dimensional Fast Travel
+The following morning the group is awoken by Will. After everyone rubs the sleep out of their eyes and readies themselves Will instructs to all grab each others hand in a circle. A couple of awkward glances are traded, but the group complies.  
+"Hold on" is the only thing Will said before falling over backwards stiff as a board. His body meets the tavern floor, but doesn't ever hit it. Instead his body phases through, entering a different place and pulling everyone down with him. His momentum from falling follows through and pushes him upright again. Like the hand of a clock he makes a perfect half-circle motion. The group, despite being caught off guard, lands on their feet as well.
 
-•	The next morning Will wakes them up and instructs them to grab eachothers hands in a circle. He falls backwards and pulls the rest with him. Everyone falls through the floor and finds themselves standing in a vast empty area. The sky is black, and the lands are going on forever. "Welcome to the transportplane". Snass tries to feel around, the ground feels very dense.
-•	Will walks into a random direction he finds correct. The rest follows closely.
-•	Goro asks again why were specifically were chosen. Will answers that he hoped that we were motivated enough. Letma could also do this with her small army of soldiers. But we shouldn't underestimate our own power.
+They find themselves in a vast and empty world. The sky is pitch black. The land they stand on seemingly goes on forever behind the horizon into that darkness.  
+"Welcome to the transportplane" Will says.  
+Snass tries to make sense of this new world. All he can find out is that the ground beneath him feels oddly dense. Much denser than normal.  
+Will looks around for a bit, he decides that "that way" is the correct way.  
+"Let's go. You don't want to get lost here."  
+Everyone follows closely.  
+Goro asks again why they specifically were chosen. Will answers that he hoped that we were motivated enough. Letma could probably do this with her small army of soldiers. But more importantly that the adventurers should not underestimate their own power.
+
+They walk for about an hour. The flat vastness is becoming less flat the further they travel. Hills start forming, large and dense hills with about a 45% incline. Going up and down these hills becomes pretty tiresome. 
+
 •	After a while they traverse a more hilly part of the void, and after about 10 minutes leave it again. Snass smartly notices that these hills probably represent the grey mountains. This void is a smaller version of the real world. Goro did not expect the kobold to say something so smart. Will confirms this. 
 •	After some more walking Will says that this is 'about right'. They do the handholding trick again and wake up very close to Castle Letma.
 •	A soldier near the castle asks them to take the potion again. Letma is glad to see them again. Everyone rests for the rest of the day. A discussion happened in a bathroom.
