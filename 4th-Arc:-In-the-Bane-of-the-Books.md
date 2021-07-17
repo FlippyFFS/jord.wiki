@@ -177,7 +177,7 @@ Suki had brewed the potion with ease and gently poured it into Snass and Goro's 
 Shortly after Snass woke up. He was his old regular self again. He was pretty sad and confused about his bag being blown to bits. That's were Enzo introduced himself to him. Snass and Suki collected all the blown away belongings and put it on a large pile for now. They tried to figure out a way to replace the shredded backpack.  
 Suddenly Goro too got up. He was not happy to see Enzo.
 "Who are you?" "Where did you come from?" "Why are you still here?" None of the questions Goro asked got a satisfactory response, which only frustrated him more. Enzo was the type who liked to keep his personal affairs shrouded in mystery. Kinda like another someone they used to know.  
-What was clear was that Enzo was some kind of mythical being with a pretty face that could go into bottles like a genie. His motivations are not quite clear, but he states that he has the same goals as the adventurers. Taking down Ansis Pare. He hid inside the orc hideout to try and intercept the Mysterium, that's when he inadvertently joined the group.
+What was clear was that Enzo was some kind of mythical being with a pretty face that could go into bottles like a genie. His motivations are not quite clear, but he states that he has the same goals as the adventurers. Taking down Ancis Parre. He hid inside the orc hideout to try and intercept the Mysterium, that's when he inadvertently joined the group.
 
 Goro had so much more questions. Can he go into any bottle? Does it need to be filled with water? What happens to his mass? How aware of his surroundings is he? What happens if you drink him. Furthermore, Enzo is a very confident person, but in the eyes of the halfling this looked more like arrogance. This only set Goro off more.  
 Goro did not trust him, even though the others did. And his first impressions were not exactly positive. He could not be bothered to even try and remember Enzo's name, so 'Bottleboy' is what he was calling him. Snass seemed to like it, Enzo not so much.  
@@ -472,7 +472,7 @@ Enzo grabbed it. Snass felt that with this stone they could enchant any bladed w
 The thing she told me today, which I didn't want to mention in front of Laban, is that she really wants me to deliver this stone to John. The other thing that I have to stay with you wasn't a lie. I need to do this, bring the stone to John and focus on the quest on which I met you guys. I need to find Straus' necklace.  
 Goro interrupted, "Wait, gods wear necklaces?"
 "Apparently Straus does," replies Enzo, "but I still don't know where it is. Maybe in some dungeon or in someone's castle.."  
-Goro suddenly has a brainwave. "I have met Ansis Pare once, I remember him wearing a necklace with an amulet on it which bore Straus' symbol."  
+Goro suddenly has a brainwave. "I have met Ancis Parre once, I remember him wearing a necklace with an amulet on it which bore Straus' symbol."  
 "So if we find him we find the necklace," Enzo confirmed. "Back in the castle I didn't really speak nicely about you guys, but the reason was that I needed to use my nobility in a useful manner. We can tell Wilfred that the stone wasn't here, and then deliver it to John. Wilfred will believe me."
 "Or we give him a fake stone."
 "That's an excellent idea!"
@@ -568,13 +568,12 @@ She prepared a warm dinner for the heroes. They celebrated a successful adventur
 # Session 20
 ## Next Round of Potions Is On Me
 It's been about two and a half weeks since the group heard that they were to lay low for a while in Whiteport. The four gathered in a local tavern to chat about their vacation, what they've all been up to.  
-
 Suki took up a job for a short while at the BerenJaeger for some quick coin, and spent the rest of the time carousing with Enzeom among the upper classes.  
 Goro was cornered by Suki and Snass about him seemingly wandering off to some shady neighborhoods. Goro explained somewhat annoyed that he was just getting to know the city, helping around, and doing some 'diplomacy related work' to earn coin like messaging Lord Pilkington and meeting with other diplomatic types. Very vague things told very convincingly, so nobody questioned it any further. Goro also showed off his new studded leather armor, after which Snass took over to tell about his new armor as well. His story shortly got interrupted by awkward silence when an old familiar joined their table. Will the rollchairless rollchairguy had appeared before them.  
 Will quickly discovered that the guy who still owed him a new rollchair wouldn't be able to do that anymore, then he got back to business. He asked when the last time was that the group took 'the' potion. Everyone simultaneously started mumbling about it being a while ago, followed by subtly refusing the drink because they deem it unnecessary.
 
 "I see how it is." Will sighed. He grabbed a device from his bag that nobody had seen before. It looked like a tube with a glass surface at one end of it. He called it a 'flashlight'. He tried shining it in everybody's faces. Goro and Suki looked right into it, while Enzo managed to look away. Snass is blindfolded of course, so he didn't care. As soon as the light hit Goro and Suki's retinas they changed their minds about wanting the potion, and without further hesitation took a swig.  
-"It's gonna be difficult for a man like me to persuade the other two to take the potion, so I'll leave it up to you." Will said, giving the two woke ones a bottle. 
+"It's gonna be difficult for a man like me to persuade the other two to take the potion, so I'll leave it up to you." Will said, giving the most woke of the group a bottle each. 
 
 Asking nicely plainly did not work, so they both resorted to try and sneak the fluid into their respective throats. To no-ones surprise this also did not go well. Goro was already getting fed up with Snass wanting to "save it for later" that he tried to outright force it on him by grappling him, but he wan't able to get a hold of the slippery Kobold.  
 Suki meanwhile lassoed Enzo in the middle of the tavern and with the help of the bartender tied him up real good.
@@ -604,20 +603,26 @@ Snass tries to make sense of this new world. All he can find out is that the gro
 Will looks around for a bit, he decides that "that way" is the correct way.  
 "Let's go. You don't want to get lost here."  
 Everyone follows closely.  
-Goro asks again why they specifically were chosen. Will answers that he hoped that we were motivated enough. Letma could probably do this with her small army of soldiers. But more importantly that the adventurers should not underestimate their own power.
+Goro tries to rationalize that they didn't just enter a weird pocket dimension by falling through the floor. Of all the weird things they've seen this is probably the weirdest. His companions didn't really mind. This is probably very normal to Suki anyways. Goro tried to understand it, but couldn't. Instead he forced himself to just accept the nature of his reality and the weirdness that he will meet in the future. This will be the last time his adventures give him an existential crisis.  
 
-They walk for about an hour. The flat vastness is becoming less flat the further they travel. Hills start forming, large and dense hills with about a 45% incline. Going up and down these hills becomes pretty tiresome. 
+Goro calmed down and asked Will again why they specifically were chosen. Will answers that he hoped that we were motivated enough. Letma could probably do this with her small army of soldiers. But more importantly that the adventurers should not underestimate their own power.  
+They walk for about an hour. The flat vastness is becoming less flat the further they travel. Hills start forming, large and dense hills with about a 45% incline. Going up and down these hills becomes pretty tiresome. It isn't until someone mentions that they could weave through the hills that things become a bit easier. After about half an hour slithering through this weird landscape they leave the hills behind. Nothing else but the horizon again, although the texture of the flat ground seems a little bit bumpy.
 
-•	After a while they traverse a more hilly part of the void, and after about 10 minutes leave it again. Snass smartly notices that these hills probably represent the grey mountains. This void is a smaller version of the real world. Goro did not expect the kobold to say something so smart. Will confirms this. 
-•	After some more walking Will says that this is 'about right'. They do the handholding trick again and wake up very close to Castle Letma.
-•	A soldier near the castle asks them to take the potion again. Letma is glad to see them again. Everyone rests for the rest of the day. A discussion happened in a bathroom.
-•	The next day they go to the chamber where the book is stored. The book is stored in a large room, the floor is filled with spikes and any monster that the book spawns instantly die a spiky death.
-•	Letma explains that to destroy the book they need the necklace of Ansis Pare.
-•	He is currently in a place called Paradise, a world he created. Letma has been trying to create a portal to that place for weeks. But there is one material that she's been missing. Yesterday she sent two of her soldiers to get this mineral 'arschmidite'. It's rare and it's pretty useful. There is a mineral collector nearby where she sent the soldiers. they shouldve come back by now but they havent. A couple things coudlve happenend, they couldve been compromised, turned against us. She could sent regular soldiers, but hey were the best. She doesnt want to risk any more soldiers.
-•	I only have 35 soldiers, and most of them are guarding the book or patrolling. We're not a big house.
-•	But how are we gonna use the pendant against the book, Snass asks.
-•	Letma will use an incantation with the help of the necklace. The two items are linked.
-•	The mineral collector is about 10 miles east from here, Ilde. The idea is, if you can find out what happened to the soldiers, and find the minerals, then we can start an assault on Ansis Pare and end this.
-•	But we don't know what to expect everyone says. Will he not use his world against us.
-•	It's just a land, Letma says. He's not a god. And we have no choice.
-•	The guy is so full of himself, he's filled with hubris. He will never suspect us reaching his world.
+"Hey I noticed something," Snass suddenly remarks. "This world is like a smaller version of the real world. Those big hills we just passed were the grey mountains, so that means that we're now in the Greygallows. Will silently nods his head. Goro can't believe that just came out of Snass' mouth.  
+"That's the smartest thing I've ever heard you say."  
+"Thanks?" Snass answers.
+
+The walking continue for almost another hour. Everyone feels very tired, as if they've been walking for much more than they did.  
+"This is about right." Will says.  
+They do the hand holding trick again and swing back into their own reality very close to castle Letma. A soldier near the castle approaches and asks them all to take the potion again. They enter the castle, Heloise is glad to see them again. Everyone gets to rest up for the day. Also a weird discussion happened in the bathroom. Enzo took a bath, Snass walked in to talk about whatever. Goro came in to take a leak. And Suki came in looking for shrooms.
+
+The next day they got to see the chamber where the book is being quarantined. The book is stored in a large room where it dangled from a rope in the exact center. The floor is covered with sharp, deadly spikes. Any creature that the book spawns instantly die a spiky death.  
+
+"There is only one way to destroy the Mysterium." Heloise explains. "To do that you'll need the necklace worn by Ancis Parre. He currently resides in a place called Paradise, a world which he himself created. For weeks I've been meticulously trying to create a portal that can take us there, but to no avail. I realized that I'm missing one crucial piece to the puzzle. One kind of material that will make this work. A mineral called Arschmidite. There is a mineral collector not far from here. I sent two soldiers there yesterday. They should've come back by now, but they haven't. I'm worried something has gone wrong, they could be compromised, or even worse turned against us. I could send more soldiers, but... those two were the best we had to be honest. We're not a big house, I've only got 35 soldiers. I can't risk losing more of them."  
+
+"But how is the pendant gonna help to fight the book?" asked Snass.  
+"With the necklace I'll be able to cast a powerful incantation. It will only work with the necklace because the Mysterium and it are linked through Straus."  
+"So you want us to get the mineral back?"  
+"Yes! The mineral collector Ilde lives about 10 miles east from here. Find the mineral and find out what happened to my soldiers. Please return them safely if you can. Then we can start an assault on Ansis Parre and end this."  
+"Is it even possible to do that? We don't know what to expect in Paradise, won't he use his world against us?" Snass remarks.  
+"It's just a land" Letma says confidently. "He's not a god. He's just a guy who's too full of himself, corrupted by his own hubris. He will never suspect us reaching his world. And either way we have no choice."
