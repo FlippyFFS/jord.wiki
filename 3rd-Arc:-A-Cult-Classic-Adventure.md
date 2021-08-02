@@ -1,6 +1,6 @@
 # Session 7
 ## Lockdown
-The adventurers stared at the swaying boulderous body for a minute, but it felt like a month. The old man in the rollchair turned to face them.  
+The adventurers stared at the swaying boulderous body for a minute, but it felt like a month. The old, black man in the rollchair turned to face them.  
 "What happened!?" Goro yelled.   
 "I killed him. Hung him up myself."  
 The group stared dumbfounded at the rollchair-bound senior.   
@@ -25,7 +25,7 @@ They went to check up on Cefrey to see if there's any news. They found her doing
 Suki and Goro approached the commander. She told them that Wilfred would be arriving in a couple of hours and that he wished to speak to us. Also Sir Reynald de Chauteur and Lord Pipar would be executed later today. Cefrey kept glancing at Suki while she spoke. It seemed like she got a bit blush while doing so, but it was difficult to tell.  
 When asked about the man in the rollchair Cefrey replied that he was not a suspect and that he was probably just an old and confused man. Also they kinda lost him, he just kinda disappeared. Her verdict is not to worry about him. As they left the tent Suki turned back to look one more time.
 
-## Making it official
+## Letma Get This Straight
 Regardless of what Cefrey said, their focus was on finding Will. But first they were to meet with the new Lord. So the heroes just fucked about for a couple of hours. Eventually they saw Wilfred arrive, he immediately went inside the castle. The group were not allowed in, so they fucked about some more.  
 Eventually their presence was requested. They entered the the castle and met Wilfred in a great hall. After a very awkward couple of silent seconds Suki finally shared her condolences. Wilfred wanted to avenge his father, to bring justice to his murderers. He heard of this man in a rollchair, the group were free to pursue him. He also advised them to get better outfits. No one would take them seriously as knights when they barely looked like common footsoldiers. There was a man in Whiteport who could craft them a coat of arms. Wearing that would make them look at least a bit more authoritarian.  
 Lastly the group showed the signet ring to Wilfred. His father and his commandress knew nothing about it, but Wilfred instantly recognized it as the crest of House Letma. Apparently the lady of Castle Letma, Hannah, has been missing for some time, and her daughter Heloise had taken over. Castle Letma can be found in the east of the Greygallows, so that's another possible destination for the group.
@@ -136,7 +136,7 @@ Suki quickly added to that, "And could we also get refunds because we only staye
 The group quickly packed their stuff and left the building. Even the power of sassiness could aid them against this foe.
 The outside was still pitchblack and cold, within minutes they were drenched. Quickly they found the driest possible place in the nearby forest and tried to get through this godforsaken night in peace.  
 The group woke up to more rain. Suki did the usual and scavenged the forest for something edible. On her hunt for berries an old man approached her. Like her he was also looking to find some breakfast. He asked if perhaps she was one of the people who got kicked out of the inn last night. The innkeep had been blabbering about it all morning to everyone she knew.  
-Suki sheepishly confirmed this, but the old man wasn't one to judge. He figured she and her companions were probably travelling and needed to get to ferrytown. Old man river offered his boatingservices to the troubled adventurers as he knew most other ferries wouldn't dare cross during this storm, but he was confident in his experiences. He told Suki where to find him and went back is own way.
+Suki sheepishly confirmed this, but the old man wasn't one to judge. He figured she and her companions were probably travelling and needed to get to Ferrytown. Old man river offered his boatingservices to the troubled adventurers as he knew most other ferries wouldn't dare cross during this storm, but he was confident in his experiences. He told Suki where to find him and went back is own way.
 
 Suki rejoined the group and they discussed their next steps while they ate. There was lot's of back and forth, but they concluded that the old man was their only realistic option. The storm could still go on for days, and there were still some bad folk hunting for them mind you. Taking a different route would add weeks if not months to their journey.  
 Snass however was fine with whatever other plan, the little Kobold was still terrified of open waters. Goro had a little heart-to-heart with him to calm his nerves. Goro promised Snass they would do everything necessary to keep him safe on the trip, keep close to eachother, keep each other tethered with rope. The boat would probably have some cabin to stay dry. Afterward he would be rewarded with any food he wanted.
