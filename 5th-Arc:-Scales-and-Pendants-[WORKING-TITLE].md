@@ -59,3 +59,6 @@ The next day they got to see the chamber where the book is being quarantined. Th
 "Yes! The mineral collector Ilde lives about 10 miles east from here. Find the mineral and find out what happened to my soldiers. Please return them safely if you can. Then we can start an assault on Ansis Parre and end this."  
 "Is it even possible to do that? We don't know what to expect in Paradise, won't he use his world against us?" Snass remarks.  
 "It's just a land" Letma says confidently. "He's not a god. He's just a guy who's too full of himself, corrupted by his own hubris. He will never suspect us reaching his world. And either way we have no choice."
+
+# Session 21
+## 
