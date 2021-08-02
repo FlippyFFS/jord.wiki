@@ -61,4 +61,30 @@ The next day they got to see the chamber where the book is being quarantined. Th
 "It's just a land" Letma says confidently. "He's not a god. He's just a guy who's too full of himself, corrupted by his own hubris. He will never suspect us reaching his world. And either way we have no choice."
 
 # Session 21
-## 
+## The Finest Minerals Are Found Deep
+•	Ask letma how much we need. As much as Ilde is willing to give she says.
+•	After walking 3 hours they find a small wooden cabin on a hill
+•	Enzo klopt op de deur en doet 2 stappen naar achter. Langzaam komen voetstappen van binnen dichterbij
+•	"I'm sorry dear, it's taking me a long time to get to the door these days' roept iemand voordat de deur open gaat. Een kleine oude dwergbabushka doet open.
+•	Good day, we came to find some material for letma
+•	A couple of days ago two soldiers came already
+•	They are missing
+•	That's terrible
+•	Ilde tells that she doesn't know where they went, they didn't say anything except explain Letma's plan. She does mention that travelers have been lately missing south of here. She even found a humanoid corpse that looked like it was devoid of any fluids. Dead and dry, but not decomposing.
+•	Snass asks about dragons of course, she knows some stories but nothing about the golden starkdragon. She explains that they all migrated to another plane of existence a long time ago.
+•	They track the footsteps down south and eventually find a dried up corpse which they find out is one of letma's soldiers. Goro tries to find the mineral on him, but finds nothing but a single silver piece.
+•	Enzo tries to moisten the corpse up in the hope that he maybe came back alive, but nothing happened surprisingly.
+•	They do finds other marks as if something had been weggesleept. It went east, so they tracked it.
+•	After 5 minutes they tracer end at a caveentrence. Snass tries to sence anybody inside, but finds nothing.
+•	The small entrance of the cave leads directly to a 70 feat drop. They figured that one out by throwing a glowing rock down and counting how long it takes to hear the bottom. They discuss ways to get down. A floating disc or pool of water at the bottom are not feasable, so they use good old rope to get down. They continue tracking the body, but soon find a big shiny slippery snakelike monster. 
+•	Snass and Goro engage with long ranged attacks, it doesn't react much and keeps slithering forward. It manages to grab Enzo with its 4 face tentacles. Enzo tries to get off, but is still held with one of the tentacles. Goro quickly cuts the tentacles loose and with a swift move pierced it through its brain killing it instantly. They continue through the cave, leading into a circular room where the floor was absolutely filled with dried up corpses. The four of them looked around for the missing soldier.
+•	From all corpses in the room they loot 500 copper, 800 silver, 1400 gold and 70 platinum. One of the corpses also carried a bag containing 13 gemstones which Snass identified as Zircon. The only corpse which wasn't dried up was a female wearing a weird wizardhat. Snass grabs it, transforming the corpse into the same dried up husk that filled the room. Snass puts the hat on while looking at Enzo, and instantly Snass' body transforms into Enzo. What they found was in fact a hat of disguise, letting anyone transform their body without any knowledge of spells. 
+The dead lady was also wearing a weird looking double blokfluit. Snass gives it to Suki. When she played it it made Snass yelp out in fear. Goro managed to control the fear, but he felt it's effects. This was an instrument known as Pipes of haunting. 
+•	Lastly they found their soldier, and on him found a little bag with stones. They realised that they didn't know what Arschmidite looked like, but they presumed that this was what they looked for. 
+•	There was another room leading deeper into the cave where three more leeches entered battle. The heroes slowly retreated back while attacking the slithering bloodsuckers. It took some time, but one by one they fell down. A quick look into the deeper going tunnel led them back close to the rope. They climbed up, recovered the climbing gear, and continued towards castle Letma.
+
+## Storm the Castle
+•	On their way there the wind started picking up. Near the castle they saw a hurricane for right above the dungeon where the book is held. The castle was in chaos, everywhere there were cultists, clannfeirs and those other little things fighting soldiers. The heroes moved quickly to the dungeon. In front of its entrance they find three cultists and three clanfeirs guarding it. A big fight ensues.
+•	In addition to the fierce opposition the cultists spawn two more spiritual weapons, a sword and a morningstar. They slowsly move towards the crew while the clanfeirs charge head first into the heroes. Goro tries to shoot them down, but the harsh winds send his bolts astray. He gets ganged up by two clannfears and bites the dust. 
+Snass on the other hand took a swig of a giantsstrength potion and charged towards the remaining clannfeir. They headbutt eachother, coming to a stillstand. Snass manages to wrestle him down and inbetween chokeslams heals Goro up. Goro now surrounded by two clannfeirs and a sword can do nothing but to dodge like his life depends on it, with no opportunity to fight back. Enzo and Snass fight off the clannfeirs, also the ones attacking Goro.
+•	There is still a floating sword following him, and Goro can't seem to get away from him. Eventually the guards retreat into the dungeon, making the spiritual weapons finally disappear. Not to long after they return with their leader on the helm. Ansis Pare. Enzo and Snass immediately 
