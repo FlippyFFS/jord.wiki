@@ -1,0 +1,24 @@
+# The Cave and the Lion
+The adventurers followed the path north, but their troubles were far from over. A distant barking came closer and closer, until it was inescapable. Two bandits with bloodthirsty bloodhounds followed the party into the northern hills where battle ensued. The bandits were taken care of without much hassle, but one unlucky Kobold must have been smelling like a fresh steak off the grill because this little guy was irresistible to the two hounds. They were fought off, but Snass was certainly holding on for dear life in his unconsciousness.
+
+The Elf and the Halfling brought him to shelter in a nearby cave to keep him dry and warm while he recovered. While there, one unexpected peculiar thing happened. A Polar Lion appeared right before the entrance of the cave, a majestic creature that quite frankly was far away from his natural habitat and seemingly had a limp. Although it didn’t seem aggressive, the two remaining conscious adventurers weren’t sure if they could pet it. 
+So instead the Halfling used the shadow from the campfire to make himself seem bigger and started hammering a rock like a maniac. The Polar Lion wasn’t very impressed and decided to leave them alone, it was probably too embarrassed to be seen with them.
+
+While resting, the group got to know each other a bit more. Suki was travelling alone after leaving her family, and the Halfling finally gave his name. [Goro Marmidas](https://github.com/LMiljak/jord/wiki/Goro-Marmidas) the Halfling was travelling to do business for duke Pilkington, keeping up relations for the kingdom.  
+When Snass returned to reality he shared that he was looking for a dragon that used to protect his family in previous generations, which for some reason disappeared. Snass also showed the ability to heal his wounds, but strangely never tried to heal the blindness he was born with.
+Suddenly everyone realized that they have been starved of food for the past two days and dug into their rations. After barricading the cave they all took a well-deserved rest.
+
+# The River and the Ruins
+The night was uneventful, the following morning the group set out towards the east and continued along until they were obstructed by a river. Although not particularly wide, the storm made it too dangerous to cross. Goro came up with the idea for Suki to throw him and Snass to the other side of the bank, but he quickly realized how moronic that sounded. Instead they followed the river’s stream until they came close to a bridge of uncertain build and attributes. Guarding it were two unsuspecting bandits sharing warmth (and perhaps love) with each other during these cold and wet times.
+
+Not wanting to kill if unnecessary, the skilled archer-trio simultaneously shot one of the bandits in the leg. With all three hitting, and hitting hard, the poor guys leg was blown clean off of his body into smithereens. The sheer force of this barrage of arrows instantly knocked the man unconscious and will hopefully not cause him to bleed to death. The other bandit was also quickly shot down, maybe killing him? None of our heroes actually paid attention if he survived or not.
+
+Having safely crossed the raging stream, the group found their way into a small forest where they hogged up on berries and collected bundles of sticks. Continuing on for a while over vast grassy plains, they could see a big cliff in the distance with on the edge of it a church overlooking the area.
+Moving along the path on the side of the cliff they finally arrived at their destination. They reached the easternmost end of the island, but all they found were abandoned ruins. Only remnants of what used to be a great settlement remained, with of course exception to the church near the cliff.
+
+Goro, looking for any way in except the normal way (the front door) found a window at the back through which he could see the back-hall of the church, containing the altar and two more of those fire-flinging fucks. Although this time, they were unmoving, almost like statues.  
+Finally they tried the front doors, which swung open with great force thanks to the changes in air pressure.
+
+# The Church
+The inside of the church was not unlike the ruins outside, it was as if nobody in generations visited this place. Goro was able to flex his pick locking skills, but every room they met was covered in a thick layer of dust. This dust apparently really screwed with the Kobolds earthbending-like senses. He was almost as blind as he would be if he used his eyes, which he couldn’t, because he was blind.  
+After finding some sweet loot, the adventurers were ready to enter the main room of the church. Using the power of the changes in air pressure yet again, the doors swung open.
