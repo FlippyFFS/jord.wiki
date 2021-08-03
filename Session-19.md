@@ -39,7 +39,7 @@ Suki takes the stone out of her bag and Joan examines it intensely for a short w
 
 “Here you go. Bring this to Wilfred., but come back afterwards. We still have to discuss a reward. I have to repay you for bringing me such a rare artifact.
 
-## The Great Switcharoo
+# The Great Switcharoo
 The group went to Manderly’s palace and met him there in the great hall.  
 “You’re back. I hope you have good news.”  
 Goro stepped forward. “We have good news and bad news. What do you want to hear first.”  
