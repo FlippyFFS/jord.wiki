@@ -1,7 +1,7 @@
 # Welcome to the Jord wiki!
 
 ## Interesting links:
-* ### Season 1: Books
+* ### Season 1: Book of Straus
   * [1st Arc: Tutorial Island](https://github.com/LMiljak/jord/wiki/1st-Arc:-Tutorial-Island)
   * [2nd Arc: Manderly's Quest](https://github.com/LMiljak/jord/wiki/2nd-Arc:-Manderly's-Quest)
   * [3rd Arc: Occult Classic](https://github.com/LMiljak/jord/wiki/3rd-Arc:-Occult-Classic)
