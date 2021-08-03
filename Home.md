@@ -9,6 +9,12 @@
     * [Session 5](https://github.com/LMiljak/jord/wiki/Session-5)
     * [Session 6](https://github.com/LMiljak/jord/wiki/Session-6)
   * [3rd Part: Occult Classic](https://github.com/LMiljak/jord/wiki/3rd-Arc:-Occult-Classic)
+    * [Session 7](https://github.com/LMiljak/jord/wiki/Session-7)
+    * [Session 8](https://github.com/LMiljak/jord/wiki/Session-8)
+    * [Session 9](https://github.com/LMiljak/jord/wiki/Session-9)
+    * [Session 10](https://github.com/LMiljak/jord/wiki/Session-10)
+    * [Session 10½](https://github.com/LMiljak/jord/wiki/Session-10%C2%BD)
+    * [Session 11](https://github.com/LMiljak/jord/wiki/Session-11)
   * [4th Part: In the Bane of the Books](https://github.com/LMiljak/jord/wiki/4th-Arc:-In-the-Bane-of-the-Books)
   * [5th Part: God Complex](https://github.com/LMiljak/jord/wiki/5th-Arc:-God-Complex)
 
