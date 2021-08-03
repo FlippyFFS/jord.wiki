@@ -1,4 +1,4 @@
-# The Story:
+# The Complete Story
 ## Season 1: Book of Straus
   * [1st Part: Tutorial Island](https://github.com/LMiljak/jord/wiki/1st-Arc:-Tutorial-Island)
     * [Session 1](https://github.com/LMiljak/jord/wiki/Session-1) 
