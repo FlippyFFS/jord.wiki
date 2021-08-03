@@ -102,7 +102,7 @@ The gang all agreed, this was the lead they were looking for. This cutscene show
 
 "Oh and Goro," Heloise said just as they were about to leave. "I'm sorry for shooting you in the face, please have this health potion."
 
-## Where does one find a live chicken?
+# Where does one find a live chicken?
 The gang stood in the marketplace, just outside the castle. They had some time to spare, so Goro reminded Snass that he was still owed something for his braveness earlier. The Kobold's tail started wiggling like mad.  
 "Oooh what do I get!?" Snass asked excitedly.  
 "Anything you want."  
@@ -128,7 +128,7 @@ So Goro gave everyone a drumstick.
 In summary, there are now four weird strangers awkwardly standing outside of a butcher shop all holding a raw piece of chicken. They hadn't noticed, but other people were actively avoiding them.   
 Surprisingly no one except Snass was particularly hungry for Salmonella. 
 
-## Letma follow you for a while
+# Letma follow you for a while
 Soon at dusk they noticed the silver-haired advisor leave the castle. They recognized this one as Romuald. The gang held their distance and followed him to a house. Snass did a quick vibe-check, but felt nothing suspicious inside.  
 Romuald left surprisingly quickly, almost spotting the poorly hidden knights. He entered an old shack further down the road. When the gang entered behind him they found nothing. Just an abandoned shack.   
 Snass did another vibe-check and this time he did find something weird. He felt a tunnel system beneath the ground. After some rummaging they discovered a hidden entrance behind closet drawers.
