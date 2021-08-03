@@ -2,11 +2,11 @@
 
 ## Interesting links:
 * ### Season 1: Book of Straus
-  * [1st Arc: Tutorial Island](https://github.com/LMiljak/jord/wiki/1st-Arc:-Tutorial-Island)
-  * [2nd Arc: Manderly's Quests](https://github.com/LMiljak/jord/wiki/2nd-Arc:-Manderly's-Quest)
-  * [3rd Arc: Occult Classic](https://github.com/LMiljak/jord/wiki/3rd-Arc:-Occult-Classic)
-  * [4th Arc: In the Bane of the Books](https://github.com/LMiljak/jord/wiki/4th-Arc:-In-the-Bane-of-the-Books)
-  * [5th Arc: God Complex](https://github.com/LMiljak/jord/wiki/5th-Arc:-God-Complex)
+  * [1st Part: Tutorial Island](https://github.com/LMiljak/jord/wiki/1st-Arc:-Tutorial-Island)
+  * [2nd Part: Manderly's Quests](https://github.com/LMiljak/jord/wiki/2nd-Arc:-Manderly's-Quest)
+  * [3rd Part: Occult Classic](https://github.com/LMiljak/jord/wiki/3rd-Arc:-Occult-Classic)
+  * [4th Part: In the Bane of the Books](https://github.com/LMiljak/jord/wiki/4th-Arc:-In-the-Bane-of-the-Books)
+  * [5th Part: God Complex](https://github.com/LMiljak/jord/wiki/5th-Arc:-God-Complex)
 
 * ### [World Map (so far)](https://github.com/LMiljak/jord/blob/master/jord.png) 
 It is recommended to *download* the image and then open it, so you are not restricted to GitHub's annoying small window where you have to scroll the image.
