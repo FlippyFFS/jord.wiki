@@ -1,4 +1,4 @@
-# The Finest Minerals Are Found In The Deep
+# A Pain in The Arschmidite
 The heroes readied themselves to search for the soldiers and minerals.   
 "Oh one more thing." Goro asked. "How much of the mineral do we need?  
 "As much as Ilde is willing to give."
