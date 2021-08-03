@@ -1,0 +1,30 @@
+# The Finest Minerals Are Found In The Deep
+The heroes readied themselves to search for the soldiers and minerals.   
+"Oh one more thing." Goro asked. "How much of the mineral do we need?  
+"As much as Ilde is willing to give."
+
+They head out eastward. After about three hours of walking they find a small wooden cabin upon a hill. Enzo knocks on the door. Nobody seemed to respond, but some movement was heard. The shuffling of feet came closer.  
+"I'm sorry dear, it's taking me a long time to get the door these days." An old voice yells out. Then the door opens revealing a small, elderly dwarven woman.  
+Enzo is the first to greet her. "Good day! We came by to find some material for lady Letma."  
+"Arschmidite." Goro yells behind him.  
+"Oh no, I've already given everything I had to the two gentleman that came yesterday." Says Ilde. "Was it not enough?"  
+"Well, they did not return to the castle. It seems like they're missing."  
+Ilde seemed as shocked as any old lady would be to hear such news. She shared that she new not where they went to. The mineral was pretty much useless and also very hard to come by. She did reveal one curious little detail.  
+"This isn't the first time something like this happened 'round these here parts. There have been a number of missing travelers south of here recently. On one of my walks I even found a dead body. It was all dried up, as if drained from every single drop of blood."  
+That was at least a lead for the heroes.  
+Snass also asks about dragons, as is tradition by now. She knows some stories but nothing about a Golden Starkdragon. She tells them that a long time ago they all migrated to another plane of existence. At least that what the legends say. 
+
+The party thanks her for her help and journey south in search of anything that looked dead and dried. And they did after about half an hour walking. A body as dry as a bone which was clearly one of Letma's soldiers. He wasn't carrying anything but a silver piece. Enzo in his infinite wisdom seemed to mistake the corpse for a seed, and sprayed a load of water on it. Nothing happened except making the dried husk moist. He shrugged his shoulders, as if expecting anything else.  
+They did find traces of something else moving away from the corpse. Something akin to drag marks. They followed marks east, leading them to a cave entrance. Snass tries to sense the way inside, but finds only a steep 70-feet drop into straight down with no easy way to get to the bottom.
+The party spends another half hour discussing various ways to climb down. A floating disc or pool of water at the bottom are not feasable, so they use good old rope to get down. They continue tracking the body, but soon find a big shiny slippery snakelike monster. 
+•	Snass and Goro engage with long ranged attacks, it doesn't react much and keeps slithering forward. It manages to grab Enzo with its 4 face tentacles. Enzo tries to get off, but is still held with one of the tentacles. Goro quickly cuts the tentacles loose and with a swift move pierced it through its brain killing it instantly. They continue through the cave, leading into a circular room where the floor was absolutely filled with dried up corpses. The four of them looked around for the missing soldier.
+•	From all corpses in the room they loot 500 copper, 800 silver, 1400 gold and 70 platinum. One of the corpses also carried a bag containing 13 gemstones which Snass identified as Zircon. The only corpse which wasn't dried up was a female wearing a weird wizardhat. Snass grabs it, transforming the corpse into the same dried up husk that filled the room. Snass puts the hat on while looking at Enzo, and instantly Snass' body transforms into Enzo. What they found was in fact a hat of disguise, letting anyone transform their body without any knowledge of spells. 
+The dead lady was also wearing a weird looking double blokfluit. Snass gives it to Suki. When she played it it made Snass yelp out in fear. Goro managed to control the fear, but he felt it's effects. This was an instrument known as Pipes of haunting. 
+•	Lastly they found their soldier, and on him found a little bag with stones. They realised that they didn't know what Arschmidite looked like, but they presumed that this was what they looked for. 
+•	There was another room leading deeper into the cave where three more leeches entered battle. The heroes slowly retreated back while attacking the slithering bloodsuckers. It took some time, but one by one they fell down. A quick look into the deeper going tunnel led them back close to the rope. They climbed up, recovered the climbing gear, and continued towards castle Letma.
+
+# Storm the Castle
+•	On their way there the wind started picking up. Near the castle they saw a hurricane for right above the dungeon where the book is held. The castle was in chaos, everywhere there were cultists, clannfeirs and those other little things fighting soldiers. The heroes moved quickly to the dungeon. In front of its entrance they find three cultists and three clanfeirs guarding it. A big fight ensues.
+•	In addition to the fierce opposition the cultists spawn two more spiritual weapons, a sword and a morningstar. They slowsly move towards the crew while the clanfeirs charge head first into the heroes. Goro tries to shoot them down, but the harsh winds send his bolts astray. He gets ganged up by two clannfears and bites the dust. 
+Snass on the other hand took a swig of a giantsstrength potion and charged towards the remaining clannfeir. They headbutt eachother, coming to a stillstand. Snass manages to wrestle him down and inbetween chokeslams heals Goro up. Goro now surrounded by two clannfeirs and a sword can do nothing but to dodge like his life depends on it, with no opportunity to fight back. Enzo and Snass fight off the clannfeirs, also the ones attacking Goro.
+•	There is still a floating sword following him, and Goro can't seem to get away from him. Eventually the guards retreat into the dungeon, making the spiritual weapons finally disappear. Not to long after they return with their leader on the helm. Ansis Pare. Enzo and Snass immediately 
