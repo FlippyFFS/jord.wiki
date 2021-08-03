@@ -41,4 +41,17 @@ Ansis just scoffed. "Oh them? I barely remember them. But you can still join me 
 He continued, "I retrieved what is mine. Nothing stands in my way anymore to usher in the age of Straus."  
 
 In a final move he conjures a tendril of cloud which blows the heroes down to the ground. The cloud moves back to it's master and encapsulates him. After that it disappears taking Ansis with it. The hurricane resides. Peace befalls the castle town, the attack is over and the book is gone. The villagers are recovering, still unsure about what happened.  
-The party runs to the castle. They find Heloise hunched over at her desk. Her head in her hands, tears rolling down her cheeks.
+The party runs to the castle. They find Heloise hunched over at her desk. Her head in her hands, tears rolling down her cheeks.  
+"How could this have happened..."  
+She looked defeated.  
+"Hey Heloise, we're back. We just saw Ansis Pare leave the dungeon with the Mysterium." Goro said slowly. "We tried to stop him but he got away.  
+"Then it's over. He's won."  
+"Also... We found your soldiers. They sadly did not survive an attack by giant leaches."  
+"I lost many soldiers today. I only have four left of what earlier today almost tenfold..." 
+"We're very sorry. We did find the minerals though."  
+"You did!?  
+"Yea, here they are." said Snass as he puts them on the table in front of her.  
+"Then... Maybe we still have a chance!" Heloise looked up at them. There was a glimmer of hope in her eyes. "I can prepare the portal in about an hour!"  
+"Well hold on," Goro interrupted. "It would be wise for us to rest up before we go in. We had a long day, were tired. We need time to gather ourselves and to prepare for whatever's on the other side. Perhaps there are people in the village who need help as well."  
+"You're right. I need to stop sulking and be a leader for these people. Get some rest, there are rooms ready for you. You will go to Paradise early in the morning."
+
