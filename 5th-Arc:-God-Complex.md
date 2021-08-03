@@ -58,17 +58,22 @@ The next day they got to see the chamber where the book is being quarantined. Th
 "So you want us to get the mineral back?"  
 "Yes! The mineral collector Ilde lives about 10 miles east from here. Find the mineral and find out what happened to my soldiers. Please return them safely if you can. Then we can start an assault on Ansis Parre and end this."  
 "Is it even possible to do that? We don't know what to expect in Paradise, won't he use his world against us?" Snass remarks.  
-"It's just a land" Letma says confidently. "He's not a god. He's just a guy who's too full of himself, corrupted by his own hubris. He will never suspect us reaching his world. And either way we have no choice."
+"It's just a land" Letma says confidently. "He's not a god. He's just a guy who's too full of himself, corrupted by his own hubris. He will never suspect us being capable of reaching his world. And either way we have no choice."
 
 # Session 21
-## The Finest Minerals Are Found Deep
-•	Ask letma how much we need. As much as Ilde is willing to give she says.
-•	After walking 3 hours they find a small wooden cabin on a hill
-•	Enzo klopt op de deur en doet 2 stappen naar achter. Langzaam komen voetstappen van binnen dichterbij
-•	"I'm sorry dear, it's taking me a long time to get to the door these days' roept iemand voordat de deur open gaat. Een kleine oude dwergbabushka doet open.
-•	Good day, we came to find some material for letma
-•	A couple of days ago two soldiers came already
-•	They are missing
+## The Finest Minerals Are Found In The Deep
+The heroes readied themselves to search for the soldiers and minerals.   
+"Oh one more thing." Goro asked. "How much of the mineral do we need?  
+"As much as Ilde is willing to give."
+
+They head out eastward. After about three hours of walking they find a small wooden cabin upon a hill. Enzo knocks on the door. Nobody seemed to respond, but some movement was heard. The shuffling of feet came closer.  
+"I'm sorry dear, it's taking me a long time to get the door these days." An old voice yells out. Then the door opens revealing a small, elderly dwarven woman.  
+Enzo is the first to greet her. "Good day! We came by to find some material for lady Letma."  
+"Arschmidite." Goro yells behind him.  
+"Oh no, I've already given everything I had to the two gentleman that came yesterday." Says Ilde. "Was it not enough?"  
+"Well, they did not return to the castle. It seems like they're missing."  
+Ilde seemed as shocked as any old lady would be to hear such news. She shared that she new not where they went to. The mineral was pretty much useless and also very hard to come by. She did reveal one curious little detail.  
+"This isn't the first time something like this happened 'round these here parts. Lately many travelers have gone missing south from here. 
 •	That's terrible
 •	Ilde tells that she doesn't know where they went, they didn't say anything except explain Letma's plan. She does mention that travelers have been lately missing south of here. She even found a humanoid corpse that looked like it was devoid of any fluids. Dead and dry, but not decomposing.
 •	Snass asks about dragons of course, she knows some stories but nothing about the golden starkdragon. She explains that they all migrated to another plane of existence a long time ago.
