@@ -25,8 +25,8 @@
     * [Session 18: Tyrosh, Part 2](https://github.com/LMiljak/jord/wiki/Session-18)
     * [Session 19: To Cheat the Devil](https://github.com/LMiljak/jord/wiki/Session-19)
   * [5th Part: God Complex](https://github.com/LMiljak/jord/wiki/5th-Arc:-God-Complex)
-    * [Session 20: Fixed Point] (https://github.com/LMiljak/jord/wiki/Session-20)
-    * [Session 21: A Pain in My Arschmidite](https://github.com/LMiljak/jord/wiki/Session-21)
+    * [Session 20: Fixed Point](https://github.com/LMiljak/jord/wiki/Session-20)
+    * [Session 21: Serpents of The Abyss](https://github.com/LMiljak/jord/wiki/Session-21)
     * [Session 22]()
     * [Session 23]()
 
