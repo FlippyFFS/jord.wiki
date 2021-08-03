@@ -1,0 +1,66 @@
+# Lots of Backtracking
+The tower is barely holding itself together, bit's and pieces of brittle stone keep falling off. Everyone took a short breather with the blazing flames of victory as their award.  
+The group discussed their next course of action. They would obviously have to return to Manderly, and they would not return with empty hands. A prisoner would accompany them to the city of White. Wickenden was basically en route, so they could drop the two soldiers off there.  
+The more important question was, who will carry the warhammer. It would be too heavy and unwieldy for Snass and Goro, and the two soldiers did not seem interested. Suki didn't really have a proper melee weapon, but kindly declined the offer for reasons unknown. And so, after a young Kobold risked his life to get this hammer out, they decide to leave it.
+
+Like planned group split off near Wickenden. The Soldiers went home while the heroes travelled east, past the bridgetrolls of The Crossing. They rested at two different inns before they arrived back at the shining harbor of Whiteport. With no time wasted they quickly made their way to the palace.  
+Their prisoner was taken out of their hands in the courtyard, and an escort arrived to take them to the lord.  
+Manderly was glad to see them, almost as glad as he was about his son leaving home. Snass got the big man up to speed on their adventure. You can say a lot about Manderly, but he was an attentive listener. And a couple of things that were said were really starting to bother him.  
+A fat fist of justice slammed on the table. "I can't believe that Pipar", he bellowed. Ignoring monster attacks in his region, then ignoring the requests of Manderly himself. There was an obvious lack of respect and competence shown by Pipar and Manderly has had enough of it. 
+
+In three days from now the heroes would join Manderly and his entourage of soldiers for a visit to Wickenden. Manderly explains that there he would challenge Pipar's lordship with. If his soldiers were to find and clear a goblin hideout first he could keep his lordship. But if Manderly's squad (aka the heroes) manage to do it first, then there would be no more lord Pipar.  
+But first of all they would celebrate their recent victories with a knighting.
+
+The group went into town for some quick shopping until sundown. Later that evening at the feast the heroes were one by knighted by Manderly's royal sword. From now on they would be known as Sir Snass, Sir Goro and Sir Suki.  
+The three were enjoying the festivities in the great. Every now and then a familiar face would show to greet them. First the oldest son of Manderly came to congratulate them, saying he looked forward to work with them in the future. A short while afterwards they were met with the presence of Ataz who introduced them to a new face to join their party, a thiefling wizard named Mortharai. From what he tells he was taken into custody by Manderly for his misdeeds. It is as of yet unclear what the details of this misdeed are as the thiefling was hesitant to share this, but what was told is that he had done some 'illegal experimenting' for his research.  
+Manderly decided he could join the newly knighted heroes to help them on their next mission, and if all went well it could mean his freedom.
+
+The next few days were spent studying how to track goblins, and mostly fucking about doing nothing. It's not often they get to spend some time chilling in a palace. Snass also had a very uncomfortable, borderline homoerotic, interaction with Mortharai in the library. Which was pretty odd but also slightly funny for Goro who sat in the corner observing the whole charade.
+
+It was the dawn of the third day. Manderly entered his carriage, and surrounded by countless guards set off for Wickenden. The journey was incredibly slow, even for the party's standards, but eventually they did arrive. And all according to plan Mandarly had confronted the walrus-mustached lord that he had one chance left. Manderly announced the challenge and Pipar begrudgingly accepted. The race was on.
+
+# The Hunt is On
+Pipar quickly left the dining hall and so did the group. They decided to head towards the northeast into the forest, hoping to find goblins in the same area where they were ambushed not so long ago. They hatched a plan to let one escape so they could follow him to his home.  
+After walking for about 4 hours Suki and Snass noticed a disturbance nearby, hiding behind trees and bushes. Loudly yelling that they were gonna set up camp was good enough for the goblins to start their attack.   
+They went down pretty easily until one was left. Goro dashed towards the loner and managed to grapple him. Grappling was not part of the initial plan, but he hoped they could threaten the living crap out of the creature for him to flee. But before he was able to communicate this plan to his companions Morthacai's deathly hand had already facefucked the life out of its body.
+
+With no Goblins to follow, it was now on Suki to trace their footprints back to a hideout. Her skills did not fail, because after a short while of walking they found a holed out hill of which the entrance was guarded by two more Goblins. The three regulars used their classic move of simultaneously shooting one guard while the other gets showered in blood, _Arrow Barrage - Blood Explosion_ (メニーアローズ爆発). An absolute success, every projectile hit the poor creature, enough force was generated to blow his entire body into smithereens.   
+While that happened Mortharai sent his ~~pokemon~~ snake familiar to distract the other guard with a _snake bite_ (スナクビト), distracting him enough to quickly kill him as well. With them out of the way the adventurers carefully treaded the slippery entrance of the cave.
+
+The adventurers moved into the darkness, well only Goro actually. The rest had no trouble at all in the absence of light. Closely together they moved as one through the narrow passages. Throughout the cave were numerous even smaller passages going into the walls. Too small for our tiniest heroes, but exactly right for an average Goblin. They knew they weren't alone, all around them the manic sniggering of these unsophisticated creatures was heard, echoing throughout the cave. It wasn't until Snass felt their presence inside on of the crawlspaces that the fighting began. A couple of projectiles were shot into the dark holes, resulting in painful howls of perishing rascals.
+
+Goro, who stood in the wrong spot at the wrong time, got ambushed by three Golbins that appeared from the darkness. One by one they fucked him up, knocking him out. The other heroes continued to fight valiantly and quickly dealt with the annoying little bastard. The group regained posture after silencing the last sniggering scoundrel. Snass healed up those most in need of vitality in preparation for the showdown with the packleader.
+
+They continued towards the end of the cave passage where two more ordinary little shits and a bulky looking alpha were waiting for them, this was the showdown.  
+The first ones to go were the sidepieces. One was fataly struck by a bolt while the other got pushed into Snass' deathray by his leader. A couple of more shots did the trick to mortally wound the big fucker as well. Their victory felt... kinda underwhelming? Like he did throw a javelin, which was pretty cool, but that's mostly it. A strong Goblin is kinda like a polished turd in that respect.
+
+Snass found a golden locket on the leader, in it was a crude drawing of a Goblin. The shitty drawing looked pretty much worthless, but the locket would get them a nice quick buck on the market.   
+The happy little Kobold subsequently started decapitating the leader to bring as evidence to the lords, it was gloriously brutal. While he was chopping away Goro went even deeper still into the cave, where he eventually found a subterranean lake. Close to the water was a large chest, which was filled with all kinds of goodies.   
+The head meanwhile was cleanly cut off of the torso, put in a bag, and handed to Suki. As the fastest of the four she would run back to Wickenden to show their bounty, it was still a race after all. As she went around the corner Goro regrouped with his two companions. He showed the loot he had found,  couple of fancy looking challices and two strange potions which Snass identified as a health potion and a potion of climbing.   
+Their chit chat suddenly got interrupted when they heard the echoing shout of their female friend. It seems more trouble had found them.
+
+# Hanging by a Thread
+An older looking knight with a big scar across his face stood with his entourage of soldiers and archer on the grassy field in front of the cave. Suki stopped in her tracks, like a deer caught in headlights. Immediately she called for her group.   
+Coming back empty handed to the man he was loyal to was not an option for the scarred man. He gave Suki a proposition, give him the Goblin head or he'll have to take it by force. The rest of the group in the meantime had assembled in front of their assailants. Suki passed the head back to her team without saying a word. It was clear that neither side was going to budge. The heroes tried to lure the attackers into the cave, but the opposition was smart enough not to do that. "We'll wait outside", the knight said. 
+
+An embarrassing amount of time was spent inside the cave discussing their course of attack. Everything from firebombs to magic snake attacks was discussed. Snass was in a bloodthirsty mood, so he cut off another goblin's head to use as decoy. Snass put it in a similar bag, with the addition of the  snake familiar. Mortharai could use it to cast spells from the snake's position.  
+They threw the decoy to one of the henchmen. When he opened the bag a mist of magic poison sprayed from the snake's open jaw, covering his face. He yelled out a painful screech, the fight was on.
+
+Blades clashed and arrows flew, the field became more and more stained by blood and corpses. One member from either party really did not have their day. Goro got knocked out again, this time by a skillful shot from the enemy wood-elf archeress whom had perched herself atop a tree.
+The unnamed knight wasn't doing that well himself, he had quite some trouble standing on his feet. His heavy armor made him imbalanced and the wet grass beneath him certainly didn't help. Quickly into the charge he slipped and the grass betrayed him each subsequent time he tried to get up. A really embarrassing moment for a veteran like him. A fierce battle continued as he battled the ground beneath him. 
+
+The white mage had his hands full carrying the team, Mortharai figured it a good time to go spelunking again, and Suki felt the consequences of not using her spells.  
+It was quite a struggle to take the enemy team down, but in the end team Manderly prevailed. The heroes gathered themselves and healed up before gathering around the angry, defeated knight. "I am prepared to die for my lord!" he shouted, but that was not for him to decide. The group discussed what they should do with him.  
+Goro proposed they could kill him just as easy as they did with Rodrick and dispose his body in the nearby river. The strong current would cary him to the north, far away from where they were.  
+Snass had other, even more brutal plans. This disgraced knight had not yet hit rock bottom, they would drag his ass back to Wickenden and show Pipar that his best was not good enough. **But not before brutally torturing him with holy magic that will cook him alive.** Snass made sure to make him suffer as much as possible while keeping him within an inch of his life. 
+
+Scratch what was said earlier, **this** is the most brutal thing Snass had done up untill now. Goro was surprised to see such relentless vengeance from the seemingly innocent Kobold. Goro felt a newfound respect and comradery for Snass.
+Weary and tired from battle they walked back through the darkness to reach their 'finish' in time.
+
+It was still the dead of night when the adventurers reached castle Wickenden. It looked as gloomy now as it looked during daytime.  
+A single lonesome guard stood in the pouring rain at the entrance. The group approached him and explained they are back from a mission and wish to speak with the lords. The guard replied that lord Pipar was asleep and would not be woken up until the morning. He was unsure of Manderly's whereabouts, but last he heard he was seen at the back of the castle. The guard ignored the scorched body that was being dragged around, not his job to question it.
+
+The group crossed the courtyard and entered the backyard through a sidepassage. What they saw in the dim moonlight shocked them to their very core. An old man in a wheelchair sat in front of a big tree with very thick and strong branches, slowly shaking his head.   
+From the thickest branch a rope was tied, connecting to a still sillhouette of a person of boulderous physique. They didn't want to believe what they saw, but there was no mistaking it. Wendel Manderly was murdered.
+
+Shit was about to hit the fan big time.
