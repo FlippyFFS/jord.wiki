@@ -28,7 +28,7 @@
     * [Session 20: Fixed Point](https://github.com/LMiljak/jord/wiki/Session-20)
     * [Session 21: Serpents of The Abyss](https://github.com/LMiljak/jord/wiki/Session-21)
     * [Session 22: Into the Eye of the Storm](https://github.com/LMiljak/jord/wiki/Session-22)
-    * [Session 23: Divina Commedia]()
+    * [Session 23: Divina Commedia](https://github.com/LMiljak/jord/wiki/Session-23)
 
 # [World Map (so far)](https://github.com/LMiljak/jord/blob/master/jord.png) 
 It is recommended to *download* the image and then open it, so you are not restricted to GitHub's annoying small window where you have to scroll the image.
