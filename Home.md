@@ -27,7 +27,7 @@
   * 5th Part: God Complex
     * [Session 20: Fixed Point](https://github.com/LMiljak/jord/wiki/Session-20)
     * [Session 21: Serpents of The Abyss](https://github.com/LMiljak/jord/wiki/Session-21)
-    * [Session 22: Jumping through Circles](https://github.com/LMiljak/jord/wiki/Session-22)
+    * [Session 22: Into the Eye of the Storm](https://github.com/LMiljak/jord/wiki/Session-22)
     * [Session 23: Divina Commedia]()
 
 # [World Map (so far)](https://github.com/LMiljak/jord/blob/master/jord.png) 
