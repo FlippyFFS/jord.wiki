@@ -14,7 +14,25 @@ Heloise held another pitcher in her hands and again she threw the contents into 
 Snass was completely unaware of the splendor of mystic arts that just took place, or the portal which it just summoned. Suki figured he could need some help to find his way towards it. So with no time to explain she picked him up by the collar of his armor and threw him into the dimensional gateway. She immediately followed Snass, and behind her the rest of the groups, making a running jump into the unknown.
 
 # Purgatorio
-Snass did not immediately realize what happened to him . One moment he was just listening to gobbledygook, the next he is flying through the air for what seemed like far too long. Then his worst nightmare came true as he landed in deep, salty water.
+Snass did not immediately realize what happened to him . One moment he was just listening to gobbledygook, the next he is flying through the air for what seemed like far too long. Then his worst nightmare came true as he splashed down in deep, salty water. The surprise of blinding cold water left him without much struggle before he sank below. He heard a couple more splashes before he felt a hand on his collar again. Suki dived down as fast as she could to get him on her back like they did at the river crossing. Only no rope this time, Snass would have to hold on until they got to shore which was about 200 meters away. He took a breath on her shoulders to see that most of the group was now floating around them. One was missing from the surface, an older guy wearing very heavy full plate armor. Enzo saw him slowly sink away into the deep. He and Goro tried to dive down to get him but no luck, the veteran sunk too far down, bubbles of air frantically escaping his body to resurface.  
+
+"Your bottle!" Goro shouted at him. Enzo looked slightly confused.  
+"Use your bottle to propel down!" His eyebrows shot up, eyes opened wide. Fervently his arms reached for his bottle to uncork it. He pushed it as deep as he could before taking a deep breath.  
+"Geyser!"  
+Enzo disappeared to the depths. He barely got to the drowning veteran, and with the last of his breath depleted resurfaces with an unconscious man. Enzo pulled him over his shoulder and jetted away towards shore. The others were had to get there the hard way.  
+Enzo tried the best he could to revive the poor man, but with how much he swallowed the sea, it too had swallowed him. CPR did not bring back his pulse. That was probably not the death he imagined for himself. He sat besides the drowned man watching ten other people slowly swim towards him. 
+
+"Did I see that right, you gave that guy mouth to mouth?" asked Goro, stepping onto land with heavy and soaked clothes.  
+"Yeah, so?" 
+"I did not expect that from someone like you. Guess I was wrong." 
+"What is thát supposed to mean?" Enzo bent over the cheeky halfling, looking a bit annoyed with him.  
+"Well, a noble like you risking your life and lips to save a peasant?" Goro replied sarcastically. "Wouldn't have expected that."  
+Enzo didn't know if he should feel insulted or complimented. "It's about giving and earning respect."  
+"Oh is it?" Goro looked up towards Enzo. "Don't remember you doing that with the shopkeep from a couple weeks ago." 
+Enzo straightened up and turned around. "That was a matter of principle."  
+
+The group took their time to dry themselves off in the sun. It was bright out, but it wasn't hot. Some would describe this as the quintessential 'room temperature'.
+
 
 # Inferno
 * xxx
