@@ -31,7 +31,9 @@ Enzo didn't know if he should feel insulted or complimented. "It's about giving 
 "Oh is it?" Goro looked up towards Enzo. "Don't remember you doing that with the shopkeep from a couple weeks ago." 
 Enzo straightened up and turned around. "That was a matter of principle."  
 
-The group took their time to dry themselves off in the sun. It was bright out, but it wasn't hot. Some would describe this as the quintessential 'room temperature'.
+The group took their time to dry themselves off in the sun. It was bright out, but it wasn't hot. Some would describe this as the quintessential 'room temperature'.  
+"Where are we?" someone eventually dared to ask. "Where do we go now?"  
+
 
 
 # Inferno
