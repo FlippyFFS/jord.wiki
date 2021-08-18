@@ -28,14 +28,42 @@ Enzo tried the best he could to revive the poor man, but with how much he swallo
 "What is thát supposed to mean?" Enzo bent over the cheeky halfling, looking a bit annoyed with him.  
 "Well, a noble like you risking your life and lips to save a peasant?" Goro replied sarcastically. "Wouldn't have expected that."  
 Enzo didn't know if he should feel insulted or complimented. "It's about giving and earning respect."  
-"Oh is it?" Goro looked up towards Enzo. "Don't remember you doing that with the shopkeep from a couple weeks ago." 
+"Oh is it?" Goro looked up towards Enzo. "Don't remember you doing that with the shopkeeper from a couple weeks ago." 
 Enzo straightened up and turned around. "That was a matter of principle."  
 
 The group took their time to dry themselves off in the sun. It was bright out, but it wasn't hot. Some would describe this as the quintessential 'room temperature'.  
 "Where are we?" someone eventually dared to ask. "Where do we go now?"  
+Suki was sharp to notice the layout of the island when she dropped in.  
+"This island is dumbbell shaped, two larges masses of land connected by a mountainous strip. The part where we are is mostly grassy plains from what I could see. The other side had a large villa. Probably where we want to go."   
+Goro transformed into Ancis Pare in case they'd meet any cultists.  
+"Well maggots, do I look convincing or what?" he said mimicking the prophet.  
+Suki put her thumbs up.  
 
+The group steadily headed towards the mountains, but they met someone nobody was prepared to meet. A half-naked woman came running towards them screaming bloody murder.  
+"Help me! Please help me. It's after me!"  
+"Who is after you?" asked Enzo.  
+"The de—"  
+A spear bursting from her mouth interrupted her mid sentence. Behind her a red, winged and horned humanoid appeared.  
+"New meat." it growled. "Ancis, how dare you show your face here. Also, are you smaller than usual?"  
+Goro realised that he was far too unprepared to talk his way out of this. Still he tried.  
+"Demon, we wish to pass."  
+"I don't listen to you! This is our domain, you and your unmortals don't belong here." He raised his spear to attack.  
+"Wait!" Goro yelled as he dropped his disguise. "We are here to fight Ancis, we could help you get your world back from him!"  
+The demon ignored the desperate attempt at bargaining and started the fight, heavily wounding Suki in the process and actually killing one of the villagers. He would soon learn to regret this decision when he found himself wet, blind and tied down to the ground. An eldritch blast sent him to the Hell where he belonged. 
+
+Another young villager, about the same age as the recently deceased, was in full blown panic.  
+"Oh god what are we doing here, fighting demons in another dimensions. I can't do this, I can't!" he cried out. Enzo was quick to slap some sense into him. Just as they were to continue further a sudden gasp startled everyone. The woman stood up and asked them who they were.  
+"How are you alive! We saw you die just minutes ago!" exclaimed Enzo.  
+The woman told the group of her life as a servant of Ancis. In return she was allowed to live here in Paradise as an immortal.  
+Goro was skeptical. "Not so much a paradise when you're being hunted by demons. Is Ancis not protecting you?"  
+"No..." she said hesitantly. "Ancis struck a deal with the demons here. This is their world. Ancis get's to live here peacefully, but we have to share the domain with these creatures. But I musn't complain, I should be happy to be allowed to be here."  
+The apprehension in her words was very noticeable. "Are you really though?" Enzo asked.  
+"God no I hate it here!" She burst out in tears. "But you can't tell that to anyone. No one can know!"  
+Enzo tried to persuade her to come with them. To fight back, to leave this place of endless suffering. She wasn't having any of it. She couldn't betray him after serving him for so long. She ran away. The group could do nothing more for her.  
+
+They continued along the path until they saw a bridge further along. 
 
 
 # Inferno
-* xxx
+xxx
 
