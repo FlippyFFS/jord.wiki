@@ -49,21 +49,43 @@ Goro realised that he was far too unprepared to talk his way out of this. Still 
 "Demon, we wish to pass."  
 "I don't listen to you! This is our domain, you and your unmortals don't belong here." He raised his spear to attack.  
 "Wait!" Goro yelled as he dropped his disguise. "We are here to fight Ancis, we could help you get your world back from him!"  
-The demon ignored the desperate attempt at bargaining and started the fight, heavily wounding Suki in the process and actually killing one of the villagers. He would soon learn to regret this decision when he found himself wet, blind and tied down to the ground. An eldritch blast sent him to the Hell where he belonged. 
+The devil ignored the desperate attempt at bargaining and started the fight, heavily wounding Suki in the process and actually killing one of the villagers. He would soon learn to regret this decision when he found himself wet, blind and tied down to the ground. An eldritch blast sent him to the Hell where he belonged. 
 
 Another young villager, about the same age as the recently deceased, was in full blown panic.  
 "Oh god what are we doing here, fighting demons in another dimensions. I can't do this, I can't!" he cried out. Enzo was quick to slap some sense into him. Just as they were to continue further a sudden gasp startled everyone. The woman stood up and asked them who they were.  
 "How are you alive! We saw you die just minutes ago!" exclaimed Enzo.  
 The woman told the group of her life as a servant of Ancis. In return she was allowed to live here in Paradise as an immortal.  
-Goro was skeptical. "Not so much a paradise when you're being hunted by demons. Is Ancis not protecting you?"  
-"No..." she said hesitantly. "Ancis struck a deal with the demons here. This is their world. Ancis get's to live here peacefully, but we have to share the domain with these creatures. But I musn't complain, I should be happy to be allowed to be here."  
+Goro was skeptical. "Not so much a paradise when you're being hunted by devils. Is Ancis not protecting you?"  
+"No..." she said hesitantly. "Ancis struck a deal with the devils here. This is their world. Ancis get's to live here peacefully, but we have to share the domain with these creatures. But I musn't complain, I should be happy to be allowed to be here."  
 The apprehension in her words was very noticeable. "Are you really though?" Enzo asked.  
-"God no I hate it here!" She burst out in tears. "But you can't tell that to anyone. No one can know!"  
-Enzo tried to persuade her to come with them. To fight back, to leave this place of endless suffering. She wasn't having any of it. She couldn't betray him after serving him for so long. She ran away. The group could do nothing more for her.  
+"God no I hate it here!" She burst out in tears. "But you can't tell that to anyone. No one can know!"   
+When asked where to find Ancis she explained that he lives on the other side of the island. But the only way to get their is to go through the Forbidden Grotto. To get there they would have to go through the devilboss Kathutet. And even if they managed that nobody who goes into the grotto ever gets out.
+Enzo and Goro tried to persuade her that they could escape, tried to make her come with them. To fight back, to leave this place of endless suffering. She wasn't having any of it. Even if she believed it was possible, she couldn't betray him after serving him for so long. She ran away. The group could do nothing more for her.  
 
-They continued along the path until they saw a bridge further along. 
+They continued along the path until they saw a bridge with another demon guarding it. This one looked bigger and stronger. Goro, who had turned himself into Ancis again, stood at the front of the pack. Ready to engage.  
+"Kathutet, I've come to bargain."
+"You are in no position to bargain. We had a deal."  
+Goro has no idea what this is about, still he tries. "Yes... indeed we do. I wish to pass with my subordinates."  
+"No one is allowed to pass through here. Either you fight me, which I would not deem wise. Or you can do me a service, and I will allow you four to pass." He pointed at the protagonists of this story. "The rest cannot go through, they are not worthy."  
+The entourage were agreed with this proposition.  
+"Before we agree to do anything, could we know what the service is—"  
+"**I did not offer to give you answers. You can leave, fight or accept to do me a service. Those are your options**" Kathutet's deep demonic voice bellowed.   
+Goro was ready to accept the offer, but not before Enzo stepped in to also try and bargain with him. The guy was clearly not the talkative type. That didn't stop Enzo from trying for far too long, really pushing his buttons. This went on for so long that Goro, out of pure boredom, transformed into the devilboss in front of him. He did not react, probably for the better. Eventually they came to an agreement and Kathutet could finally brief them about the little mission.  
+"Anexes, lord of the Savage Gardens, has been locked away by Ancis' unmortals. I want you four to find him and free him. The unmortals know where he his hidden, make them give you the answers you seek. Now begone."  
+
+- Walk back 
+- fight 2 devils
+- snass find guy
+- guy points direction
+- go to cave
+- two guys are like wow ansis. Anthrax is here
+- dey open, den get killed by fire and dragged awyay
+- antrhax no talky
+- return to kataltka
+- good job guys, here are armbandjes. You are now chosen onse
+- 
 
 
 # Inferno
 xxx
-
+- Acually not cosen, but prisoners *trollface*
