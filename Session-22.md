@@ -54,7 +54,7 @@ The devil ignored the desperate attempt at bargaining and started the fight, hea
 Another young villager, about the same age as the recently deceased, was in full blown panic.  
 "Oh god what are we doing here, fighting demons in another dimensions. I can't do this, I can't!" he cried out. Enzo was quick to slap some sense into him. Just as they were to continue further a sudden gasp startled everyone. The woman stood up and asked them who they were.  
 "How are you alive! We saw you die just minutes ago!" exclaimed Enzo.  
-The woman told the group of her life as a servant of Ancis. In return she was allowed to live here in Paradise as an immortal.  
+The woman told the group of her life as a servant of Ancis. In return she was allowed to live here in Paradise as an ascended immortal.  
 Goro was skeptical. "Not so much a paradise when you're being hunted by devils. Is Ancis not protecting you?"  
 "No..." she said hesitantly. "Ancis struck a deal with the devils here. This is their world. Ancis get's to live here peacefully, but we have to share the domain with these creatures. But I musn't complain, I should be happy to be allowed to be here."  
 The apprehension in her words was very noticeable. "Are you really though?" Enzo asked.  
@@ -70,21 +70,39 @@ Goro has no idea what this is about, still he tries. "Yes... indeed we do. I wis
 The entourage were agreed with this proposition.  
 "Before we agree to do anything, could we know what the service is—"  
 "**I did not offer to give you answers. You can leave, fight or accept to do me a service. Those are your options**" Kathutet's deep demonic voice bellowed.   
-Goro was ready to accept the offer, but not before Enzo stepped in to also try and bargain with him. The guy was clearly not the talkative type. That didn't stop Enzo from trying for far too long, really pushing his buttons. This went on for so long that Goro, out of pure boredom, transformed into the devilboss in front of him. He did not react, probably for the better. Eventually they came to an agreement and Kathutet could finally brief them about the little mission.  
+Goro was ready to accept the offer, but not before Enzo stepped in to also try and bargain with him. The guy was clearly not the talkative type. That didn't stop Enzo from trying for far too long, really pushing his buttons. This went on for so long that Goro, out of pure boredom, transformed into the devilboss in front of him, albeit a smaller version. He did not react, probably for the better. Eventually they came to an agreement and Kathutet could finally brief them about their mission.  
 "Anexes, lord of the Savage Gardens, has been locked away by Ancis' unmortals. I want you four to find him and free him. The unmortals know where he his hidden, make them give you the answers you seek. Now begone."  
 
-- Walk back 
-- fight 2 devils
-- snass find guy
-- guy points direction
-- go to cave
-- two guys are like wow ansis. Anthrax is here
-- dey open, den get killed by fire and dragged awyay
-- antrhax no talky
-- return to kataltka
-- good job guys, here are armbandjes. You are now chosen onse
-- 
+The group walked back towards the savage gardens they came from to get directions from somebody. But not before two more lesser devils appeared behind them.  
+"Oh Kathutet? What are you doing here with these unmortals? And have you gotten smaller since the last time we met?"  
+Goro had forgotten that he was in disguise and was very unprepared yet again to talk the troubles away.  
+"Eh yes, it's me. Your boss, Kantulu. These people will help me release Anthraxis."  
+"Why?"  
+Goro did not know why.  
+"I made a deal with them." Goro said with lot's of hesitation.  
+"What kind of deal?"   
+It was at this point that Goro's mind flatlined. He could do no more than stare blankly at his redskinned adversaries.  
+One of them slowly got closer.  
+"Do you mind if..." he muttered while stretching his arm out.  
+Goro didn't mind, he had lost it somewhere about an hour ago.  
+The devil's arm went right through where the broad shoulder of Kathutet was projected. The jig was up. Now they had to fight two of these things. The battle went fine. Goro got a lucky strike because with his disguise enemies have a harder time seeing his attack coming. A critical strike killed one of them. The other was restrained by two soldiers and got blasted back to hell.
 
+The search for an ascended immortals was cut short by Snass, who very quickly felt one sitting behind a bush. The guy pointed them to a nearby cave. Goro had turned back into Ancis just before they entered. Inside they found two immortals sitting next to two very large boulders.  
+"Oh Ancis! We didn't expect to see you here, what a pleasure. What brings you here? And have you gotten shorter since the last time we met?"  
+Goro responds, "I understand that Anexes is locked away in here. I want you to release him."  
+The immortals were thoroughly confused. "What, release Anexes? But why?"  
+"I have struck a new deal with the devils, one I believe you will like. We free Anexes, and the devils will bother you no more."  
+"Really? We won't be hunted anymore?"  
+"Indeed." It seems Goro finally spun a lie that worked.  
+"Oh thank you so much! Of course we'll release him then"  
+They pulled down a lever on the wall. The two boulders slowly rolled away from each other. From the darkness behind it a mass of muscles with wings came forth. His first response of this newfound freedom was to burn the immortals to a crisp. Goro very quickly changed back to himself. Anaxes then grabbed the smoldering bodies and dragged them out of the cave with him. Goro tried to speak with him but got no response. Anexes didn't even acknowledge their presence, which was probably for the best. Even Enzo knew he was not the talkative type.
+
+The group returned to Kathutet. Word of their success had already reached him. He seemed pleased, which is to say he did not seem like he wanted to kill them. He held a bracelet in his hand, and like a magician he made the one into four. The four heroes took one each.  
+"The Grotto is protected by a force-field. These bracelets are worn by the chosen ones. You won't get in without them.  
+Enzo looked back at the people whom thus far had fought valiantly besides them. "You said they couldn't come with us. Can they at least stay here in the gardens without being harmed?"  
+Kathutet let out an evil laugh.  
+
+The heroes advised their colleagues to go back to the gardens. To look for a safe hiding place like the cave. Then they parted ways. The four heroes crossed the bridge. A few feet later their large bracelets suddenly tightened around their arms. They had just passed the threshold and approached the entrance to the Forbidden Grotto.
 
 # Inferno
 xxx
