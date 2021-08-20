@@ -14,7 +14,7 @@ Heloise held another pitcher in her hands and again she threw the contents into 
 Snass was completely unaware of the splendor of mystic arts that just took place, or the portal which it just summoned. Suki figured he could need some help to find his way towards it. So with no time to explain she picked him up by the collar of his armor and threw him into the dimensional gateway. She immediately followed Snass, and behind her the rest of the groups, making a running jump into the unknown.
 
 # Purgatorio
-Snass did not immediately realize what happened to him . One moment he was just listening to gobbledygook, the next he is flying through the air for what seemed like far too long. Then his worst nightmare came true as he splashed down in deep, salty water. The surprise of blinding cold water left him without much struggle before he sank below. He heard a couple more splashes before he felt a hand on his collar again. Suki dived down as fast as she could to get him on her back like they did at the river crossing. Only no rope this time, Snass would have to hold on until they got to shore which was about 200 meters away. He took a breath on her shoulders to see that most of the group was now floating around them. One was missing from the surface, an older guy wearing very heavy full plate armor. Enzo saw him slowly sink away into the deep. He and Goro tried to dive down to get him but no luck, the veteran sunk too far down, bubbles of air frantically escaping his body to resurface.  
+Snass did not immediately realize what happened to him . One moment he was just listening to gobbledygook, the next he is flying through the air for what seemed like far too long. Then his worst nightmare came true as he splashed down in deep, salty water. The surprise of blinding cold water left him without much struggle before he sank below. He heard a couple more splashes before he felt a hand on his collar again. Suki dived down as fast as she could to get him on her back like they did at the river crossing. Only no rope this time, Snass would have to hold on until they got to shore which was about 200 meters away. He took a breath on her shoulders to see that most of the group was now floating around them. One was missing from the surface, an older guy wearing very heavy full plate armor. Enzo saw him slowly sink away into the deep. He and Goro tried to dive down to get him but no luck, the veteran sunk too far down. Bubbles of air desperate to resurface were frantically escaping his body.
 
 "Your bottle!" Goro shouted at him. Enzo looked slightly confused.  
 "Use your bottle to propel down!" His eyebrows shot up, eyes opened wide. Fervently his arms reached for his bottle to uncork it. He pushed it as deep as he could before taking a deep breath.  
@@ -81,10 +81,10 @@ Goro had forgotten that he was in disguise and was very unprepared yet again to 
 Goro did not know why.  
 "I made a deal with them." Goro said with lot's of hesitation.  
 "What kind of deal?"   
-It was at this point that Goro's mind flatlined. He could do no more than stare blankly at his redskinned adversaries.  
+It was at this point that Goro's mind flatlined. He could do no more than stare blankly at his red-skinned adversaries.  
 One of them slowly got closer.  
 "Do you mind if..." he muttered while stretching his arm out.  
-Goro didn't mind, he had lost it somewhere about an hour ago.  
+Goro didn't mind, he had lost it somewhere on the island. 
 The devil's arm went right through where the broad shoulder of Kathutet was projected. The jig was up. Now they had to fight two of these things. The battle went fine. Goro got a lucky strike because with his disguise enemies have a harder time seeing his attack coming. A critical strike killed one of them. The other was restrained by two soldiers and got blasted back to hell.
 
 The search for an ascended immortals was cut short by Snass, who very quickly felt one sitting behind a bush. The guy pointed them to a nearby cave. Goro had turned back into Ancis just before they entered. Inside they found two immortals sitting next to two very large boulders.  
@@ -98,12 +98,36 @@ The immortals were thoroughly confused. "What, release Anexes? But why?"
 They pulled down a lever on the wall. The two boulders slowly rolled away from each other. From the darkness behind it a mass of muscles with wings came forth. His first response of this newfound freedom was to burn the immortals to a crisp. Goro very quickly changed back to himself. Anaxes then grabbed the smoldering bodies and dragged them out of the cave with him. Goro tried to speak with him but got no response. Anexes didn't even acknowledge their presence, which was probably for the best. Even Enzo knew he was not the talkative type.
 
 The group returned to Kathutet. Word of their success had already reached him. He seemed pleased, which is to say he did not seem like he wanted to kill them. He held a bracelet in his hand, and like a magician he made the one into four. The four heroes took one each.  
-"The Grotto is protected by a force-field. These bracelets are worn by the chosen ones. You won't get in without them.  
+"The Grotto is protected by a force-field. These bracelets are worn by the worthy. You won't get in without them.  
 Enzo looked back at the people whom thus far had fought valiantly besides them. "You said they couldn't come with us. Can they at least stay here in the gardens without being harmed?"  
 Kathutet let out an evil laugh.  
 
-The heroes advised their colleagues to go back to the gardens. To look for a safe hiding place like the cave. Then they parted ways. The four heroes crossed the bridge. A few feet later their large bracelets suddenly tightened around their arms. They had just passed the threshold and approached the entrance to the Forbidden Grotto.
+The heroes advised their colleagues to go back to the gardens. To look for a safe hiding place like the cave. Then they parted ways. The four heroes crossed the bridge. A few feet later their large bracelets suddenly tightened around their arms. They had just passed the threshold and approached the entrance to the Forbidden Grotto. 
 
 # Inferno
-xxx
-- Acually not cosen, but prisoners *trollface*
+The warm ocean breeze and smell of seasalt were left behind. A corridor lit by torches led them deeper down under the mountains. In the distance they saw the cave walls illuminated shimmering red. The further they walked, the warmer it got. And the smell, the Grotto smelled like old farts. The group had reached the first cells. Cultists were chained, bleeding, crying. This was no place of everlasting bliss, Ancis had led his acolytes to eternal torture.
+More heat emanated through the hallways, as did the wailing of the damned. The strong of sulfur was clearly present now. 
+
+The Grotto was also filled with many pitch black side passages leading to Straus knows where. And when they passed one of them a soft voice suddenly spoke out.  
+"Corrin?"   
+Out of the darkness stepped Rosemary. Her face looked gentle, but tired.
+All heroes simultaneously gasped aloud. Three of them because they recognized her. Enzo gasped because he was startled.  
+"Corrin, what are you doing here? And these people, they attacked us. Those two at least, I don't know this other gentleman. Oh Corrin... how could you betray us like that."  
+Hearing her voice in these dire straits was as soothing as it was the first time Goro met her. But the soothing voice couldn't still his aching heart. She wasn't meant to die. And she was disappointed in him. He didn't know which one of those hurt more. 
+"I didn't betray you Rosemary. I tried to save all of you."  
+"Oh Corrin, but you did..."  
+Goro tried his best to convince her. "You probably know as well as I do now that Ancis is up to no good. He had to be stopped. He still has to be stopped." 
+"But you didn't know that then Corrin..."  
+"I did. And hasn't Ancis also betrayed you all. Look at this, eternal torment? Hunted by devils? You don't deserve this."   
+"I know Corrin, but still I don't know how to feel about you. You lied to us about who you are. You lied to me."  
+"Rosemary. We are here to stop Ancis once and for all. Come with us, escape this hell. Return with us to the real world."   
+"I can't... I don't deserve to go back. I have to suffer for what I did."  
+"You don't have to. This is your only chance. You don't deserve to stay here forever, come with us!"  
+"I'm sorry Corrin. I just can't... But I will help you get out, I can promise that much. By the way, how did you get in here?  
+It was Snass that finally spoke up, and proudly at that.  
+"We helped the big guy on the bridge and he gave us these bracelets! Only the worthy get these! We are worthy!"  
+"Nooo, you are prisoners. Only prisoners wear those."  
+Snass stayed silent.  
+"I can take them off for you," Rosemary continued. "but not yet. I will try to escort you out of here. And you will have to defeat the warden of this place. Meduke" /Mɛ,duːki/.   
+Everyone blurted out laughing. Rosemary looked very confused but kept on going.  
+"You will have to defeat the warden to escape."
