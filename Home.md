@@ -4,7 +4,7 @@
     * [Session 1: A Warm Welcome](https://github.com/LMiljak/jord/wiki/Session-1) 
     * [Session 2: Road to Allyria](https://github.com/LMiljak/jord/wiki/Session-2)
     * [Session 3: Fighting The Storm](https://github.com/LMiljak/jord/wiki/Session-3)
-  *2nd Part: Manderly's Quests
+  * 2nd Part: Manderly's Quests
     * [Session 4: A White Port](https://github.com/LMiljak/jord/wiki/Session-4)
     * [Session 5: Fat Man's Wishes](https://github.com/LMiljak/jord/wiki/Session-5)
     * [Session 6: Viens Alor](https://github.com/LMiljak/jord/wiki/Session-6)
