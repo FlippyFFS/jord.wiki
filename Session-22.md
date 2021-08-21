@@ -119,15 +119,47 @@ Hearing her voice in these dire straits was as soothing as it was the first time
 Goro tried his best to convince her. "You probably know as well as I do now that Ancis is up to no good. He had to be stopped. He still has to be stopped." 
 "But you didn't know that then Corrin..."  
 "I did. And hasn't Ancis also betrayed you all. Look at this, eternal torment? Hunted by devils? You don't deserve this."   
-"I know Corrin, but still I don't know how to feel about you. You lied to us about who you are. You lied to me."  
+"I know Corrin, but still I don't know how to feel about you. You lied to us about who you are. You lied to me. Zut alors."  
 "Rosemary. We are here to stop Ancis once and for all. Come with us, escape this hell. Return with us to the real world."   
-"I can't... I don't deserve to go back. I have to suffer for what I did."  
-"You don't have to. This is your only chance. You don't deserve to stay here forever, come with us!"  
-"I'm sorry Corrin. I just can't... But I will help you get out, I can promise that much. By the way, how did you get in here?  
+"I can't... I don't deserve to go back. I have to suffer for what I did. But I will help you get out, I can promise that much. By the way, how did you get in here?"  
 It was Snass that finally spoke up, and proudly at that.  
 "We helped the big guy on the bridge and he gave us these bracelets! Only the worthy get these! We are worthy!"  
 "Nooo, you are prisoners. Only prisoners wear those."  
 Snass stayed silent.  
-"I can take them off for you," Rosemary continued. "but not yet. I will try to escort you out of here. And you will have to defeat the warden of this place. Meduke" /Mɛ,duːki/.   
+"I can take them off for you," Rosemary continued. "but not yet. I will try to escort you out of here. And you will have to defeat the warden of this place. Meduke." _/Mɛ,duːki/_  
 Everyone blurted out laughing. Rosemary looked very confused but kept on going.  
-"You will have to defeat the warden to escape."
+"You will have to defeat the warden to escape."  
+"Won't you get into trouble?" asked Goro.  
+"Don't worry, I'll be fine. Also, I will have to chain you up. You have to look like prisoners to get past the guards."  
+Snass didn't like the idea, but Goro promised him that they could trust her. She magically chained their bracelets up, and together they went deeper into the Grotto.  
+
+A couple of devils walked past them without looking, another one just felt like punching poor little Snass. Eventually they met one devil who was wondering where Rosemary was actually leading them.  
+"I'm taking them to the cages of course." 
+"Great," he replied. "I'll walk with you.  
+Rosemary let out a nervous little laugh.  
+The hallway led into a big room which glowed hot red from the magma in the central pit. Above it hung metal cages on chains, just small enough to fit one person. Rosemary commanded the four to enter them. Enzo and Goro did as told. Suki put up a little act trying to resist, but complied without much hesitation. Snass on the other hand was actually forcefully resisting. He did not want to go in. The devil gave him a good smack and pushed him in.  
+"There's always one..." he grunted. "Well, what are you waiting for, drop 'em.  
+Rosemary turned a large wheel on the wall. The cages were slowly lowered into the pit. Rosemary was out of sight. The cages got hotter. The air was burning their lungs. Snass was looking at Goro very displeased, but Goro knew Rosemary. She would do this. And just moments before the heat was to eat at their flesh the cages stopped. And then they slowly rose up again. Rosemary let them out.  
+"That was a close one! I had to wait for him to leave."  
+"WE NEARLY DIED!" Snass yelped.  
+"Ah, but you didn't you see! Let's go quickly now."  
+
+The group moved into another hallway, out of sight of any other devils. Rosemary led them to a closed chamber.
+"Meduke is behind this door." 
+Again the heroes nearly pissed themselves with laughter. Rosemary looked annoyed because she clearly wasn't in on the joke. 
+"Anyway, be careful. He's dangerous." she said while unlocking their chains.  
+"We'll be fine." Goro said, trying to humbly brag. "We are gonna kick this door in. After you can close the doors when we're inside."
+
+- Kick the door
+- Guy with chains, and more chains
+- actually not leave the door, fight him in opening. Chains grab snass barbed wire.
+- Guy gets killed.
+- Snass stuck in barbed wire, carefully pluck him loose
+- Rose uses something to release bracelets
+- Goro tries one more time
+"You don't have to. This is your only chance. You don't deserve to stay here forever, come with us!"  
+"I'm sorry Corrin. I just can't...
+- She leaves
+- Loot the room
+- Leave one copper and flowers on corpse
+- Leave the Grotto
