@@ -1,1 +1,9 @@
+_The heroes are gathered around lady Letma in the grand hall of the castle. She was still busy making preparations._  
+_"The amulet is the only way to destroy the book, and to get to it you will have to snatch it from his neck. Now listen carefully, the amulet will only respond to a specific spoken command. Then, when you're done, you will summon a portal back home with another command. It is of utmost importance that you remember these..."_
+
 # Paradiso
+The group took a short rest to catch their breath and to take in their new surroundings. The second half of the island is completely cleared of trees and people, the horizon stretches to show lush greenery and grass. A giant mansion rested proudly on a hill, with what seemed like a crater next to it. The group heads out to the hole first. Snass remarks that the grass feels like his feet are being 'caressed by angels'.
+
+The crater was almost exactly the same as on Asulam. About 100 meters in diameter, a spiraling path to the bottom where the sign of Straus. Only thing missing are cages filled with the damned. A road paved with marble extends from the crater to the villa entrance. Strangely the villa had no windows, at least not that the heroes could see.  
+Goro opened the doors. They were very big and looked heavy, but opened quite easily and smoothly without making any sound at all.  
+"Well oiled." Goro remarked. This sparked a philosophical discussion started by Enzo about how there exists only one perfect door and all other doors are copies. Snass and Suki found this extremely interesting and joined in. So they stood there in the doorway for 5 minutes discussing this before Goro became impatient and walked in. The rest of them joined. 
