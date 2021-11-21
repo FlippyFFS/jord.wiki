@@ -60,5 +60,14 @@ At the same time Ancis suddenly felt a bit weird. Confused he sipped from his wi
 
 The mad prophet lost control of his storm. Suki immediately grabbed the bottle of wine, broke it, and threw it at his face. His cheek is bleeding and the feeling of pain leaves him confused. Without any time to process what happened an eldritch blast hits him from the back. Enzo sniped him from the ground through the balcony doors. The necklace on Ancis lights up and spawns two scamps in the room, but he is still dazed from the pain. Because of that he didn’t notice the kobold charging at him and drop-kicking him off the balcony. Ancis slammed down hard into the ground below. Snass wasn't done with him and literally jumped after him from the balcony. Enzo and Snass were wrecking the fallen prophet while Suki stayed behind to deal with the scamps.
 
-Ancis' rage hadn't reached it's limit yet. His necklace lit up again and suddenly the entire ground started shaking. 
+Ancis' rage hadn't reached its limit yet. His necklace lit up again and suddenly the entire ground beneath them started shaking violently. Cracks in the concrete sprouted like reeds after the rain. It wasn't long before walls started to crumble. Suki together with one of the scamps managed to jump out at the very last second, because very soon after the entire hill the house was built on collapsed and leveled with the ground. The mansion was completely destroyed, leaving only ruins, debris and thick mud. 
 
+While the party was trying to stay on their feet Ancis stood up on his.  
+"Enough! I have practices the arcane arts long before I was found by Straus. You are all beneath me and I will not be bullied by you."  
+His words were menacing, but Snass was not impressed. With his hillgiant strength he picked up Ancis by his feet, swung him up, and savagely slammed him into the ground repeatedly.  
+"Puny prophet." Remarked Snass.  
+Ancis must've realized that he may lose this fight, lying broken and bloodied in the mud, so in a desperate effort he managed to charm Enzo and put him under his command. Enzo was ordered to kill Snass, but with dumb luck managed to harm himself with one of his spells which lifted the charm.  
+
+Goro had finally, after running so much, gotten close enough for his crossbowbolts to reach Ancis. Finally he could face him. He had so many things to ask him, to say to him. A grand reveal that he's not Corrin, that he fooled the great Ancis Paré! He's not far now.  
+
+Ancis hadn't noticed yet that Enzo was free from his grasp, so it came as a big surprise when Enzo grappled his head and point blank shot him with an eldritch blast. 
