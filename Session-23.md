@@ -19,7 +19,46 @@ Silence returned. The heroes accepted his invitation and continued further. The 
 The heroes continue through a long and winding hall passing many doors to their sides until they end before a new set of double doors. Snass checks for traps but finds none. Suki and Snass opened them revealing a grand study, the walls covered in bookcases with endless reading material. At the far end an empty desk and a balcony from which a vineyard could be overlooked. Suki and Snass entered first, and as soon as they did the wall above the doors dropped down. Rock-hard concrete separated them from Enzo and Goro. "Fucker, divide and conquer I see" Goro murmured as he tried pushing and pulling, but to no avail. He grabbed his hammer and piton to try and smash through it. Enzo looked around in nearby rooms for anything useful. Meanwhile in the study Ancis revealed himself from behind a corner.  
 "You must forgive the trickery, but the four of you have brought so much misery. I did not want to risk anything. Divide and Conquer, isn't that the term for it."  
 
-Snass immediately takes a shot with his crossbow. The bolt was on a trajectory straight for his head, but suddenly ricocheted off of a force-field that was invisible up until now. At the point of impact a bright yellow spot appeared. The field around Ancis was attached to some sort of slithering energy-siphon that went straight through the walled-off entrance. The yellow spot, instead of disappearing, moved through the siphon at speed. On the other side where Goro was still hammering away he saw the siphon flash into existence followed by the bright light moving past him. It traveled far back into the mansion and disappeared out of sight, the end of the tube not visible. 
+Snass immediately takes a shot with his crossbow. The bolt was on a trajectory straight for his head, but suddenly ricocheted off of a force-field that was invisible up until now. At the point of impact a bright yellow spot appeared. The field surrounding Ancis was attached to some sort of slithering energy-siphon that went through the walled-off entrance. The yellow spot, instead of disappearing, moved through the siphon at speed. On the other side where Goro was still hammering away he saw the siphon flash into existence followed by the bright light moving past him. It traveled far back into the mansion, the end disappearing out of sight. Goro promptly stopped and turned to lock eyes with Enzo. They both knew they had to follow it to it's source. 
+
+"I don't think resistance is useful," Ancis said arrogantly. He moved to sit behind his desk and grabbed a glass of red wine.  
+"Tell me, why are you here exactly?"  
+Maybe she didn't care, maybe it was the shrooms, but Suki replied that they're here "For a good time."  
+"So, you want to risk the end of the world for 'a good time'?"  
+"... yeah."  
+"What kind of good time do you want to get out of this?" Ancis asked.  
+Suki lost interest and didn't respond.  
+"Well, I feel generous today," he continued. "I will allow one of you to join me, provided they turn on the others."
+
+Snass felt Goro and Enzo run away and figures they are looking for another way in, so he tries to stall for time. He completely ignores Ancis' proposition and asks the truly most important question of all.  
+"Do you know anything about dragons?"  
+It may have dawned on Ancis now that he is surrounded by idiots. "Ah the little kobold with the dragon obsession, I've heard about you.If you need information..." He points at Suki. "But lets get back to my proposal."  
+The heroes reject his offer of course.  
+Ancis put his glass down on his desk and stood up. "I must admit, I hoped for a different outcome." He swings his arm through the air, creating a strong gust of wind which throws the heroes back against the wall. 
+
+# Fall from Grace
+Snass tries to shoot another arrow at him but to no avail. A force stops it and sends another yellow light through the mansion.  
+Goro and Enzo while running back through the winding hallways see the light pass them and go down through the floor where the staircase is. Exactly where Snass felt a secret room. There's little time to look for a way in so they make their own. Goro stomps on every step searching for a hollow sound, and when he finds it they start absolutely wrecking the place. A hammer, crowbar and lots of eldritch blasts are used to make an opening big enough for them to go through. 
+
+Snass and Suki meanwhile are trying their best to survive, which was going well. Suki managed to restrain him for a short time with magical vines, but also just made him more annoyed at them. He got loose and pushed over the bookcase which Snass was hiding behind. Fighting back seemed futile, but every hit they gave Ancis to block showed their companions the way through dark underground tunnels. The yellow light led them to a large cylindrical room, the walls of which were decorated with cells full of imprisoned villagers from Letma's castle. The center of the room proudly displayed the Mysterium on an altar, the source of the magic siphon. 
+
+The prisoners noticed the heroes and started to yell and cry out.   
+"Are you here to save us?" one of them yelled.  
+"Yes we will!" yelled Goro back. "But we have no time to explain the plan right now!"  
+The book can't be destroyed yet, so Goro grabs it off the altar to take it as far away from here and disconnect Ancis.  
+Suddenly five clannfears and two scamps reveal themselves behind them. Goro knew there was no way in hell they could fight them off, so he instinctively ran away. Enzo followed, but not before casting a heavy rainstorm in the room. The clannfears all slip and stumble. The scamps were a bit more careful in their movement, but their fireballs were extinguished by the rain. This gave them enough time to escape.
+
+The other end of the room had an exit blocked by a closed gate. With the help of some luck and pure adrenaline Goro lock-picked it in record time. Goro ran ahead and yelled back to "CLOSE THE GATE!". Enzo got in and closed it just in time before two clannfears could get him. They slam their head into the metal bars. One piece of metal bar broke off, which Enzo used to jam the lock. He quickly joins his short friend.
+
+By the light from the siphon they know they're about to pass right under the study where their friends' situation was becoming more dire by the minute. Snass took a potion of hillgiant strength and went completely berserk on the Ancis, slamming him against the ground and restraining him as much as possible. Ancis is conjuring up storms and lightning, but the heroes keep holding on. Suki, with Snass' help, had tied him up with rope. His frustration kept growing, even tied up the mad prophet could conjure up a full-blown hurricane in the room. Books and debris dangerously whizzed around them, moving around became difficult. Snass couldn't get near him and Suki's arrows just blew back at her. Ancis stood back up and took a leisurely stroll back to his desk, which seemingly was bolted to the floor. Using a dagger from one of the drawers he cut his arms loose and shakily poured himself another glass of wine. 
+
+Some feet below the hurricane Goro and Enzo were running as fast as they could. Around one of the corners a lone clannfear surprised them. An eldritch rapier combo took quick care of that.  
+They reach the end of the tunnel to find a locked trapdoor. 'Locked' means nothing to Goro so he opens it up. Climbing out they are greeted with a blue sky and fresh air. They find themselves in the middle of an empty vineyard quite far away from the mansion. There was not another soul in sight. With the siphon still present Goro kept running further away towards the edge of the island. Enzo heads back into battle and notices that there was actually a staircase leading up to the balcony that he could use.   
+
+After some time the siphon disappears completely, it seemed Goro had reached the threshold. He dashed a couple more feet just to be sure.  
+At the same time Ancis suddenly felt a bit weird. Confused he sipped from his wine wondering why he suddenly felt 'off'. It wasn't until he turned around and saw Enzo running through the vineyard that he began to understand. His eyes widened, overcome with rage he threw his glass on the ground and roared a mighty mind-crippling "NOOOO". Goro was now sure he'd done it and put the book down before having to run all the way back again.
+
+The mad prophet lost control of his storm. Suki immediately grabbed the bottle of wine, broke it, and threw it at his face. His cheek is bleeding and the feeling of pain leaves him confused. Without any time to process what happened an eldritch blast hits him from the back. Enzo sniped him from the ground through the balcony doors. The necklace on Ancis lights up and spawns two scamps in the room, but he is still dazed from the pain. Because of that he didn’t notice the kobold charging at him and drop-kicking him off the balcony. 
 
 
 
