@@ -69,5 +69,6 @@ His words were menacing, but Snass was not impressed. With his hillgiant strengt
 Ancis must've realized that he may lose this fight, lying broken and bloodied in the mud, so in a desperate effort he managed to charm Enzo and put him under his command. Enzo was ordered to kill Snass, but with dumb luck managed to harm himself with one of his spells which lifted the charm.  
 
 Goro had finally, after running so much, gotten close enough for his crossbowbolts to reach Ancis. Finally he could face him. He had so many things to ask him, to say to him. A grand reveal that he's not Corrin, that he fooled the great Ancis Paré! He's not far now.  
-
 Ancis hadn't noticed yet that Enzo was free from his grasp, so it came as a big surprise when Enzo grappled his head and point blank shot him with an eldritch blast. 
+
+While the party fought the baddies something stirred within the ruins. Arms arose from the rubble. The imprisoned villagers 
