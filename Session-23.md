@@ -106,7 +106,7 @@ Goro was caught off guard. "What do you mean which name?" he stumbled.
 The deity continued to explain that they would have to sign the contract either accepting or declining the offer. If they were to accept, sometime later in life they would be summoned to this realm to fulfill a purpose. Afterward, they could live here as immortals.  
 
 "Ancis' followers were also immortal," Goro remarked. "but they didn't exactly have a good time if you know what I'm saying."  
-"Ancis was a fraud who deceived his followers with the to be immortal. I mean true immortality, with no strings attacked. You will always be free to leave, return to the mortal realm to live out the remainder of your years. But once you leave this realm, you may never return. I leave the choices fully into your own hands, you will not be forced into anything."  
+"Ancis was a fraud who deceived his followers with the to be immortal. I mean true immortality, with no strings attached. You will always be free to leave, return to the mortal realm to live out the remainder of your years. But once you leave this realm, you may never return. I leave the choices fully into your own hands, you will not be forced into anything."  
 Enzo had thoroughly read through the contract and couldn't find any discrepancies.  
 
 Goro had another question.  
