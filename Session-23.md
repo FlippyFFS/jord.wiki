@@ -89,4 +89,46 @@ He may have forgotten the exact line, but it's the thought that counts. The gems
 
 That leatherbound monstrosity was taken care of, but the tremors were still getting worse. What was once solid ground were now mere island crumbling away at a very fast pace. It felt as if the sky itself was about to collapse on them. Enzo spoke the other command to summon the portal back home.  
 _**"Swiggity Swooty! Get me the fuck outta here FAST!"**_  
-Again his heart was in the right place, so the command worked even if it didn't look like it for the first couple of seconds. In fact, at the exact same moment he ended that sentence an infinitesimal black dot spawned in front of them. It took a little bit of time for it to grow, but once it was noticeable by the naked eye it grew out very quickly into the full-sized gateway they originally entered. Through this floating disc they could see the castle waiting for them. The heroes let all the villagers go through first. When they were the last ones left the portal disappeared. A brief moment of panic struck the party until they started floating for no apparent reason.
+Again his heart was in the right place, so the command worked even if it didn't look like it for the first couple of seconds. In fact, at the exact same moment he ended that sentence an infinitesimal black dot spawned in front of them. It took a little bit of time for it to grow, but once it was noticeable by the naked eye it grew out very quickly into the full-sized gateway they originally entered. Through this floating disc they could see the castle waiting for them. The heroes let all the villagers go through first. When they were the last ones left the portal disappeared. A brief moment of panic struck the party until they suddenly felt the struggling and shaking of the earth no more. They only felt weightlessness as they all had suddenly discovered the secret to levitation. Snass would normally panic in such a situation, but this specific experience felt familiar to him.   
+The heroes were lifted higher and higher, up into the atmosphere from where they could see this realm in its entirety. And they kept on climbing further beyond that, into unknown heights where there was nothing left pitch blackness. No one spoke and no one could see each other anymore. This experience was to be met with the same silence that surrounded them.  
+
+From the darkness came light. The endless void transformed into infinite whiteness. Their feet gently touched down onto solid ground again, and they noticed they were not alone. In front of them a large desk made of pure white marble, behind it a large, muscular man with a apollonian physique.  
+"Finally. You are here." He spoke with a tranquil and kind voice.  
+Many words of confusion were heard within the group, until Goro asked "To what do we owe this pleasure?"  
+The deity explained that they first of all not be mistaken. He was no god, but the realm of the gods was his home. The true gods had a challenge among themselves. Straus had to pick one mortal to bring a new era to the world. In his arrogance he believed no other mortals to be capable to go against his will. The other gods had bet against this. When you four defeated Ancis Paré you finished the challenge. Straus lost, and he will have to face the consequences.  
+
+Furthermore, the reason this deity summon the heroes was to offer them a place in the realm of gods. He offered them all a contract. One for 'Suki Sagelock', one for 'Snass Coppersnout', and one for 'Enzeom Von Straya Ina Dreupiari'. When he came to Goro he waited a moment.  
+"With which name do you wish to be addressed?"  
+Goro was caught off guard. "What do you mean which name?" he stumbled.  
+"Well," replied the deity. "I understand that you've gone under four different names up until now."  
+"Goro Marmidas is fine." He said quickly, he felt his companions side-eying him.  
+
+The deity continued to explain that they would have to sign the contract either accepting or declining the offer. If they were to accept, sometime later in life they would be summoned to this realm to fulfill a purpose. Afterward, they could live here as immortals.  
+
+"Ancis' followers were also immortal," Goro remarked. "but they didn't exactly have a good time if you know what I'm saying."  
+"Ancis was a fraud who deceived his followers with the to be immortal. I mean true immortality, with no strings attacked. You will always be free to leave, return to the mortal realm to live out the remainder of your years. But once you leave this realm, you may never return. I leave the choices fully into your own hands, you will not be forced into anything."  
+Enzo had thoroughly read through the contract and couldn't find any discrepancies.  
+
+Goro had another question.  
+"No offence, but this realm does seem a bit... dull. Doesn't it?   
+"I changed the space around you as to not overwhelm your minds, but if you so wish I will show you the true nature of this realm." And the deity snapped his fingers.  
+The white void around them dissolved, revealing a landscape that can only be described as a true paradise. Something Ancis wouldn't be able to even begin to imagine. Endless gardens bountiful with color and life. The greenest of mountains birthing the cleanest of rivers. A place of pure serenity and harmony.  
+
+The deity gave them some time to think it over. Suki and Enzo were the first to agree, they were all for it. Goro had a tougher time deciding. There was some paranoia of course. Could this be a trap, are they being deceived? But more than that he was unsure if he deserved eternal life in paradise. So he asked the deity.  
+"You seem to know everything about us. Do you think I'm a good person?"   
+"Goro, it doesn't matter what I think. The only thing that matters is what you feel. And I think deep down you know the answer to that question."   
+Goro was silent for a couple more seconds deep in thought. In the end he figured if the gods have really offered him this life, that must count as a kind of blessing. So he too agrees and signs the contract.   
+
+Snass however was sure that he wasn't interested in immortality. He just wanted to fulfill his purpose for his clan and return for his village. He did ask the deity about dragons of course. The deity first told him that they didn't need the dragon to keep them save, because they managed that for the last millennia all by themselves, by their own strength and cunning. _But_ Snass could expect the return of dragons in exactly 4 years and 217 days from now.  
+Snass was speechless, finally after many months and many times of trying he got a satisfying answer. He was now sure that he was ready to go home. Without any doubt in his mind he declined the proposal. The four heroes all signed their respective contracts by placing their hand on the papers and leaving a bloodied imprint.  
+
+The deity wished them farewell and until next time. He closed his hands, returning everything back to darkness.  
+
+# Epilogue
+The heroes wake up in front of the castle. The sound of wooden wheels on cobblestone approaches them.  
+"I got myself a new rollchair!" Will proclaimed. "So. Did y'all go there." he said pointing up.  
+The heroes explain that they did, and that all of them signed it except Snass.  
+"So, you three did what I never could do. It just didn't sit right with me. The gods play their own game without a care for what happens to us. Killing hundreds of people just to test Straus... I don't need their gifts."  
+There was a noticable anger in his voice.  
+
+He takes the 
