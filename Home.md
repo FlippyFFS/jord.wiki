@@ -1,4 +1,5 @@
 # The Complete Story
+https://docs.google.com/document/d/1l2taqXiTw1r1OIe1NNWCc3ByWKWQNy6sPBOl38sSVl8/edit?usp=sharing
 ## Season 1: Book of Straus
   * 1st Part: Tutorial Island
     * [Session 1: A Warm Welcome](https://github.com/LMiljak/jord/wiki/Session-1) 
