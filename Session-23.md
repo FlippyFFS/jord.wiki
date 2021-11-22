@@ -129,6 +129,19 @@ The heroes wake up in front of the castle. The sound of wooden wheels on cobbles
 "I got myself a new rollchair!" Will proclaimed. "So. Did y'all go there." he said pointing up.  
 The heroes explain that they did, and that all of them signed it except Snass.  
 "So, you three did what I never could do. It just didn't sit right with me. The gods play their own game without a care for what happens to us. Killing hundreds of people just to test Straus... I don't need their gifts."  
-There was a noticable anger in his voice.  
+There was a noticeable anger in his voice.  
+He takes the 'flashlight' out of his bag and hands it to Snass.  
+"Here you go boy. I'm old... I'll probably not be able to use it much soon. You can make good use of it."  
+After a short goodbye he rolls away.  
 
-He takes the 
+It wasn't just Snass who had finished his quest. Enzo summoned his deity to show her that he had completed his mission of finding the necklace of Straus. His deity was thankful, but told him that the the great welkyndstone had peaked her interest. Enzo could keep the necklace, and he would soon hear from her again.  
+
+The heroes go to the castle to meet with Heloise. The entrance hall was filled with the villagers they saved. Even the ones they initially brought with them were there. According to them the ground opened up and swallowed them. They kinda just fell into the castle courtyard. 
+
+Through the mass of people Heloise appeared. She was ecstatic, overjoyed. Exclaiming how very proud and happy she was that they succeeded and returned back safe and sound. Snass showed her the 'proof' of their mission that he'd still been carrying.  
+"Yeah. That asshole got what he deserved."  
+Snass wanted to give it to her. She awkwardly asked a guard to take it and put it away.  
+
+Later that evening a grand feast was prepared for them. The saved villagers were also there to show their gratitude. The heroes were gifted 5 different pieces of art valued for a total sum of 1250 gold. The villagers also donated what little they had to share in gratitude, which ended up being a boatload of money. 700 copper, 6000 silver and 1700 gold coins. Al that metal was beginning to wear heavy on their belts. Perhaps a visit to the bank in Adelrage City was in order.  
+And as fate would have it that would become their next destination, because they each had received a letter from the lord of Adelrage himself. They were invited to his castle to celebrate them as heroes. They were allowed to bring one guest.  
+This celebration would take place in three months from now. Until then the four brave heroes could do whatever they wanted.
