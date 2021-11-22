@@ -63,12 +63,19 @@ The mad prophet lost control of his storm. Suki immediately grabbed the bottle o
 Ancis' rage hadn't reached its limit yet. His necklace lit up again and suddenly the entire ground beneath them started shaking violently. Cracks in the concrete sprouted like reeds after the rain. It wasn't long before walls started to crumble. Suki together with one of the scamps managed to jump out at the very last second, because very soon after the entire hill the house was built on collapsed and leveled with the ground. The mansion was completely destroyed, leaving only ruins, debris and thick mud. 
 
 While the party was trying to stay on their feet Ancis stood up on his.  
-"Enough! I have practices the arcane arts long before I was found by Straus. You are all beneath me and I will not be bullied by you."  
+"Enough! I have practices the arcane arts long before I was found by Straus. You are all beneath me and I will not be bullied by you!"  
 His words were menacing, but Snass was not impressed. With his hillgiant strength he picked up Ancis by his feet, swung him up, and savagely slammed him into the ground repeatedly.  
 "Puny prophet." Remarked Snass.  
 Ancis must've realized that he may lose this fight, lying broken and bloodied in the mud, so in a desperate effort he managed to charm Enzo and put him under his command. Enzo was ordered to kill Snass, but with dumb luck managed to harm himself with one of his spells which lifted the charm.  
 
-Goro had finally, after running so much, gotten close enough for his crossbowbolts to reach Ancis. Finally he could face him. He had so many things to ask him, to say to him. A grand reveal that he's not Corrin, that he fooled the great Ancis Paré! He's not far now.  
-Ancis hadn't noticed yet that Enzo was free from his grasp, so it came as a big surprise when Enzo grappled his head and point blank shot him with an eldritch blast. 
+Goro had finally, after running so much, gotten close enough for his crossbow-bolts to reach Ancis. Finally he could face him. He had so many things to ask him, to say to him. A grand reveal that he's not Corrin, that he fooled the great Ancis Paré! He's not far now.  
+Ancis hadn't noticed yet that Enzo was free from his grasp, so it came as a big surprise when Enzo grappled his head and blasted his skull point blank. 
 
-While the party fought the baddies something stirred within the ruins. Arms suddenly arose from the rubble. The imprisoned were slowly digging their way out, but so did the surviving scamps and clannfears. The heroes had their hands full with Ancis though, he was not to get close to the Mysterium. They had him pinned to the ground and he could do nothing against their barrage of punishment. 
+While the party fought the baddies something stirred within the ruins. Arms suddenly arose from the rubble. The imprisoned were slowly digging their way out, but so did the surviving scamps and clannfears. The heroes had their hands full with Ancis though, he was not to get close to the Mysterium. The villagers weren't helpless though, they actually fought back and subdued the enemies using the rubble around them. The heroes meanwhile had the prophet pinned to the ground, he could do nothing against their barrage of punishment.  
+
+Goro had now finally joined his friends, the party was whole again! He was ready to meet Ancis face to face, but things did not go like he expected them to. Ancis, beaten within mere inches of his life, pleaded 'Corrin' to protect him. A desperate charm so powerful, not even the feeling of multiple inspirations could save Goro. So yet again he had to give up control over his mind without consent to try and attack his peers. He swiped at Snass, but fortunately missed. Snass and Enzo ignored the harmless attempts at violence from the halfling and focused on beating the shit out of the miserable prophet. Snass did not allow Ancis to get up on his feet by stabbing the guy in his leg. He fell over in the mud and was now trying to crawl away. There was nothing he could do anymore.   
+
+Snass walked over to him to grab his head.  
+"Any last words?"  
+Ancis spit blood out of his mouth to be able to say, "I wish you could see the world like I see it. The beauty..."  
+His sentence ended with a loud snap. Snass had twisted his head a near perfect 180 degrees. A swift relieve of the feeling of pain he managed to evade for so long. Snass was proud of his accomplishment, so proud in fact that he felt he needed a souvenir. To the dismay of everyone around him he grabbed his dagger and started cutting the head off.  
